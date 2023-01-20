@@ -1,20 +1,22 @@
 
 # Intro
-draw.io is amazing, but currently lacks features that are helpful for nested/hierarchical state machine designs.
+`draw.io` is amazing, but currently lacks functionality for nested/hierarchical state machine designs. You might not care if you are working with a relatively flat state machine.
 
-The `StateSmith-drawio-plugin` adds the missing features and also some ready made shapes. You can use draw.io without the plugin (will document more later).
+The [StateSmith-drawio-plugin](https://github.com/StateSmith/StateSmith-drawio-plugin) adds helpful functionality and also some ready made states and state machines.
+
+Can't use the plugin? Using `draw.io` for confluence? See section near bottom. The core StateSmith library that reads `draw.io` files does not require use of the plugin. It's just handy.
 
 # Requirements
 ## Installation instructions
-See https://github.com/StateSmith/StateSmith/wiki/StateSmith-install-requirements
+Meet the basic StateSmith [install requirements](https://github.com/StateSmith/StateSmith/wiki/StateSmith-install-requirements)
 
-## Use StateSmith v0.7.3 or later
-StateSmith v0.7.3 or later is when support for this plugin was added. https://github.com/StateSmith/StateSmith/blob/v0.7.3-alpha/CHANGELOG.md#073-alpha
+## Use StateSmith v0.7.3 (or newer)
+StateSmith v0.7.3 added support for draw.io files: https://github.com/StateSmith/StateSmith/blob/v0.7.3-alpha/CHANGELOG.md#073-alpha
 
 ## Install draw.io extension for vscode
 https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio
 
-This isn't technically required, but it makes life easy and it is pretty excellent! See further down on how to use the plugin with the draw.io website and offline application.
+This isn't technically required, but it makes life easy and it is pretty excellent! See later sections on how to use the plugin with the draw.io website and offline application.
 
 
 # Quick start
@@ -46,8 +48,6 @@ Note: you can style these shapes however you want. StateSmith doesn't care **EXC
 
 ![image](https://user-images.githubusercontent.com/274012/213781708-e47e178c-c57f-48f2-8df8-c4f23701bbf7.png)
 
-
-
 ---
 
 # Manual setup
@@ -67,7 +67,7 @@ Look under assets and select the `StateSmith-drawio-plugin-<version>.js` file.
 
 Move the .js file to your vscode project dir (or somewhere else if you adjust the below path to match).
 
-Enable the StateSmith plugin by editing [.vscode/settings.json:](https://github.com/StateSmith/StateSmith/blob/63090d992be5be33abf1086d57664be0999421fd/examples/Tutorial1-complete/.vscode/settings.json)
+Enable the StateSmith plugin by editing `.vscode/settings.json`
 ```json
 {
     "hediet.vscode-drawio.plugins": [
@@ -88,6 +88,11 @@ You can copy the contents of `StateSmith-drawio-plugin-<version>.js` and paste d
 
 ![image](https://user-images.githubusercontent.com/274012/213777867-0f7f42fa-aa71-42d6-bbe7-84f141320eab.png)
 
+---
 
+# Using draw.io without the plugin
+The core StateSmith library that reads `draw.io` files does not require use of the plugin. It's just handy.
 
+Here's a [template](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=StateSmith%20Template.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1yLK0es2Jf9LB6FRSt3loK6Pkxe8vlxo0%26export%3Ddownload) with some shapes you can use if you like. You don't have to use these shapes though.
 
+You can use your own custom shapes as long as the shape labels match what StateSmith expects. See above for notes about restrictions on styling.
