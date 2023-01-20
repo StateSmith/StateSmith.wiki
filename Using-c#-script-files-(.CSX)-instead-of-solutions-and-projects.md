@@ -1,0 +1,83 @@
+# Intro
+Using C# script files allows user state machine code generation scripts to be much less intrusive into your source code.
+
+Instead of having to create another directory and C# solution and project, you can create a single small C# script file like shown below:
+
+![image](https://user-images.githubusercontent.com/274012/213764160-c2c8dd14-95e2-4ae1-a0e6-ab1df042f9f7.png)
+
+This is great because it allows the code generation script to live directly beside the design files and generated .c/.h file.
+
+If you haven't installed dotnet-scripts yet, see https://github.com/StateSmith/StateSmith/wiki/StateSmith-install-requirements#install-dotnet-script
+
+Regular C# solutions and projects will continue to be supported. At the end of the day, we just need a way of running a user's code generation program/script.
+
+# Running a C# script file - cross platform
+There are a few different ways to run the script file.
+
+Using the command line (both are equivalent):
+```console
+dotnet-script Tutorial1Sm.csx
+dotnet script Tutorial1Sm.csx
+```
+
+The first time you run the script, it will have a bit of a delay while it resolves any dependencies and compiles it.
+
+## Running a C# script file - Linux Specific
+If your .csx file starts with the proper shebang `#!/usr/bin/env dotnet-script` then you can execute it like any other Linux script:
+
+![image](https://user-images.githubusercontent.com/274012/213765823-a6ba485f-62fa-49e5-96e1-6adb79488115.png)
+
+Make sure your .csx file doesn't contain windows new line characters \r\n or you can get some weird error messages:
+
+![image](https://user-images.githubusercontent.com/274012/213770415-1a2d3492-9ea0-4396-8e47-996eba8ba78b.png)
+
+
+## Running a C# script file - Windows Specific
+If you registered dotnet-script with `dotnet script register`, then you can also call the script file from the command line:
+
+![image](https://user-images.githubusercontent.com/274012/213766135-0ad2b98e-2eff-44a4-8ceb-fec25af1d167.png)
+
+The downside is that it creates opens another terminal window. If you know how to prevent that, let me know.
+
+You can also just double click the `.csx` file to run it like a .exe
+
+![image](https://user-images.githubusercontent.com/274012/213767357-10453057-796c-4c4a-9293-3209a1152c36.png)
+
+If you plan on running the script by double clicking, I would recommend using the following code to have your script wait for a key press before closing so that you can see the output:
+
+```c#
+// Waiting for a key press can be handy if this script was launched by double clicking.
+// This will give you a chance to see result before the console window closes.
+// Feel free to remove.
+static void MaybeWaitForKeyPress()
+{
+    if (!Debugger.IsAttached && !Console.IsInputRedirected && RuntimeInformation.IsOSPlatform(OSPlatform.Windows))
+    {
+        Console.WriteLine("Press any key to finish");
+        Console.ReadKey(); // only do if not debugging because vscode debugging will throw at this line
+    }
+}
+```
+
+---
+
+# Setup vscode for debugging C# script files and intellisense
+You don't have to do this step if you don't care about debugging or C# intellisense. You can use the command line options above.
+
+In your vscode project directory, run the below command.
+
+```bash
+dotnet script init delete_me_dummy_file.csx
+```
+
+This will update the `.vscode/launch.json` file to enable C# script debugging and code completion.
+
+You can delete the `delete_me_dummy_file.csx` file afterwards.
+
+```bash
+rm ./delete_me_dummy_file.csx
+```
+
+It will also create an `omnisharp.json` file for vscode. The `omnisharp.json` file should normally not be committed to a repo (.gitignore) as different users may have different versions of dotnet installed.
+
+![image](https://user-images.githubusercontent.com/274012/213771717-a4d4d498-758d-489e-8732-1f6169ca4d44.png)
