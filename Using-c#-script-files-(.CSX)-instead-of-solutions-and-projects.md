@@ -1,5 +1,5 @@
 # Intro
-Using C# script files allows user state machine code generation scripts to be much less intrusive into your source code.
+Using C# script files allows user state machine code generation scripts to be much less intrusive in your source code.
 
 Instead of having to create another directory and C# solution and project, you can create a single small C# script file like shown below:
 
@@ -31,6 +31,7 @@ Make sure your .csx file doesn't contain windows new line characters \r\n or you
 
 ![image](https://user-images.githubusercontent.com/274012/213770415-1a2d3492-9ea0-4396-8e47-996eba8ba78b.png)
 
+If you run into this, the vscode command `Change End of Line Sequence` and select `LF`.
 
 ## Running a C# script file - Windows Specific
 If you registered dotnet-script with `dotnet script register`, then you can also call the script file from the command line:
@@ -81,3 +82,16 @@ rm ./delete_me_dummy_file.csx
 It will also create an `omnisharp.json` file for vscode. The `omnisharp.json` file should normally not be committed to a repo (.gitignore) as different users may have different versions of dotnet installed.
 
 ![image](https://user-images.githubusercontent.com/274012/213771717-a4d4d498-758d-489e-8732-1f6169ca4d44.png)
+
+Now use the vscode command pallette to run `OmniSharp: Restart OmniSharp` or restart vscode and you should be good to go.
+
+## Troubleshooting - no intellisense for `.csx` files 
+If you've done all the above steps, you might need to tell `OmniSharp` which project to select. 
+
+Use the vscode command pallette to run `OmniSharp: Select Project` and select `CSX` for the correct directory.
+
+This problem can happen if `OmniSharp` auto selects the a Visual Studio solution in the same directory.
+
+![omnisharp-select-project](https://user-images.githubusercontent.com/274012/213774300-6ac92e36-a521-4387-9250-84a790896fd8.gif)
+
+
