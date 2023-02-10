@@ -6,7 +6,7 @@ Instead of having to create another directory and C# solution and project, you c
 
 This is great because it allows the code generation script to live directly beside the design files and generated .c/.h file.
 
-If you haven't installed dotnet-scripts yet, see https://github.com/StateSmith/StateSmith/wiki/StateSmith-install-requirements#install-dotnet-script
+If you haven't installed `dotnet-script` yet, see https://github.com/StateSmith/StateSmith/wiki/StateSmith-install-requirements#install-dotnet-script
 
 Regular C# solutions and projects will continue to be supported. At the end of the day, we just need a way of running a user's code generation program/script.
 
