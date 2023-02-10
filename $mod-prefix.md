@@ -1,5 +1,7 @@
 https://github.com/StateSmith/StateSmith/issues/65
 
+Example project: https://github.com/StateSmith/StateSmith-examples/tree/main/modding-prefix
+
 This feature is **experimental** right now. Looking for user feedback.
 
 TLDR: StateSmith will prepend state names with prefixes if the following text is found in a state's behavior:
