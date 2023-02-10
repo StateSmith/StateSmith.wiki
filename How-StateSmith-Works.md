@@ -56,3 +56,11 @@ The transformation pipeline can easily be modified by user scripts. This will al
 1. `DefaultUnspecifiedEventsAsDoEvent`
 1. `AddUsedEventsToSm`
 1. `FinalValidation`
+
+## Step 5
+Once StateMachine (and its child vertices) is finished being transformed, it is passed to the code generation stage.
+
+## Deep User Customization
+The core of StateSmith has been rewritten to use Dependency Injection so that users can swap in their own code generator classes, or anything else.
+
+More documentation will be coming for this. If you are keen now, hit us up on [discord](https://discord.com/channels/1056394875278462996/1056394875278462999).
