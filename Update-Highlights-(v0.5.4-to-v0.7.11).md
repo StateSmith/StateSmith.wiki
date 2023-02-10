@@ -13,7 +13,9 @@ It also (very excitedly) opens the door for us to add features I thought would t
 
 [More info here.](https://github.com/StateSmith/StateSmith/wiki/Getting-started-using-draw.io-with-StateSmith)
 
-# C# scripts and simplified API
+
+
+# C# scripts
 C# script files (*.csx) allow user scripts to be much less intrusive in your source code.
 
 Instead of having to create another directory and C# solution and project, you can create a single small C# script file like shown below:
@@ -23,3 +25,19 @@ Instead of having to create another directory and C# solution and project, you c
 This is great because it allows the code generation script to live directly beside the design files and generated .c/.h file.
 
 [More info here.](https://github.com/StateSmith/StateSmith/wiki/Using-c%23-script-files-(.CSX)-instead-of-solutions-and-projects)
+
+## Simplified API
+If you aren't using any advanced features of StateSmith, this is all you need:
+```C#
+#!/usr/bin/env dotnet-script
+#r "nuget: StateSmith, 0.7.11-alpha" // specifies the version of StateSmith that will be used
+using StateSmith.Runner;
+
+SmRunner runner = new(diagramPath: "MySm.drawio.svg");
+runner.Run();
+```
+
+# Support User Customization
+StateSmith now allows user code gen scripts to modify the StateMachine before the code generation step. This allows you to add custom features, validations, whatever you might need. [This example project](https://github.com/StateSmith/StateSmith-examples/tree/main/modding-logging) shows how to easily add custom logging to specific states.
+
+https://github.com/StateSmith/StateSmith-examples/tree/main/modding-logging
