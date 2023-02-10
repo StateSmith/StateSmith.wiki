@@ -1,9 +1,9 @@
 # Intro
-Using C# script files allows user state machine code generation scripts to be much less intrusive in your source code.
+Using C# script files (*.csx) allow user state machine code generation scripts to be much less intrusive in your source code.
 
 Instead of having to create another directory and C# solution and project, you can create a single small C# script file like shown below:
 
-![image](https://user-images.githubusercontent.com/274012/213764160-c2c8dd14-95e2-4ae1-a0e6-ab1df042f9f7.png)
+![image](https://user-images.githubusercontent.com/274012/218100717-b825ed2e-3c16-4036-b248-6e90bf6ee07f.png)
 
 This is great because it allows the code generation script to live directly beside the design files and generated .c/.h file.
 
