@@ -1,5 +1,4 @@
-# Intro
-Using C# script files (*.csx) allow user state machine code generation scripts to be much less intrusive in your source code.
+C# script files (*.csx) allow user scripts to be much less intrusive in your source code.
 
 Instead of having to create another directory and C# solution and project, you can create a single small C# script file like shown below:
 
