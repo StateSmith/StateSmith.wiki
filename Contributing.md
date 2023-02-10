@@ -1,8 +1,9 @@
 Join us on [discord](https://discord.com/channels/1056394875278462996/1056394875278462999) or [github discussions](https://github.com/StateSmith/StateSmith/discussions).
 
 ## Let's grow a community!
-StateSmith's internals have been heavily refactored and is now ready (enough) for people to start hacking on it and improving it.
+StateSmith is pretty decent right now. The internals have been heavily refactored and are ready for contributors to start hacking on and improving.  I'll be shifting my focus from developing features on my own to supporting contributors.
 
-I'll be publishing video walk throughs for end users as well as core contributors soon.
+I'll be publishing video tutorials for end users as well as core contributors soon.
 
-In the meantime, give [How StateSmith Works](https://github.com/StateSmith/StateSmith/wiki/How-StateSmith-Works) and explore the various information in this wiki and the other StateSmith repos: https://github.com/StateSmith
+In the meantime, give [How StateSmith Works](https://github.com/StateSmith/StateSmith/wiki/How-StateSmith-Works) a read and explore the various information in this wiki and the other [StateSmith repos](https://github.com/StateSmith).
+
