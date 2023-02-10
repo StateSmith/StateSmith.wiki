@@ -37,7 +37,24 @@ SmRunner runner = new(diagramPath: "MySm.drawio.svg");
 runner.Run();
 ```
 
+
+
 # Support User Customization
 StateSmith now allows user code gen scripts to modify the StateMachine before the code generation step. This allows you to add custom features, validations, whatever you might need. [This example project](https://github.com/StateSmith/StateSmith-examples/tree/main/modding-logging) shows how to easily add custom logging to specific states.
 
 https://github.com/StateSmith/StateSmith-examples/tree/main/modding-logging
+
+
+
+
+# Diagram Based RenderConfig
+This comes directly from a user suggestion.
+> it would be great if all editing could be done in the graph editor - e.g. inject variable definitions and header content via some purpose built init node. a lot of my embedded projects use a single struct holding most variables used elsewhere in the application - being able to define and reference such a struct without ever leaving the graph editor would be nice.
+
+![image](https://user-images.githubusercontent.com/274012/218219928-61702f9a-ba4a-4aa7-9e5e-bb31ddffe7d8.png)
+
+[More info.](https://github.com/StateSmith/StateSmith/wiki/Diagram-Based-Render-Config)
+
+
+
+
