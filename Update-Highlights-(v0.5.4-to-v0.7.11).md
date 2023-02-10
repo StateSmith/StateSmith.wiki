@@ -60,3 +60,11 @@ This comes directly from a user suggestion.
 
 
 
+# $mod prefix
+This is a really handy feature for deeply nested state machines. It allows you to easily add prefixes to state names so that they are all unique.
+
+![image](https://user-images.githubusercontent.com/274012/218220832-27f966ad-105e-4bb1-9484-4a92332b4341.png) 
+![image](https://user-images.githubusercontent.com/274012/218220956-b65ec920-1912-48c1-8f6f-d8d8cd403729.png)
+
+
+
