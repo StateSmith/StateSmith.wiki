@@ -79,6 +79,8 @@ This comes directly from a [user suggestion](https://github.com/StateSmith/State
 
 
 # Choice Pseudo States
+StateSmith now supports Choice Pseudo States / Choice Points with else.
+
 ![image](https://user-images.githubusercontent.com/274012/218222587-8ca3817f-f6d5-4c72-a35c-a7a4d29ab9cd.png)
 
 [More info.](https://github.com/StateSmith/StateSmith/wiki/Choice-Pseudo-States)
@@ -86,9 +88,23 @@ This comes directly from a [user suggestion](https://github.com/StateSmith/State
 
 
 # Initial States, Entry Points and Exit Points now behave like Choice Points
+StateSmith 0.5.9 had a limitation of a single transition for initial states, entry points, exit points, but this has been lifted. These pseudo states now behave a lot like Choice Points.
+
 ![image](https://user-images.githubusercontent.com/274012/218222633-b46e22b4-c6f6-47e8-a9d7-02cadd4bab99.png)
 
 [More info.](https://github.com/StateSmith/StateSmith/wiki/Choice-Pseudo-States)
 
 
 
+# Breaking Changes
+A few namespaces were organized and renamed that will affect user code generation scripts:
+  - `using StateSmith.Compiling;` ---> `using StateSmith.SmGraph;`
+  - `using StateSmith.compiling;` ---> `using StateSmith.SmGraph;`
+  - `using StateSmith.output` ---> `using StateSmith.Output`
+
+https://github.com/StateSmith/StateSmith/blob/main/CHANGELOG.md?plain=1#L69-L73
+
+
+
+# A few more too...
+And more... https://github.com/StateSmith/StateSmith/blob/main/CHANGELOG.md
