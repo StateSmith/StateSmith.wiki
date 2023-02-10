@@ -64,6 +64,8 @@ static void MaybeWaitForKeyPress()
 # Setup vscode for debugging C# script files and intellisense
 You don't have to do this step if you don't care about debugging or C# intellisense. You can use the command line options above.
 
+Install the official C# vscode extension: https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp
+
 In your vscode project directory, run the below command.
 
 ```bash
