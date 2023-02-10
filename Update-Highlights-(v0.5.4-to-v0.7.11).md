@@ -11,7 +11,7 @@ You can use draw.io online, the offline app, or even draw.io for confluence. Tha
 
 It also (very excitedly) opens the door for us to add features I thought would take a long time to get to. Things like a state machine simulator or even live visual tracing of a state machine running on embedded hardware.
 
-[More info here.](https://github.com/StateSmith/StateSmith/wiki/Getting-started-using-draw.io-with-StateSmith)
+[More info.](https://github.com/StateSmith/StateSmith/wiki/Getting-started-using-draw.io-with-StateSmith)
 
 
 
@@ -24,7 +24,7 @@ Instead of having to create another directory and C# solution and project, you c
 
 This is great because it allows the code generation script to live directly beside the design files and generated .c/.h file.
 
-[More info here.](https://github.com/StateSmith/StateSmith/wiki/Using-c%23-script-files-(.CSX)-instead-of-solutions-and-projects)
+[More info.](https://github.com/StateSmith/StateSmith/wiki/Using-c%23-script-files-(.CSX)-instead-of-solutions-and-projects)
 
 ## Simplified API
 If you aren't using any advanced features of StateSmith, this is all you need:
@@ -42,7 +42,9 @@ runner.Run();
 # Support User Customization
 StateSmith now allows user code gen scripts to modify the StateMachine before the code generation step. This allows you to add custom features, validations, whatever you might need. [This example project](https://github.com/StateSmith/StateSmith-examples/tree/main/modding-logging) shows how to easily add custom logging to specific states.
 
-https://github.com/StateSmith/StateSmith-examples/tree/main/modding-logging
+![image](https://user-images.githubusercontent.com/274012/218220101-c466cfbd-59c2-427e-875a-8f2e0cba0a13.png)
+
+[More info.](https://github.com/StateSmith/StateSmith-examples/tree/main/modding-logging)
 
 
 
