@@ -30,7 +30,7 @@ Make sure your .csx file doesn't contain windows new line characters \r\n or you
 
 ![image](https://user-images.githubusercontent.com/274012/213876487-68f56af4-aca8-465a-9dab-02cbff453254.png)
 
-If you run into this, the vscode command `Change End of Line Sequence` and select `LF`.
+If you run into this, use the vscode command `Change End of Line Sequence` and select `LF`.
 
 ## Running a C# script file - Windows Specific
 If you registered dotnet-script with `dotnet script register`, then you can also call the script file from the command line:
