@@ -19,7 +19,7 @@ You can choose to hide a `$choice` label.
 ## Initial States, Entry Points and Exit Points now behave like Choice Points
 StateSmith 0.5.9 had a limitation of a single transition for initial states, entry points, exit points, but this has been lifted. These pseudo states now behave a lot like Choice Points.
 
-![picture 8](images/initial-state-choice.png)  
+![image](https://user-images.githubusercontent.com/274012/218221874-4f358815-d819-4f40-8352-94f6de15c11a.png)
 
 ```
 Dispatch event EV5
@@ -46,9 +46,6 @@ Enter S1.
 ```
 *Above from Spec2Sm specification tests.*
 
-![picture 6](./images/entry-point-choice.png)  
+![image](https://user-images.githubusercontent.com/274012/218221898-0cde705e-af3d-4822-8a33-a4b078ca5565.png)
 
-![picture 7](./images/exit-point-choice.png)  
-
-https://github.com/StateSmith/StateSmith/issues/40
-
+![image](https://user-images.githubusercontent.com/274012/218221926-5508bd8e-1935-43fc-9142-65679e3b9626.png)
