@@ -42,7 +42,7 @@ runner.Run();
 # Support User Customization
 StateSmith now allows user code gen scripts to modify the StateMachine before the code generation step. This allows you to add custom features, validations, whatever you might need. [This example project](https://github.com/StateSmith/StateSmith-examples/tree/main/modding-logging) shows how to easily add custom logging to specific states.
 
-![image](https://user-images.githubusercontent.com/274012/218220101-c466cfbd-59c2-427e-875a-8f2e0cba0a13.png)
+![image](https://user-images.githubusercontent.com/274012/218220287-9cdaf1ec-99e4-4581-9f76-0478328639cd.png)
 
 [More info.](https://github.com/StateSmith/StateSmith-examples/tree/main/modding-logging)
 
