@@ -1,0 +1,25 @@
+Hi everyone,
+
+It's been about 5 months since StateSmith was initially released and we've got a lot of awesome improvements!
+
+# draw.io
+The biggest news is that we now have draw.io support and a plugin for it! It's working really well!
+
+You can use draw.io online, the offline app, or even draw.io for confluence. That said, you'll get the best experience using the vscode draw.io extension with the StateSmith plugin. You can now do everything from a single editor! Design your state machine, run the StateSmith code gen, compile and test.
+
+![image](https://user-images.githubusercontent.com/274012/218214303-0e81dff4-af95-4e94-80fc-f41040c34e90.png)
+
+It also (very excitedly) opens the door for us to add features I thought would take a long time to get to. Things like a state machine simulator or even live visual tracing of a state machine running on embedded hardware.
+
+[More info here.](https://github.com/StateSmith/StateSmith/wiki/Getting-started-using-draw.io-with-StateSmith)
+
+# C# scripts and simplified API
+C# script files (*.csx) allow user scripts to be much less intrusive in your source code.
+
+Instead of having to create another directory and C# solution and project, you can create a single small C# script file like shown below:
+
+![image](https://user-images.githubusercontent.com/274012/218100717-b825ed2e-3c16-4036-b248-6e90bf6ee07f.png)
+
+This is great because it allows the code generation script to live directly beside the design files and generated .c/.h file.
+
+[More info here.](https://github.com/StateSmith/StateSmith/wiki/Using-c%23-script-files-(.CSX)-instead-of-solutions-and-projects)
