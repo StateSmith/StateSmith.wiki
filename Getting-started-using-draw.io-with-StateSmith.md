@@ -1,5 +1,11 @@
-
 # Intro
+You can use draw.io online, the offline app, or even draw.io for confluence. That said, you'll get the best experience using the vscode draw.io extension with the StateSmith plugin. You can now do everything from a single editor! Design your state machine, run the StateSmith code gen, compile and test.
+
+It also (very excitedly) opens the door for us to add features I thought would take a long time to get to. Things like a state machine simulator or even live visual tracing of a state machine running on embedded hardware.
+
+![image](https://user-images.githubusercontent.com/274012/218110836-61a19871-9b07-48fa-81f5-bf21569dea69.png)
+
+# Plugin
 `draw.io` is amazing, but currently lacks functionality for nested/hierarchical state machine designs. You might not care if you are working with a relatively flat state machine.
 
 The [StateSmith-drawio-plugin](https://github.com/StateSmith/StateSmith-drawio-plugin) adds helpful functionality and also some ready made states and state machines.
@@ -20,7 +26,7 @@ This isn't technically required, but it makes life easy and it is pretty excelle
 
 
 # Quick start
-Download StateSmith project from TODO, extract and open vscode in `examples\_other\Tutorial1-drawio-blank` directory.
+Download the [StateSmith draw.io example](https://github.com/StateSmith/example-drawio-1), extract and open vscode in the directory.
 
 Open the `src/Tutorial1Sm.drawio.svg` file, the `vscode-drawio` extension will ask you if you want to load the `StateSmith-drawio-plugin`:
 
