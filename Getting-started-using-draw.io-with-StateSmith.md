@@ -12,6 +12,8 @@ The [StateSmith-drawio-plugin](https://github.com/StateSmith/StateSmith-drawio-p
 
 Can't use the plugin? Using `draw.io` for confluence? See section near bottom. The core StateSmith library that reads `draw.io` files does not require use of the plugin. It's just handy.
 
+---
+
 # Requirements
 ## Installation instructions
 Meet the basic StateSmith [install requirements](https://github.com/StateSmith/StateSmith/wiki/StateSmith-install-requirements)
@@ -24,6 +26,7 @@ https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio
 
 This isn't technically required, but it makes life easy and it is pretty excellent! See later sections on how to use the plugin with the draw.io website and offline application.
 
+---
 
 # Quick start
 Download the [StateSmith draw.io example](https://github.com/StateSmith/example-drawio-1), extract and open vscode in the directory.
@@ -44,9 +47,10 @@ The left sidebar should show StateSmith shapes. You can drag these onto your dra
 
 ![image](https://user-images.githubusercontent.com/274012/213781590-ba712035-2f98-44cd-bc70-0d480cb6451e.png)
 
-Note: you don't have to use these shapes for StateSmith to work with draw.io files, but they are pretty handy.
+You don't have to use these shapes for StateSmith to work with draw.io files, but they are pretty handy.
 
-Note: you can style these shapes however you want. StateSmith doesn't care **EXCEPT** for text nodes like below that set the parent node's event handlers. Those text nodes must have have matching style elements (in any order): `fillColor=none;gradientColor=none;strokeColor=none;resizable=0;movable=0;deletable=0;rotatable=0;`. You can safely change their font family, size and stuff.
+### Restrictions on styling ⚠
+You can style the draw.io shapes however you want. StateSmith doesn't care **EXCEPT** for text nodes like below that set the parent node's event handlers. Those text nodes must have have matching style elements (in any order): `fillColor=none;gradientColor=none;strokeColor=none;resizable=0;movable=0;deletable=0;rotatable=0;`. You can safely change their font family, size and stuff.
 
 ![inner-text-node-styling](https://user-images.githubusercontent.com/274012/213781430-60e8d8d1-54c1-490f-b603-be1484c36b7c.gif)
 
