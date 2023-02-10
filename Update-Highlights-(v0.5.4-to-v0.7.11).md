@@ -68,3 +68,27 @@ This is a really handy feature for deeply nested state machines. It allows you t
 
 
 
+# History States - Shallow, Deep, Custom
+This comes directly from a [user suggestion](https://github.com/StateSmith/StateSmith/issues/56).
+
+![image](https://user-images.githubusercontent.com/274012/218223084-b3c06acf-b3b2-4569-981b-9f86769aecae.png)
+
+[More info.](https://github.com/StateSmith/StateSmith/blob/b3694bc2f725e1db89573f719eac21e9e1a1a363/docs/history-vertex.md)
+
+
+
+
+# Choice Pseudo States
+![image](https://user-images.githubusercontent.com/274012/218222587-8ca3817f-f6d5-4c72-a35c-a7a4d29ab9cd.png)
+
+[More info.](https://github.com/StateSmith/StateSmith/wiki/Choice-Pseudo-States)
+
+
+
+# Initial States, Entry Points and Exit Points now behave like Choice Points
+![image](https://user-images.githubusercontent.com/274012/218222633-b46e22b4-c6f6-47e8-a9d7-02cadd4bab99.png)
+
+[More info.](https://github.com/StateSmith/StateSmith/wiki/Choice-Pseudo-States)
+
+
+
