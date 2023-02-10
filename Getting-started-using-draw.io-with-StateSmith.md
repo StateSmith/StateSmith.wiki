@@ -28,7 +28,7 @@ This isn't technically required, but it makes life easy and it is pretty excelle
 ---
 
 # Quick start
-Download the [StateSmith draw.io example](https://github.com/StateSmith/example-drawio-1), extract and open vscode in the directory.
+Download the [StateSmith draw.io example](https://github.com/StateSmith/example-drawio-1/archive/refs/heads/main.zip), extract and open vscode in the directory.
 
 Open the `src/Tutorial1Sm.drawio.svg` file, the `vscode-drawio` extension will ask you if you want to load the `StateSmith-drawio-plugin`:
 
