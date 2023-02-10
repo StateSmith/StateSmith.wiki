@@ -41,7 +41,7 @@ public abstract class Vertex
 The root vertices are then searched for the StateMachine Vertex to use (diagrams can define more than 1).
 
 ## Step 4
-The StateMachine Vertex is then goes through a transformation pipeline ([SmTransformer](https://github.com/StateSmith/StateSmith/blob/24d57b3bf5bebea3d1b2a494521da28a64159d91/src/StateSmith/Runner/StandardSmTransformer.cs)) to support various features and get ready for code generation.
+The StateMachine Vertex then goes through a transformation pipeline ([SmTransformer](https://github.com/StateSmith/StateSmith/blob/24d57b3bf5bebea3d1b2a494521da28a64159d91/src/StateSmith/Runner/StandardSmTransformer.cs)) to support various features and get ready for code generation.
 
 The transformation pipeline can easily be modified by user scripts. This will allow you to add custom features, validations, whatever you might need. [This example project](https://github.com/StateSmith/StateSmith-examples/tree/main/modding-logging) shows how to easily add custom logging to specific states.
 
