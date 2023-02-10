@@ -3,11 +3,11 @@ Hi everyone,
 It's been about 5 months since StateSmith was initially released and we've got a lot of awesome improvements!
 
 
-# Breaking Changes
+# Minor Breaking Changes
 A few namespaces were refactored that will affect user code generation scripts. Here's
   - replace `using StateSmith.Compiling;` with `using StateSmith.SmGraph;`
   - replace `using StateSmith.compiling;` with `using StateSmith.SmGraph;`
-  - replace `using StateSmith.output` with `using StateSmith.Output`
+  - replace `using StateSmith.output;` with `using StateSmith.Output`
 
 https://github.com/StateSmith/StateSmith/blob/main/CHANGELOG.md?plain=1#L69-L73
 
