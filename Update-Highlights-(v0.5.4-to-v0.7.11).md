@@ -2,6 +2,18 @@ Hi everyone,
 
 It's been about 5 months since StateSmith was initially released and we've got a lot of awesome improvements!
 
+
+# Breaking Changes
+A few namespaces were refactored that will affect user code generation scripts. Here's
+  - replace `using StateSmith.Compiling;` with `using StateSmith.SmGraph;`
+  - replace `using StateSmith.compiling;` with `using StateSmith.SmGraph;`
+  - replace `using StateSmith.output` with `using StateSmith.Output`
+
+https://github.com/StateSmith/StateSmith/blob/main/CHANGELOG.md?plain=1#L69-L73
+
+Now onto the fun stuff!
+
+
 # draw.io
 The biggest news is that we now have draw.io support and a plugin for it! It's working really well!
 
@@ -94,15 +106,6 @@ StateSmith 0.5.9 had a limitation of a single transition for initial states, ent
 
 [More info.](https://github.com/StateSmith/StateSmith/wiki/Choice-Pseudo-States)
 
-
-
-# Breaking Changes
-A few namespaces were organized and renamed that will affect user code generation scripts:
-  - `using StateSmith.Compiling;` ---> `using StateSmith.SmGraph;`
-  - `using StateSmith.compiling;` ---> `using StateSmith.SmGraph;`
-  - `using StateSmith.output` ---> `using StateSmith.Output`
-
-https://github.com/StateSmith/StateSmith/blob/main/CHANGELOG.md?plain=1#L69-L73
 
 
 
