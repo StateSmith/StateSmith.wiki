@@ -86,6 +86,7 @@ It will also create an `omnisharp.json` file for vscode. The `omnisharp.json` fi
 
 Now use the vscode command pallette to run `OmniSharp: Restart OmniSharp` or restart vscode and you should be good to go.
 
+# Troubleshooting
 ## Troubleshooting - no intellisense for `.csx` files 
 If you've done all the above steps, you might need to tell `OmniSharp` which project to select. 
 
@@ -95,4 +96,17 @@ This problem can happen if `OmniSharp` auto selects the a Visual Studio solution
 
 ![omnisharp-select-project](https://user-images.githubusercontent.com/274012/213774300-6ac92e36-a521-4387-9250-84a790896fd8.gif)
 
+## Troubleshooting - can't upgrade StateSmith nuget
+I've run into this a few times when I want to use the latest StateSmith nuget that was released within the last few minutes.
 
+You might see an error message like this:
+
+```
+Unable to restore packages from 'C:\Users\your_user\AppData\Local\Temp\dotnet-script\C\Users\adamf\Documents\adam\code\ss\example-drawio-1\.\src\net6.0\script.csproj'
+Make sure that all script files contains valid NuGet references
+```
+
+It appears to be a caching issue. Run the below command to fix.
+```
+dotnet nuget locals all --clear
+```
