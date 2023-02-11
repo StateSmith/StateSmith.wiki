@@ -40,7 +40,7 @@ The initial release of StateSmith didn't have a core code base that was ready fo
 
 
 # C# scripts
-C# script files (*.csx) allow user scripts to be much less intrusive in your source code.
+C# script files (*.csx) are another huge improvement. They allow user StateSmith scripts to be much less intrusive in your source code.
 
 Instead of having to create another directory and C# solution and project, you can create a single small C# script file like shown below:
 
