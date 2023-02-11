@@ -1,5 +1,5 @@
 # Recommended IDE
-I recommend the free edition of [Visual Studio](https://visualstudio.microsoft.com/downloads/). It is much better that vscode for hacking on StateSmith It is `free` for open source collaborators.
+I recommend the free edition of [Visual Studio](https://visualstudio.microsoft.com/downloads/). It is much better that vscode for hacking on large projects like StateSmith. It is `free` for open source collaborators.
 
 
 # Testing
