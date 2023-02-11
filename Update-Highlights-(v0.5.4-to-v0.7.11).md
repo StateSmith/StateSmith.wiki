@@ -52,7 +52,7 @@ This is great because it allows the code generation script to live directly besi
 
 [More info.](https://github.com/StateSmith/StateSmith/wiki/Using-c%23-script-files-(.CSX)-instead-of-solutions-and-projects)
 
-## Simplified API
+# Simplified API
 If you aren't using any advanced features of StateSmith, this is all you need:
 ```C#
 #!/usr/bin/env dotnet-script
