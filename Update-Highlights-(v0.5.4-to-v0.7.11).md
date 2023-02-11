@@ -37,6 +37,8 @@ Join us on [discord](https://discord.com/channels/1056394875278462996/1056394875
 
 The initial release of StateSmith didn't have a core code base that was ready for collaboration, but it is pretty decent right now. The internals have been heavily refactored and are ready for contributors to start hacking on and improving.  I'll be shifting my focus from developing features on my own to supporting contributors.
 
+[More info](https://github.com/StateSmith/StateSmith/wiki/Contributing)
+
 
 
 # C# scripts
