@@ -1,6 +1,11 @@
 # Recommended IDE
 I recommend the free edition of [Visual Studio](https://visualstudio.microsoft.com/downloads/). It is much better that vscode for hacking on large projects like StateSmith. It is `free` for open source collaborators.
 
+# Using Linux or vscode
+`cd` or open vscode in the StateSmith `./src` directory.
+
+Run command `dotnet build` to build. Might need to run it a few times for everything to get resolved.
+Run command `dotnet test` to test.
 
 # Testing
 
@@ -31,3 +36,4 @@ Then use git to see if any of the example projects generated new code.
 
 https://github.com/StateSmith/StateSmith/blob/b7be4c5f6c4b3c06b50e851db381a4811c2bfeb3/examples/code-gen-all.sh
 
+## Specification Tests
