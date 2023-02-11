@@ -131,4 +131,4 @@ More documentation will be coming for this. If you are keen now, hit us up on [d
 
 
 # A few more too...
-And more... https://github.com/StateSmith/StateSmith/blob/main/CHANGELOG.md
+https://github.com/StateSmith/StateSmith/blob/main/CHANGELOG.md
