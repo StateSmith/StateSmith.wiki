@@ -12,5 +12,8 @@ In the meantime, give [How StateSmith Works](https://github.com/StateSmith/State
 ## Building Source and Running Tests
 https://github.com/StateSmith/StateSmith/wiki/Building-Source-and-Running-Tests
 
+## Feature planning
+https://github.com/orgs/StateSmith/projects/1
+
 ## Have a feature in mind?
 Share the idea on discord or open a new issue so we can discuss and plan it out.
