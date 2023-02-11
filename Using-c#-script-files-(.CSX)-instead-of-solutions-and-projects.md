@@ -102,7 +102,7 @@ I've run into this a few times when I want to use the latest StateSmith nuget th
 You might see an error message like this:
 
 ```
-Unable to restore packages from 'C:\Users\your_user\AppData\Local\Temp\dotnet-script\C\Users\adamf\Documents\adam\code\ss\example-drawio-1\.\src\net6.0\script.csproj'
+Unable to restore packages from 'C:\Users\your_user\AppData\Local\Temp\dotnet-script\C\Users\some_path\your_project_dir\.\src\net6.0\script.csproj'
 Make sure that all script files contains valid NuGet references
 ```
 
