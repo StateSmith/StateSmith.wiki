@@ -9,5 +9,8 @@ I'll be publishing video tutorials for end users as well as core contributors so
 
 In the meantime, give [How StateSmith Works](https://github.com/StateSmith/StateSmith/wiki/How-StateSmith-Works) a read and explore the various information in this wiki and the other [StateSmith repos](https://github.com/StateSmith).
 
+## Building Source and Running Tests
+https://github.com/StateSmith/StateSmith/wiki/Building-Source-and-Running-Tests
+
 ## Have a feature in mind?
 Share the idea on discord or open a new issue so we can discuss and plan it out.
