@@ -3,7 +3,27 @@ Hi everyone,
 It's been about 5 months since StateSmith was initially released and we've got a lot of awesome improvements!
 
 
-# Minor Breaking Changes
+![image](https://user-images.githubusercontent.com/274012/218263552-cd4d1510-8824-496a-afe1-896f61cd0289.png)
+![image](https://user-images.githubusercontent.com/274012/218209851-c904835e-0989-40ce-8868-4f1ac964cbe8.png)
+![image](https://user-images.githubusercontent.com/274012/218264022-e29afff0-7f42-4159-bb7b-a0818be5b972.png)
+
+🎉 The biggest news is that we now have `draw.io` support and a plugin for it! It's working really well!
+
+⭐ Collaboration ready - Join us on [discord](https://discord.com/channels/1056394875278462996/1056394875278462999). StateSmith's core has been significantly cleaned up and is ready for collaboration. I'll be spending more time on [documentation](https://github.com/StateSmith/StateSmith/wiki) and [creating videos](https://www.youtube.com/@statesmith).
+
+💻The other massive improvement is that the workflow is way nicer with `dotnet script`.
+
+*Details follow...*
+
+<br/>
+
+---
+
+<br/>
+
+
+
+# Migration Guide
 A few namespaces were refactored that will affect user code generation scripts. Here is how to update your existing projects:
   - replace `using StateSmith.Compiling;` with `using StateSmith.SmGraph;`
   - replace `using StateSmith.compiling;` with `using StateSmith.SmGraph;`
@@ -13,12 +33,15 @@ https://github.com/StateSmith/StateSmith/blob/main/CHANGELOG.md?plain=1#L69-L73
 
 Now onto the fun stuff!
 
+<br/>
+
+
+
+
 
 
 
 # draw.io
-The biggest news is that we now have draw.io support and a plugin for it! It's working really well!
-
 You can use draw.io online, the offline app, or even draw.io for confluence. That said, you'll get the best experience using the vscode draw.io extension with the StateSmith plugin. You can now do everything from a single editor! Design your state machine, run the StateSmith code gen, compile and test.
 
 ![image](https://user-images.githubusercontent.com/274012/218214303-0e81dff4-af95-4e94-80fc-f41040c34e90.png)
@@ -26,6 +49,9 @@ You can use draw.io online, the offline app, or even draw.io for confluence. Tha
 It also (very excitedly) opens the door for us to add features I thought would take a long time to get to. Things like a state machine simulator or even live visual tracing of a state machine running on embedded hardware.
 
 [More info.](https://github.com/StateSmith/StateSmith/wiki/Getting-started-using-draw.io-with-StateSmith)
+
+<br/>
+
 
 
 
@@ -35,9 +61,13 @@ It also (very excitedly) opens the door for us to add features I thought would t
 
 Join us on [discord](https://discord.com/channels/1056394875278462996/1056394875278462999) or [github discussions](https://github.com/StateSmith/StateSmith/discussions).
 
-The initial release of StateSmith didn't have a core code base that was ready for collaboration, but it is pretty decent right now. The internals have been heavily refactored and are ready for contributors to start hacking on and improving.  I'll be shifting my focus from developing features on my own to supporting contributors.
+The initial release of StateSmith didn't have a core code base that was ready for collaboration, but it is pretty decent right now. The internals have been heavily refactored and are ready for contributors to start hacking on and improving.  I'll be shifting my focus from developing features on my own to supporting contributors, [documentation](https://github.com/StateSmith/StateSmith/wiki) and [creating videos](https://www.youtube.com/@statesmith).
 
 [More info](https://github.com/StateSmith/StateSmith/wiki/Contributing)
+
+<br/>
+
+
 
 
 
@@ -52,6 +82,10 @@ This is great because it allows the code generation script to live directly besi
 
 [More info.](https://github.com/StateSmith/StateSmith/wiki/Using-c%23-script-files-(.CSX)-instead-of-solutions-and-projects)
 
+<br/>
+
+
+
 # Simplified API
 If you aren't using any advanced features of StateSmith, this is all you need:
 ```C#
@@ -63,6 +97,9 @@ SmRunner runner = new(diagramPath: "MySm.drawio.svg");
 runner.Run();
 ```
 
+<br/>
+
+
 
 
 # Support User Customization
@@ -71,6 +108,8 @@ StateSmith now allows user code gen scripts to modify the StateMachine before th
 ![image](https://user-images.githubusercontent.com/274012/218220287-9cdaf1ec-99e4-4581-9f76-0478328639cd.png)
 
 [More info.](https://github.com/StateSmith/StateSmith-examples/tree/main/modding-logging)
+
+<br/>
 
 
 
@@ -83,6 +122,9 @@ This comes directly from a user suggestion.
 
 [More info.](https://github.com/StateSmith/StateSmith/wiki/Diagram-Based-Render-Config)
 
+<br/>
+
+
 
 
 
@@ -92,6 +134,10 @@ This is a really handy feature for deeply nested state machines. It allows you t
 ![image](https://user-images.githubusercontent.com/274012/218220832-27f966ad-105e-4bb1-9484-4a92332b4341.png) 
 ![image](https://user-images.githubusercontent.com/274012/218220956-b65ec920-1912-48c1-8f6f-d8d8cd403729.png)
 
+<br/>
+
+
+
 
 
 # History States - Shallow, Deep, Custom
@@ -100,6 +146,9 @@ This comes directly from a [user suggestion](https://github.com/StateSmith/State
 ![image](https://user-images.githubusercontent.com/274012/218223084-b3c06acf-b3b2-4569-981b-9f86769aecae.png)
 
 [More info.](https://github.com/StateSmith/StateSmith/blob/b3694bc2f725e1db89573f719eac21e9e1a1a363/docs/history-vertex.md)
+
+<br/>
+
 
 
 
@@ -111,6 +160,10 @@ StateSmith now supports Choice Pseudo States / Choice Points with else.
 
 [More info.](https://github.com/StateSmith/StateSmith/wiki/Choice-Pseudo-States)
 
+<br/>
+
+
+
 
 
 # Initial States, Entry Points and Exit Points now behave like Choice Points
@@ -120,6 +173,10 @@ StateSmith 0.5.9 had a limitation of a single transition for initial states, ent
 
 [More info.](https://github.com/StateSmith/StateSmith/wiki/Choice-Pseudo-States)
 
+<br/>
+
+
+
 
 
 # Deep User Customization
@@ -127,7 +184,7 @@ The core of StateSmith has been modified to use Dependency Injection so that use
 
 More documentation will be coming for this. If you are keen now, hit us up on [discord](https://discord.com/channels/1056394875278462996/1056394875278462999).
 
-
+<br/>
 
 
 # A few more too...
