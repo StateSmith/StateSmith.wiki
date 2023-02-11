@@ -4,7 +4,7 @@ It's been about 5 months since StateSmith was initially released and we've got a
 
 
 # Minor Breaking Changes
-A few namespaces were refactored that will affect user code generation scripts. Here's
+A few namespaces were refactored that will affect user code generation scripts. Here is how to update your existing projects:
   - replace `using StateSmith.Compiling;` with `using StateSmith.SmGraph;`
   - replace `using StateSmith.compiling;` with `using StateSmith.SmGraph;`
   - replace `using StateSmith.output;` with `using StateSmith.Output`
@@ -12,6 +12,8 @@ A few namespaces were refactored that will affect user code generation scripts. 
 https://github.com/StateSmith/StateSmith/blob/main/CHANGELOG.md?plain=1#L69-L73
 
 Now onto the fun stuff!
+
+
 
 
 # draw.io
@@ -24,6 +26,16 @@ You can use draw.io online, the offline app, or even draw.io for confluence. Tha
 It also (very excitedly) opens the door for us to add features I thought would take a long time to get to. Things like a state machine simulator or even live visual tracing of a state machine running on embedded hardware.
 
 [More info.](https://github.com/StateSmith/StateSmith/wiki/Getting-started-using-draw.io-with-StateSmith)
+
+
+
+
+# Collaboration Ready
+![image](https://user-images.githubusercontent.com/274012/218209851-c904835e-0989-40ce-8868-4f1ac964cbe8.png)
+
+Join us on [discord](https://discord.com/channels/1056394875278462996/1056394875278462999) or [github discussions](https://github.com/StateSmith/StateSmith/discussions).
+
+The initial release of StateSmith didn't have a core code base that was ready for collaboration, but it is pretty decent right now. The internals have been heavily refactored and are ready for contributors to start hacking on and improving.  I'll be shifting my focus from developing features on my own to supporting contributors.
 
 
 
@@ -105,6 +117,13 @@ StateSmith 0.5.9 had a limitation of a single transition for initial states, ent
 ![image](https://user-images.githubusercontent.com/274012/218222633-b46e22b4-c6f6-47e8-a9d7-02cadd4bab99.png)
 
 [More info.](https://github.com/StateSmith/StateSmith/wiki/Choice-Pseudo-States)
+
+
+
+# Deep User Customization
+The core of StateSmith has been modified to use Dependency Injection so that users can swap in their own code generation classes, or customize almost any aspect of how StateSmith works.
+
+More documentation will be coming for this. If you are keen now, hit us up on [discord](https://discord.com/channels/1056394875278462996/1056394875278462999).
 
 
 
