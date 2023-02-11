@@ -29,7 +29,7 @@ A few namespaces were refactored that will affect user code generation scripts. 
   - replace `using StateSmith.compiling;` with `using StateSmith.SmGraph;`
   - replace `using StateSmith.output;` with `using StateSmith.Output`
 
-https://github.com/StateSmith/StateSmith/blob/main/CHANGELOG.md?plain=1#L69-L73
+Changes like these are detailed in the [changelog](https://github.com/StateSmith/StateSmith/blob/main/CHANGELOG.md?plain=1#L69-L73).
 
 Now onto the fun stuff!
 
@@ -97,6 +97,8 @@ SmRunner runner = new(diagramPath: "MySm.drawio.svg");
 runner.Run();
 ```
 
+[Try it out here.](https://github.com/StateSmith/example-drawio-1)
+
 <br/>
 
 
@@ -133,6 +135,8 @@ This is a really handy feature for deeply nested state machines. It allows you t
 
 ![image](https://user-images.githubusercontent.com/274012/218220832-27f966ad-105e-4bb1-9484-4a92332b4341.png) 
 ![image](https://user-images.githubusercontent.com/274012/218220956-b65ec920-1912-48c1-8f6f-d8d8cd403729.png)
+
+[More info.](https://github.com/StateSmith/StateSmith/wiki/$mod-prefix)
 
 <br/>
 
