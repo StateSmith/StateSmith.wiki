@@ -23,5 +23,5 @@ It's been about 5 months since StateSmith was initially released and we've got a
 1. [Using c# script files (.CSX) instead of solutions and projects](https://github.com/StateSmith/StateSmith/wiki/Using-c%23-script-files-(.CSX)-instead-of-solutions-and-projects)
 1. [Getting started using draw.io with StateSmith](https://github.com/StateSmith/StateSmith/wiki/Getting-started-using-draw.io-with-StateSmith)
 
-# Going Deeper
+## Going Deeper
 1. [How StateSmith Works](https://github.com/StateSmith/StateSmith/wiki/How-StateSmith-Works)
