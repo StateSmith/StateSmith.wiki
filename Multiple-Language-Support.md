@@ -70,4 +70,4 @@ This will work for all languages except Python (until 3.10) and Lua.
 
 
 ## Switch Statements
-Most languages support this. Python does starting at 3.10, but can use dictionaries before that.
+Most languages support this. Python does starting at 3.10, but can use dictionaries before that. Lua doesn't and would need to use a mapping.
