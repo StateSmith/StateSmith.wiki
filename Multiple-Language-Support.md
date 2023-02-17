@@ -20,7 +20,7 @@ The current planned approach is to split the code generation (SmCodeGen) step in
 
 At least that's the plan. It's going to be tricky...
 
-We can also have specialized code generators that only work for particular languages. I'd rather not though as it increases the maintenance effort.
+We can also have specialized code generators that only work for particular languages. I'd like to limit these though as it increases the maintenance effort.
 
 ## Function Pointers
 C supports raw function pointers which are great for speed. Most other languages listed do not.
