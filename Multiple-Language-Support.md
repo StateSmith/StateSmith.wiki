@@ -23,6 +23,9 @@ At least that's the plan. It's going to be tricky...
 
 We can also have specialized code generators that only work for particular languages. I'd like to limit these though as it increases the maintenance effort.
 
+## Generalized State Handler Lookup
+It would be helpful if Smc Algorithms could output state handler lookup code based on function pointers/lambda's or based on index.
+
 ## Function Pointers
 C supports raw function pointers which are great for speed. Most other languages listed do not.
 
@@ -48,7 +51,7 @@ This might work well. Instead of having lambdas that call functions, just define
 ```
 
 ## Index to Functions
-An alternative to using function pointers/delegates is to use function indexes something like below:
+An alternative to using function pointers/delegates is to use function indexes something like below.
 
 
 ```c
@@ -65,9 +68,14 @@ void execute_func_id(Spec1Sm* self, int func_id)
 }
 ```
 
-This has the benefit of also saving RAM for embedded C targets. Enum size (probably 1 byte) vs function pointer size (usually 4 bytes) multiplied by element count of `Spec1Sm_Func current_event_handlers[Spec1Sm_EventIdCount];`.
+### Pros
+* This has the benefit of also saving RAM for embedded C targets. Enum size (probably 1 byte) vs function pointer size (usually 4 bytes) multiplied by element count of `Spec1Sm_Func current_event_handlers[Spec1Sm_EventIdCount];`.
+* This will work for all languages except Python (until 3.10) and Lua.
+* Safer (no function pointer that can be corrupted).
 
-This will work for all languages except Python (until 3.10) and Lua.
+### Cons
+* Slower
+* Less enjoyable to debug (jumps around a bit more).
 
 
 ## Switch Statements
