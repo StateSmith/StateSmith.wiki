@@ -1,5 +1,5 @@
 Languages to support soon:
-1. C99 (C++ too although not idiomatic)
+1. ✅ C99 (C++ too although not idiomatic)
 1. C#
 1. js (web would be really helpful)
 1. Java (android)
