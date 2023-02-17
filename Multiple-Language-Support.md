@@ -36,8 +36,13 @@ https://stackoverflow.com/questions/39346343/java-equivalent-of-c-sharp-delegate
 ## Static Lambdas/Function Objects
 This might work well. Instead of having lambdas that call functions, just define it all in the lambda:
 ```c#
-    private static Action<MySm1> S1_do = (MySm1 sm) => {
+// c#
+    private static readonly Action<MySm1> S1_do = (MySm1 sm) => {
         // code here
+    };
+
+    private static readonly DelegateFunc S2_do = (MySm1 sm) => {
+        // code...
     };
 ```
 
