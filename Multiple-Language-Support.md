@@ -5,6 +5,7 @@ Languages to support soon:
 1. Java (android)
 1. TypeScript
 1. python 3
+1. verilog
 
 Other's to support:
 1. go
