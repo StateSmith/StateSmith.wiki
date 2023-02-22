@@ -11,20 +11,36 @@ The below image shows 3 different types of behaviors:
 
 ## General Behavior Syntax
 Each state behavior can have:
-- a **trigger**: can be `enter`, `exit`, an event like `do` or a user specified event. User events can be any identifier that is a valid variable name. Regex: `[a-zA-z_]\w*`
-- a **guard** condition: any code that will evaluate to a boolean. If it evaluates to false, the behavior is not taken. Guard code should not have any side effects.
-- an **action**: code that will be executed if the behavior is taken.
-- a **transition** : transitions are drawn in the diagram.
+- an optional **trigger**: can be `enter`, `exit`, an event like `do` or a user specified event. User events can be any identifier that is a valid variable name. Regex: `[a-zA-z_]\w*`
+- an optional **guard** condition: any code that will evaluate to a boolean. If it evaluates to false, the behavior is not taken. Guard code should not have any side effects.
+- an optional **action**: code that will be executed if the behavior is taken.
+- an optional **transition** : transitions are drawn in the diagram.
 
-The syntax follows the UML 2.0 state machine syntax with a few improvements.
+The syntax is based on the UML 2.0 state machine syntax with a few improvements.
 
-`trigger(s)` `[` `guard_code` `]` `/` `action-code`
+![image](https://user-images.githubusercontent.com/274012/220519772-bc2ca3b2-99da-4534-adfd-9e3917c35414.png)
 
-Examples:
-- `SOME_EVENT1 [some_guard_code] / some_action();`
-- `SOME_EVENT2 [some_guard_code()]`
-- `BLINK` - blink event
-- `[some_guard_code] / some_action();`
-- `[some_guard_code]`
-- `/ some_action();`
-- `/ { some_action(); more_action(); }`
+Some examples:
+
+![image](https://user-images.githubusercontent.com/274012/220519806-59c371a6-6b29-448e-977d-9f11241c05b3.png)
+
+## Advanced Behavior Syntax
+You can also [order a state's behaviors.](https://github.com/StateSmith/StateSmith/blob/main/docs/diagram-features.md#extension-to-uml-support-behavior-ordering)
+
+If a behavior isn't explicitly ordered, it will have a really high order number. Lower orders are executed first.
+
+A behavior can may specify a target [entry and/or exit point.](https://github.com/StateSmith/StateSmith/issues/3)
+
+In the below image, `ON3` will first check behavior `1. INCREASE / count++;` and then the transition behavior transition (unordered goes last) to `BOOM`.
+
+![image](https://user-images.githubusercontent.com/274012/220522419-c0c17dd5-956b-48da-9ab6-a9d75fe3133a.png)
+
+
+Here's the full syntax:
+
+![image](https://user-images.githubusercontent.com/274012/220521846-86b95336-a74d-46f3-b483-ec16b239bf37.png)
+
+
+
+
+
