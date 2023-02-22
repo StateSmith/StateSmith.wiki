@@ -27,7 +27,7 @@ Some examples:
 # Advanced Behavior Syntax
 Here's the full syntax:
 
-![image](https://user-images.githubusercontent.com/274012/220524226-21bc58e1-d7fc-4f74-ba8b-b7131c19336a.png)
+![image](https://user-images.githubusercontent.com/274012/220524407-6ea2046e-5298-4ced-9005-78a8c4695df7.png)
 
 ## [Ordering a state's behaviors.](https://github.com/StateSmith/StateSmith/blob/main/docs/diagram-features.md#extension-to-uml-support-behavior-ordering)
 
