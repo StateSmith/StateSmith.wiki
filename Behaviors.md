@@ -9,7 +9,7 @@ The below image shows 3 different types of behaviors:
 
 ![image](https://user-images.githubusercontent.com/274012/220501001-aa0c32cd-9482-46ad-8d9b-e168b16b3de2.png)
 
-## General Behavior Syntax
+# General Behavior Syntax
 Each state behavior can have:
 - an optional **trigger**: can be `enter`, `exit`, an event like `do` or a user specified event. User events can be any identifier that is a valid variable name. Regex: `[a-zA-z_]\w*`
 - an optional **guard** condition: any code that will evaluate to a boolean. If it evaluates to false, the behavior is not taken. Guard code should not have any side effects.
@@ -24,22 +24,22 @@ Some examples:
 
 ![image](https://user-images.githubusercontent.com/274012/220519806-59c371a6-6b29-448e-977d-9f11241c05b3.png)
 
-## Advanced Behavior Syntax
-You can also [order a state's behaviors.](https://github.com/StateSmith/StateSmith/blob/main/docs/diagram-features.md#extension-to-uml-support-behavior-ordering)
+# Advanced Behavior Syntax
+Here's the full syntax:
+
+![image](https://user-images.githubusercontent.com/274012/220521846-86b95336-a74d-46f3-b483-ec16b239bf37.png)
+
+
+## [Ordering a state's behaviors.](https://github.com/StateSmith/StateSmith/blob/main/docs/diagram-features.md#extension-to-uml-support-behavior-ordering)
 
 If a behavior isn't explicitly ordered, it will have a really high order number (1e6). Lower orders are executed first.
-
-A behavior can may specify a target [entry and/or exit point.](https://github.com/StateSmith/StateSmith/issues/3)
 
 In the below image, `ON3` will first check behavior `1. INCREASE / count++;` and then the transition behavior transition (unordered goes last) to `BOOM`.
 
 ![image](https://user-images.githubusercontent.com/274012/220522419-c0c17dd5-956b-48da-9ab6-a9d75fe3133a.png)
 
-
-Here's the full syntax:
-
-![image](https://user-images.githubusercontent.com/274012/220521846-86b95336-a74d-46f3-b483-ec16b239bf37.png)
-
+## A behavior entry and/or exit points
+A behavior can may specify a target [entry and/or exit point.](https://github.com/StateSmith/StateSmith/issues/3)
 
 
 
