@@ -38,7 +38,7 @@ In the below image, `ON3` will first check behavior `1. INCREASE / count++;` and
 
 ![image](https://user-images.githubusercontent.com/274012/220522419-c0c17dd5-956b-48da-9ab6-a9d75fe3133a.png)
 
-## A behavior entry and/or exit points
+## Behavior entry and/or exit points
 A behavior can may specify a target [entry and/or exit point.](https://github.com/StateSmith/StateSmith/issues/3)
 
 
