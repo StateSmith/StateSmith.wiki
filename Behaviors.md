@@ -27,7 +27,7 @@ Some examples:
 ## Advanced Behavior Syntax
 You can also [order a state's behaviors.](https://github.com/StateSmith/StateSmith/blob/main/docs/diagram-features.md#extension-to-uml-support-behavior-ordering)
 
-If a behavior isn't explicitly ordered, it will have a really high order number. Lower orders are executed first.
+If a behavior isn't explicitly ordered, it will have a really high order number (1e6). Lower orders are executed first.
 
 A behavior can may specify a target [entry and/or exit point.](https://github.com/StateSmith/StateSmith/issues/3)
 
