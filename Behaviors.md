@@ -11,7 +11,7 @@ The below image shows 3 different types of behaviors:
 
 # General Behavior Syntax
 Each state behavior can have:
-- an optional **trigger**: can be `enter`, `exit`, an event like `do` or a user specified event. User events can be any identifier that is a valid variable name. Regex: `[a-zA-z_]\w*`
+- an optional **trigger**: can be `enter`, `exit`, an event like `do` or a user specified event. User events can be any identifier that is a valid variable name. Regex: `[a-zA-z_]\w*`. [Version 0.7.15](https://github.com/StateSmith/StateSmith/blob/c305b23fc3851e82e033d8b091de03589c96fac2/CHANGELOG.md?plain=1#L13-L14) also added support for `entry` as an alternative to `enter`.
 - an optional **guard** condition: any code that will evaluate to a boolean. If it evaluates to false, the behavior is not taken. Guard code should not have any side effects.
 - an optional **action**: code that will be executed if the behavior is taken.
 - an optional **transition** : transitions are drawn in the diagram.
