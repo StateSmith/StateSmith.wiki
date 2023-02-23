@@ -11,6 +11,8 @@ The [StateSmith-drawio-plugin](https://github.com/StateSmith/StateSmith-drawio-p
 
 Can't use the plugin? Using `draw.io` for confluence? See section near bottom. The core StateSmith library that reads `draw.io` files does not require use of the plugin. It's just handy.
 
+Also see this [discussion](https://github.com/StateSmith/StateSmith/issues/111) regarding using UML 2.5 shapes.
+
 ---
 
 # Requirements
