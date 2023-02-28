@@ -52,6 +52,8 @@ This might work well. Instead of having lambdas that call functions, just define
 
 ```java
 // java
+// good info: http://www.java2s.com/Tutorials/Java/Java_Lambda/0070__Java_Functional_Interface.htm
+// demo: https://onlinegdb.com/-x7ITd76Y
 class Main {
     @FunctionalInterface
     interface Func { // like C# delegate
