@@ -53,17 +53,20 @@ This might work well. Instead of having lambdas that call functions, just define
 ```java
 // java
 // good info: http://www.java2s.com/Tutorials/Java/Java_Lambda/0070__Java_Functional_Interface.htm
-// demo: https://onlinegdb.com/-x7ITd76Y
+// demo: https://onlinegdb.com/YHzPHes4Vy
 class Main {
     @FunctionalInterface
-    interface Func { // like C# delegate
+    interface Func {
         public int execute(int a, int b);
     }
 
+    public static Func a = (int a, int b) -> { return a + b; };
     public static Func b = (int a, int b) -> { return a + b; };
 
     public static void main(String[] args) {
-        System.out.println("Hello, World! " + b.execute(4, 90)); // note we can't just do `b(4,90)`
+        System.out.println("Hello, World! " + b.execute(4, 90));
+        System.out.println("a == b " + (a == b)); // false
+        System.out.println("a == a " + (a == a)); // true
     }
 }
 ```
