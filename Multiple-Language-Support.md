@@ -41,14 +41,31 @@ https://stackoverflow.com/questions/39346343/java-equivalent-of-c-sharp-delegate
 This might work well. Instead of having lambdas that call functions, just define it all in the lambda:
 ```c#
 // c#
-    private static readonly Action<MySm1> S1_do = (MySm1 sm) => {
-        // code here
-    };
-
     private static readonly DelegateFunc S2_do = (MySm1 sm) => {
         // code...
     };
+
+    private static readonly Action<MySm1> S1_do = (MySm1 sm) => {
+        // code here
+    };
 ```
+
+```java
+// java
+class Main {
+    @FunctionalInterface
+    interface Func { // like C# delegate
+        public int execute(int a, int b);
+    }
+
+    public static Func b = (int a, int b) -> { return a + b; };
+
+    public static void main(String[] args) {
+        System.out.println("Hello, World! " + b.execute(4, 90)); // note we can't just do `b(4,90)`
+    }
+}
+```
+
 
 ## Index to Functions
 An alternative to using function pointers/delegates is to use function indexes something like below.
