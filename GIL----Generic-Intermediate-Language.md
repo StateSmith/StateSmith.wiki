@@ -38,7 +38,7 @@ If we output Function Pointers, higher level languages miss out on a great oppor
 Or they have to convert Function Pointers to Method Pointers, but this is a lot more work. It would probably require another compilation pass to do just this conversion. Slows things down and adds complexity.
 
 ```c#
-// GIL - requires expansion from `burritoCount` to `sm.burritoCount`
+// GIL - function pointer version
 private static readonly Func EAT_BURRITO_right = (UiSm sm) =>
 {
     // EAT_BURRITO behavior
@@ -55,7 +55,7 @@ private static readonly Func EAT_BURRITO_right = (UiSm sm) =>
 ```
 
 ```c#
-// C# - no expansion required
+// C# - more effort to convert to
 private void EAT_BURRITO_right()
 {
     // EAT_BURRITO behavior
@@ -111,6 +111,7 @@ Function pointers are fine when we are targeting the C language, but prevent som
 
 Emulating function pointers in C# looks like this:
 ```c#
+// Requires expansion from `burritoCount` to `sm.burritoCount`
 private static readonly Func EAT_BURRITO_right = (UiSm sm) =>
 {
     // EAT_BURRITO behavior
@@ -129,6 +130,7 @@ private static readonly Func EAT_BURRITO_right = (UiSm sm) =>
 This works OK, but requires that `burritoCount` have an expansion or we have to write `sm.burritoCount` in the diagram. Not the end of the world, but if it was a method instead, then we could simply write `burritoCount` without any expansion at all!
 
 ```c#
+// NO expansion needed!
 private void EAT_BURRITO_right()
 {
     // EAT_BURRITO behavior
