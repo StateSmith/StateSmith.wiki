@@ -23,4 +23,4 @@ At least that's the plan. It's going to be tricky...
 
 We can also have specialized code generators that only work for particular languages. I'd like to limit these though as it increases the maintenance effort.
 
-https://github.com/StateSmith/StateSmith/wiki/GIL----Generic-Intermediate-Language
+https://github.com/StateSmith/StateSmith/wiki/GIL:-Generic-Intermediate-Language
