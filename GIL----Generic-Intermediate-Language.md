@@ -38,7 +38,7 @@ If we output Function Pointers, higher level languages miss out on a great oppor
 Or they have to convert Function Pointers to Method Pointers, but this is a lot more work. It would probably require another compilation pass to do just this conversion. Slows things down and adds complexity.
 
 ```c#
-// GIL
+// GIL - requires expansion from `burritoCount` to `sm.burritoCount`
 private static readonly Func EAT_BURRITO_right = (UiSm sm) =>
 {
     // EAT_BURRITO behavior
@@ -55,7 +55,7 @@ private static readonly Func EAT_BURRITO_right = (UiSm sm) =>
 ```
 
 ```c#
-// C#
+// C# - no expansion required
 private void EAT_BURRITO_right()
 {
     // EAT_BURRITO behavior
