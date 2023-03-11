@@ -71,10 +71,39 @@ private void EAT_BURRITO_right()
 };
 ```
 
-## Decision
-In general, I find it a lot easier to from High Level code to Low Level code so I'm going to try using Method Pointers instead of Function Pointers in GIL.
+## Static Functions Require Knowing Name of `this` Parameter
+Another significant benefit of using Method Pointers is that there is no uncertainty about how to access state machine variables. For example, the history vertex processor needs to
+add behaviors that reference state machine variables. If we output GIL with static functions and function pointers, then the history vertex processor needs to know what the state machine parameter is called.
 
-It also helps simplify the state machine algorithms that output GIL code.
+```c#
+// GIL - History processor needs to know name `sm`
+private static void T7__DH1__HERO_enter(Spec2Sm sm)
+{
+    //...
+
+    // T7__DH1__HERO behavior
+    // enter / { sm.vars.T7__DH1__ALIENS_DETECTED_history = T7__DH1__ALIENS_DETECTED_HistoryId.T7__DH1__HERO; }
+    {
+        // This code is added by history processor, but `sm` name is chosen by state machine algorithm.
+        sm.vars.T7__DH1__ALIENS_DETECTED_history = T7__DH1__ALIENS_DETECTED_HistoryId.T7__DH1__HERO;
+    } // end of behavior for T7__DH1__HERO
+}
+```
+
+```c#
+// GIL - `this` is more convenient for things like History Processor.
+private void T7__DH1__HERO_enter()
+{
+    //...
+
+    // T7__DH1__HERO behavior
+    // enter / { this.vars.T7__DH1__ALIENS_DETECTED_history = T7__DH1__ALIENS_DETECTED_HistoryId.T7__DH1__HERO; }
+    {
+        // History processor can simply use `this`.
+        this.vars.T7__DH1__ALIENS_DETECTED_history = T7__DH1__ALIENS_DETECTED_HistoryId.T7__DH1__HERO;
+    } // end of behavior for T7__DH1__HERO
+}
+```
 
 ## Method Pointers are Amazing for Higher Level Languages
 
@@ -117,7 +146,10 @@ private void EAT_BURRITO_right()
 
 Expansions are great when needed, but we should absolutely avoid them unless required so that we can keep the user experience productive and enjoyable.
 
+## Decision
+In general, I find it a lot easier to convert from High Level code to Low Level code so I'm going to try using Method Pointers instead of Function Pointers in GIL.
 
+It also helps simplify the state machine algorithms that output GIL code.
 
 ---
 
