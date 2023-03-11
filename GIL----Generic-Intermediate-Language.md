@@ -28,8 +28,8 @@ private void TEST2_S2_exit()
 static void TEST2_S2_exit(Sm* sm)
 {
     // adjust pointers for this state's exit
-    sm.currentStateExitHandler = TEST2_ROOT_exit;
-    sm.currentEventHandlers[(int)EventId.EV1] = TEST2_ROOT_ev1;
+    sm->currentStateExitHandler = TEST2_ROOT_exit;
+    sm->currentEventHandlers[(int)EventId.EV1] = TEST2_ROOT_ev1;
 }
 ```
 
