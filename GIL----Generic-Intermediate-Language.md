@@ -4,6 +4,126 @@ The selected state machine algorithm outputs GIL code, and then a transpiler con
 
 Right now, our GIL code is just a subset of C# so that we can use the excellent Roslyn tools. I also don't want to create another language, parser, AST...
 
+This is an advanced topic for contributors. Regular users of StateSmith don't need to understand the nitty gritty of the stuff in this page.
+
+This page is also currently a collection of thoughts and not fully updated.
+
+# GIL Method Pointers or Function Pointers?
+We have to decide whether GIL should output Method Pointers or Function Pointers.
+
+If we output Method Pointers, low level transpilers (like for C) have to convert them to raw function pointers, but this isn't too hard.
+
+```c#
+// GIL
+private void TEST2_S2_exit()
+{
+    // adjust pointers for this state's exit
+    this.currentStateExitHandler = TEST2_ROOT_exit;
+    this.currentEventHandlers[(int)EventId.EV1] = TEST2_ROOT_ev1;
+}
+```
+
+```c
+//C
+static void TEST2_S2_exit(Sm* sm)
+{
+    // adjust pointers for this state's exit
+    sm.currentStateExitHandler = TEST2_ROOT_exit;
+    sm.currentEventHandlers[(int)EventId.EV1] = TEST2_ROOT_ev1;
+}
+```
+
+If we output Function Pointers, higher level languages miss out on a great opportunity to avoid expansions (see below section).
+
+Or they have to convert Function Pointers to Method Pointers, but this is a lot more work. It would probably require another compilation pass to do just this conversion. Slows things down and adds complexity.
+
+```c#
+// GIL
+private static readonly Func EAT_BURRITO_right = (UiSm sm) =>
+{
+    // EAT_BURRITO behavior
+    // uml: RIGHT / { burritoCount--; } TransitionTo(COOKING_FOOD)
+    {
+        //..
+
+        // Step 2: Transition action: `burritoCount--;`.
+        sm.burritoCount--;
+
+        // ...
+    } // end of behavior for EAT_BURRITO
+};
+```
+
+```c#
+// C#
+private void EAT_BURRITO_right()
+{
+    // EAT_BURRITO behavior
+    // uml: RIGHT / { burritoCount--; } TransitionTo(COOKING_FOOD)
+    {
+        //..
+
+        // Step 2: Transition action: `burritoCount--;`.
+        burritoCount--;
+
+        // ...
+    } // end of behavior for EAT_BURRITO
+};
+```
+
+## Decision
+In general, I find it a lot easier to from High Level code to Low Level code so I'm going to try using Method Pointers instead of Function Pointers in GIL.
+
+It also helps simplify the state machine algorithms that output GIL code.
+
+## Method Pointers are Amazing for Higher Level Languages
+
+Function pointers are fine when we are targeting the C language, but prevent some awesome usage for higher level languages.
+
+Emulating function pointers in C# looks like this:
+```c#
+private static readonly Func EAT_BURRITO_right = (UiSm sm) =>
+{
+    // EAT_BURRITO behavior
+    // uml: RIGHT / { burritoCount--; } TransitionTo(COOKING_FOOD)
+    {
+        //..
+
+        // Step 2: Transition action: `burritoCount--;`.
+        sm.burritoCount--;
+
+        // ...
+    } // end of behavior for EAT_BURRITO
+};
+```
+
+This works OK, but requires that `burritoCount` have an expansion or we have to write `sm.burritoCount` in the diagram. Not the end of the world, but if it was a method instead, then we could simply write `burritoCount` without any expansion at all!
+
+```c#
+private void EAT_BURRITO_right()
+{
+    // EAT_BURRITO behavior
+    // uml: RIGHT / { burritoCount--; } TransitionTo(COOKING_FOOD)
+    {
+        //..
+
+        // Step 2: Transition action: `burritoCount--;`.
+        burritoCount--;
+
+        // ...
+    } // end of behavior for EAT_BURRITO
+};
+```
+
+Expansions are great when needed, but we should absolutely avoid them unless required so that we can keep the user experience productive and enjoyable.
+
+
+
+---
+
+# OLDER STUFF follows
+
+---
 
 # Function Pointers
 C supports raw function pointers which are great for speed. Most other languages listed do not.
@@ -81,3 +201,6 @@ void execute_func_id(Spec1Sm* self, int func_id)
 
 ## Switch Statements
 Most languages support this. Python does starting at 3.10, but can use dictionaries before that. Lua doesn't and would need to use a mapping.
+
+-----
+
