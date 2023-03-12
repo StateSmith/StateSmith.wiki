@@ -42,3 +42,9 @@ The specification tests take a while to run because they actually generate C99 c
 ![image](https://user-images.githubusercontent.com/274012/218226995-589b0aba-55ff-4ab1-a2b6-a3494340313e.png)
 
 The test fixtures around the specification tests are a bit complex. This is because they are structured to allow testing future output languages (like python, js, C#...) with minimal effort.
+
+### Windows
+If you are on Windows (like me), the specification tests will try to use [WSL](https://learn.microsoft.com/en-us/windows/wsl/install) and [gcc](https://itslinuxfoss.com/install-gcc-ubuntu-22-04/).
+
+### Linux/mac
+Install gcc and you should be good to go.
