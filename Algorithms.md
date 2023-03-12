@@ -42,3 +42,4 @@ Pros:
 Cons:
 * WAY more RAM on some platforms.
 
+We may make a user setting to enable this.
