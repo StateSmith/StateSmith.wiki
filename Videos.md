@@ -7,5 +7,5 @@ Suggest topics you would like covered.
 
 # TODO Ideas and Suggestions
 ## Behaviors and consuming events.
-https://github.com/StateSmith/StateSmith/issues/135
-https://github.com/StateSmith/StateSmith/discussions/134
+- https://github.com/StateSmith/StateSmith/issues/135
+- https://github.com/StateSmith/StateSmith/discussions/134
