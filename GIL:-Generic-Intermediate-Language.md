@@ -153,35 +153,58 @@ In general, I find it a lot easier to convert from High Level code to Low Level 
 
 It also helps simplify the state machine algorithms that output GIL code.
 
+
+
+
 ---
 
-# OLDER STUFF follows
-
----
-
-# Function Pointers
+# Method Pointer Efficiency
+## C
 C supports raw function pointers which are great for speed. Most other languages listed do not.
 
+## C#
 C# has delegates, but using them as a direct replacement for C function pointers results in delegates being created and then garbage collected which isn't great. We can get around this by statically creating all the necessary delegates though.
 
-https://stackoverflow.com/questions/2082735/performance-of-calling-delegates-vs-methods
-https://devblogs.microsoft.com/dotnet/understanding-the-cost-of-csharp-delegates/
+- https://stackoverflow.com/questions/2082735/performance-of-calling-delegates-vs-methods
+- https://devblogs.microsoft.com/dotnet/understanding-the-cost-of-csharp-delegates/
 
-Java doesn't have delegates and would require something like lambdas. Would probably want to statically create all of them like mentioned above for C#.
-https://stackoverflow.com/questions/39346343/java-equivalent-of-c-sharp-delegates-queues-methods-of-various-classes-to-be-ex
+## JavaScript
+Nothing fancy required for js. Method references work great without any apparent conversions :)
 
-## Static Lambdas/Function Objects
-This might work well. Instead of having lambdas that call functions, just define it all in the lambda:
-```c#
-// c#
-    private static readonly DelegateFunc S2_do = (MySm1 sm) => {
-        // code...
-    };
+```js
+class MyObj
+{
+    constructor(name) {
+        this.name = name;
+    }
 
-    private static readonly Action<MySm1> S1_do = (MySm1 sm) => {
-        // code here
-    };
+    m1() {
+        console.log("m1 name: " + this.name);
+    }
+}
+
+let a = new MyObj("a");
+let b = new MyObj("b");
+
+a.m1 == a.m1;   // true
+a.m1 == b.m1;   // true
+
+let am1 = a.m1;
+let bm1 = b.m1;
+
+am1 == bm1; // true
+
+a.m1(); // m1 name: a
+b.m1(); // m1 name: b
+
+am1(); // Uncaught TypeError: Cannot read properties of undefined (reading 'name')
+bm1(); // Uncaught TypeError: Cannot read properties of undefined (reading 'name')
+
 ```
+
+## Java
+Java doesn't have delegates and would require something like lambdas. Would probably want to statically create all of them like mentioned above for C#.
+- https://stackoverflow.com/questions/39346343/java-equivalent-of-c-sharp-delegates-queues-methods-of-various-classes-to-be-ex
 
 ```java
 // java
@@ -203,6 +226,7 @@ class Main {
     }
 }
 ```
+
 
 
 ## Index to Functions
