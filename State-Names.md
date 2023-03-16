@@ -1,0 +1,36 @@
+# State Names Must Be Unique
+State names have to be unique before the code generation step.
+
+Small designs typically don't have an issue with accidentally re-using the same state name. However, large nested designs definitely do run into this problem.
+
+StateSmith will print a helpful error message during validation if state names are not unique.
+
+If this happens to you, you have a few options:
+* Manually rename the offending state.
+* Use [$mod prefix](https://github.com/StateSmith/StateSmith/wiki/$mod-prefix) for advanced/custom control.
+* Enable automatic name conflict resolution.
+
+## Automatic Name Conflict Resolution (0.8.7+)
+Available starting version 0.8.7, you can enable [automatic name conflict resolution](https://github.com/StateSmith/StateSmith/issues/138). This will likely eventually become the default, but we want to test it in the wild for a bit.
+
+```c#
+SmRunner runner = new(diagramPath: "Tutorial1Sm.drawio.svg", new MyGlueLogic());
+runner.Settings.nameConflictResolution = RunnerSettings.NameConflictResolution.ShortFqnAncestor;
+runner.Run();
+```
+
+Or
+
+```c#
+SmRunner runner = new(diagramPath: "Tutorial1Sm.drawio.svg", new MyGlueLogic());
+runner.Settings.nameConflictResolution = RunnerSettings.NameConflictResolution.ShortFqnParent;
+runner.Run();
+```
+
+What's the difference between `ShortFqnAncestor` and `ShortFqnParent`?
+* [`ShortFqnAncestor`](https://github.com/StateSmith/StateSmith/issues/138#issuecomment-1469374108)
+* [`ShortFqnParent`](https://github.com/StateSmith/StateSmith/issues/138#issuecomment-1469920758)
+
+
+
+
