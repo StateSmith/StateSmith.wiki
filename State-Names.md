@@ -8,7 +8,7 @@ StateSmith will print a helpful error message during validation if state names a
 If this happens to you, you have a few options:
 * Manually rename the offending state.
 * Use [$mod prefix](https://github.com/StateSmith/StateSmith/wiki/$mod-prefix) for advanced/custom control.
-* Enable automatic name conflict resolution.
+* Enable automatic name conflict resolution (see below).
 
 ## Automatic Name Conflict Resolution (0.8.7+)
 Available starting version 0.8.7, you can enable [automatic name conflict resolution](https://github.com/StateSmith/StateSmith/issues/138). This will likely eventually become the default, but we want to test it in the wild for a bit.
