@@ -1,4 +1,4 @@
-To help support multiple different target languages, we are exploring using a Generic Intermediate Language GIL.
+To help support multiple different target languages, we are using a Generic Intermediate Language GIL.
 
 The selected state machine algorithm outputs GIL code, and then a transpiler converts GIL to the desired output language.
 
