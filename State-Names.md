@@ -14,7 +14,7 @@ If this happens to you, you have a few options:
 Available starting version 0.8.7, you can enable [automatic name conflict resolution](https://github.com/StateSmith/StateSmith/issues/138). This will likely eventually become the default, but we want to test it in the wild for a bit.
 
 ```c#
-SmRunner runner = new(diagramPath: "Tutorial1Sm.drawio.svg", new MyGlueLogic());
+SmRunner runner = /* your code */
 runner.Settings.nameConflictResolution = RunnerSettings.NameConflictResolution.ShortFqnAncestor;
 runner.Run();
 ```
@@ -22,7 +22,7 @@ runner.Run();
 Or
 
 ```c#
-SmRunner runner = new(diagramPath: "Tutorial1Sm.drawio.svg", new MyGlueLogic());
+SmRunner runner =  /* your code */
 runner.Settings.nameConflictResolution = RunnerSettings.NameConflictResolution.ShortFqnParent;
 runner.Run();
 ```
