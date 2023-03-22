@@ -28,7 +28,7 @@ The current Balanced1 algorithm tries to balance the following:
 ## RAM usage
 Each state machine instance has a few pointers and an array of pointers the size of the event count. In my personal experience, state machines that have lots of instances generally don't have many events so the cost is small, but that might not be the case for everything. One example is the button debouncing state machine that I use 4 of for the laser tag demo. It only listens to a single event so the multiplied cost by event count is negligible.
 
-## Const Event Handler Table
+## Potential Alternative - Const Event Handler Table
 Instead of dynamically updating the event handler array upon entry/exit, we could have a const event handler table.
 
 I initially had used const state handlers for each state so that they didn't have to be in RAM, but realized that this wouldn't work as desired for AVR/Arduino. It works great for my STM32 work though. The AVR can't put data in flash with just a regular const. It needs special access and use of [PROGMEM](https://www.nongnu.org/avr-libc/user-manual/pgmspace.html). This is a pain, but can be implemented in the future. That said, I'm not sure what the speed cost would be for accessing flash as data.
