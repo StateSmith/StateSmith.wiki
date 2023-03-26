@@ -2,7 +2,7 @@
 
 Join us on [discord](https://discord.com/invite/rNxNGQXWsU) or [github discussions](https://github.com/StateSmith/StateSmith/discussions).
 
-## User Interface Help
+## Web/UI Help
 All contributions are welcome, but I could really use help improving the [StateSmith-drawio-plugin](https://github.com/StateSmith/StateSmith-drawio-plugin/issues). I enjoy doing web stuff, but I'm not very proficient at it. I would be super pumped to have a few web people join the team. It doesn't need to be a large time commitment. Even helping with relatively small issues or providing guidance would be great.
 
 ## C#/Core Help
