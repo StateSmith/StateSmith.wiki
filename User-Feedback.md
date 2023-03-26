@@ -9,5 +9,5 @@ This is going to continue to be more and more important as we add support for mo
 
 You don't need to write any code.
 
-Special thanks to [iamjuing](https://github.com/StateSmith/StateSmith/issues?q=author%3Aiamjuing) for adding helpful suggestions!
+Special thanks to [iamjuing](https://github.com/StateSmith/StateSmith/issues?q=author%3Aiamjuing). His c/c++ guidance has been very helpful.
 
