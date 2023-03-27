@@ -1,3 +1,6 @@
+# Updates
+- Version 0.8.11: enabled automatic name conflict resolution enabled by default. You can still set to manual if you want though.
+
 # State Names Must Be Unique
 State names have to be unique before the code generation step.
 
