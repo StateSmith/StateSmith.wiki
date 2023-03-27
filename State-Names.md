@@ -1,5 +1,9 @@
-# Updates
-- Version 0.8.11: enabled automatic name conflict resolution enabled by default. You can still set to manual if you want though.
+# Auto By Default In v0.8.11+
+You can still set to manual if you want.
+
+You probably don't need to read the rest of this page if you are on v0.8.11+. Report any issues [here](https://github.com/StateSmith/StateSmith/issues/138).
+
+---
 
 # State Names Must Be Unique
 State names have to be unique before the code generation step.
