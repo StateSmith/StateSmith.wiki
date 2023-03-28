@@ -1,3 +1,8 @@
+NOTE: this feature is less important now that we have automatic name conflict resolution enabled by default.
+https://github.com/StateSmith/StateSmith/wiki/State-Names
+
+You may still want to use $mod prefix to have very concise and very short prefixes however.
+
 https://github.com/StateSmith/StateSmith/issues/65
 
 Example project: https://github.com/StateSmith/StateSmith-examples/tree/main/modding-prefix
