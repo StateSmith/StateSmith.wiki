@@ -112,6 +112,6 @@ dotnet nuget locals all --clear
 ```
 
 ## Troubleshooting - run isolated and in debug mode
-Try `dotnet script <your_script_file>.csx --isolated-load-context --debug --no-cache
+Try `dotnet script <your_script_file>.csx --isolated-load-context --debug --no-cache`
 
 See https://github.com/StateSmith/StateSmith/issues/123
