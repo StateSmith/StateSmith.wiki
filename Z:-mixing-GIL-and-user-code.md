@@ -24,7 +24,12 @@ if (____GilNoEmit_GilBoolWrapper(____GilNoEmit_EchoStringBool("my_var == 0 && ",
 
 Then the special GIL functions get resolved and it turns into something like:
 ```c#
+// C# GIL
 if (/*my_var == 0 && */ this.some_history_var == 22)
 ```
 
 Then the comments (which actually have special tags) are uncommented in the post processor.
+```c
+// C final target code
+if (my_var == 0 && sm->some_history_var == 22)
+```
