@@ -5,9 +5,50 @@ Version 0.7.7 added support for diagram based render config settings as shown be
 Within a `$RenderConfig` group, you can add config options which can be expanded or collapsed.
 ![image](https://user-images.githubusercontent.com/274012/216792467-fd760cda-5594-47a1-b14c-f876e7537686.png)
 
-Use the same names as you would inside the regular C# config script [like](https://github.com/StateSmith/example-drawio-1/blob/ea74534803cfe5379948ecc287546742f1c76cfd/src/Tutorial1Sm.csx#L57-L74) below
 
-![image](https://user-images.githubusercontent.com/274012/217617052-2f8ded2f-b45e-4727-98ef-5a841b883dca.png)
+
+<br>
+
+# Language Specific Options
+
+## C
+StateSmith first launched with `C` support so those options don't need a prefix, but all other languages do.
+
+Equivalency Mapping:
+```
+$CONFIG: HFileTop      <---> IRenderConfigC.HFileTop
+$CONFIG: HFileIncludes <---> IRenderConfigC.HFileIncludes
+$CONFIG: CFileTop      <---> IRenderConfigC.CFileTop
+$CONFIG: CFileIncludes <---> IRenderConfigC.CFileIncludes
+```
+
+## C#
+For example, you could write `string IRenderConfigCSharp.NameSpace => "LightController;";` in your .csx based RenderConfig, or you could do it in a diagram with:
+
+![image](https://user-images.githubusercontent.com/274012/229974832-6e07eeb9-a723-4b35-bfc2-e98e37d44bde.png)
+
+Equivalency Mapping:
+```
+$CONFIG: CSharp.NameSpace       <---> IRenderConfigCSharp.NameSpace
+$CONFIG: CSharp.Usings          <---> IRenderConfigCSharp.Usings
+$CONFIG: CSharp.ClassCode       <---> IRenderConfigCSharp.ClassCode
+$CONFIG: CSharp.BaseList        <---> IRenderConfigCSharp.BaseList
+$CONFIG: CSharp.UseNullable     <---> IRenderConfigCSharp.UseNullable
+$CONFIG: CSharp.UsePartialClass <---> IRenderConfigCSharp.UsePartialClass
+```
+
+## JavaScript
+Similar to C#.
+
+Equivalency Mapping:
+```
+$CONFIG: JavaScriptClassCode         <---> IRenderConfigJavaScript.ClassCode
+$CONFIG: JavaScriptExtendsSuperClass <---> IRenderConfigJavaScript.ExtendsSuperClass
+$CONFIG: JavaScriptPrivatePrefix     <---> IRenderConfigJavaScript.PrivatePrefix
+$CONFIG: JavaScriptUseExportOnClass  <---> IRenderConfigJavaScript.UseExportOnClass
+```
+
+<br>
 
 <br/>
 <br/>
