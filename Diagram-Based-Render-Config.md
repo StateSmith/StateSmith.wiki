@@ -38,7 +38,7 @@ $CONFIG: CSharp.UsePartialClass <---> IRenderConfigCSharp.UsePartialClass
 ```
 
 ## JavaScript
-Similar to C#.
+Same prefixing idea as C#.
 
 Equivalency Mapping:
 ```
