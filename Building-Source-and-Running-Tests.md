@@ -16,6 +16,9 @@ To get this to work with Visual Studio, see here: https://stackoverflow.com/ques
 
 Make sure you also update Visual Studio 2022. Visual Studio Version 17.4.4 works.
 
+## Culture Number Format Setting
+If your culture uses something other than a period for a decimal point, some of the unit tests may fail. This issue [#159](https://github.com/StateSmith/StateSmith/issues/159) has been solved for users though. Not sure how to apply that solution to all unit tests efficiently.
+
 ## Running Unit Tests
 Open the test explorer in Visual Studio.
 
