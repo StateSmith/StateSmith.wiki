@@ -29,7 +29,7 @@ Which to choose?
 ## `.svg` (encoded XML)
 Pros:
 * design file is a valid svg image that can be used in markdown and other files!
-* can be really great for pull requests (see image differences).
+* can be really great for pull requests as you can see image differences.
 * vscode drawio extension recognizes this type automatically.
 
 Cons:
