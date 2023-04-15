@@ -4,11 +4,12 @@ It also (very excitedly) opens the door for us to add features I thought would t
 
 ![image](https://user-images.githubusercontent.com/274012/218110836-61a19871-9b07-48fa-81f5-bf21569dea69.png)
 
+Also see this [discussion](https://github.com/StateSmith/StateSmith/issues/111) regarding using UML 2.5 shapes.
+
 ---
 
-# Requirements
-## Use StateSmith v0.7.3 (or newer)
-StateSmith v0.7.3 added support for draw.io files: https://github.com/StateSmith/StateSmith/blob/v0.7.3-alpha/CHANGELOG.md#073-alpha
+# Requires StateSmith v0.7.3+
+StateSmith [v0.7.3](https://github.com/StateSmith/StateSmith/blob/v0.7.3-alpha/CHANGELOG.md#073-alpha) added support for draw.io files.
 
 ---
 
@@ -19,9 +20,9 @@ StateSmith v0.7.3 added support for draw.io files: https://github.com/StateSmith
 
 # File Choice
 StateSmith recognizes the following file extensions as draw.io files:
-* .drawio.svg (encoded xml)
-* .drawio (regular xml)
-* .dio (regular xml)
+* `.drawio.svg` (encoded xml)
+* `.drawio` (regular xml)
+* `.dio` (regular xml)
 
 Which to choose?
 
@@ -50,7 +51,7 @@ The file choice isn't too important as you can easily switch between them. Pick 
 
 ---
 
-# `StateSmith-drawio-plugin`
+# [StateSmith-drawio-plugin](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/)
 The core StateSmith library that reads draw.io files does not require use of this plugin. It's just really handy.
 
 https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/
