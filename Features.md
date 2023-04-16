@@ -7,3 +7,8 @@ Its content will be migrating here (easier to update).
 Useful for when you want a shorthand to refer to multiple events/triggers. Or you want to type `en` instead of `enter`.
 
 https://github.com/StateSmith/StateSmith/issues/161
+
+# Expansion Meta Info
+Very helpful when used with a catch all event handler.
+
+https://github.com/StateSmith/StateSmith/issues/45
