@@ -1,1 +1,3 @@
-AlgoBalanced1Settings and how to access it.
+# AlgoBalanced1Settings
+https://github.com/StateSmith/StateSmith/issues/181
+
