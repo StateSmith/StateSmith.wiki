@@ -3,7 +3,8 @@ Version 0.7.7 added support for diagram based render config settings as shown be
 ![image](https://user-images.githubusercontent.com/274012/216792278-cdd0763b-ce76-4a51-bde4-f40d655f1443.png)
 
 Within a `$RenderConfig` group, you can add config options which can be expanded or collapsed.
-![image](https://user-images.githubusercontent.com/274012/216792467-fd760cda-5594-47a1-b14c-f876e7537686.png)
+
+![image](https://user-images.githubusercontent.com/274012/233734420-cd15eeb9-71f9-4091-b6e8-5de4af1fee2b.png)
 
 
 
