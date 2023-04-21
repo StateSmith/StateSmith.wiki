@@ -30,12 +30,12 @@ For example, you could write `string IRenderConfigCSharp.NameSpace => "LightCont
 
 Equivalency Mapping:
 ```
-$CONFIG: CSharp.NameSpace       <---> IRenderConfigCSharp.NameSpace
-$CONFIG: CSharp.Usings          <---> IRenderConfigCSharp.Usings
-$CONFIG: CSharp.ClassCode       <---> IRenderConfigCSharp.ClassCode
-$CONFIG: CSharp.BaseList        <---> IRenderConfigCSharp.BaseList
-$CONFIG: CSharp.UseNullable     <---> IRenderConfigCSharp.UseNullable
-$CONFIG: CSharp.UsePartialClass <---> IRenderConfigCSharp.UsePartialClass
+$CONFIG: CSharpNameSpace       <---> IRenderConfigCSharp.NameSpace
+$CONFIG: CSharpUsings          <---> IRenderConfigCSharp.Usings
+$CONFIG: CSharpClassCode       <---> IRenderConfigCSharp.ClassCode
+$CONFIG: CSharpBaseList        <---> IRenderConfigCSharp.BaseList
+$CONFIG: CSharpUseNullable     <---> IRenderConfigCSharp.UseNullable
+$CONFIG: CSharpUsePartialClass <---> IRenderConfigCSharp.UsePartialClass
 ```
 
 ## JavaScript
