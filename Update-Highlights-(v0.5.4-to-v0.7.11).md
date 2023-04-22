@@ -29,7 +29,7 @@ A few namespaces were refactored that will affect user code generation scripts. 
   - replace `using StateSmith.compiling;` with `using StateSmith.SmGraph;`
   - replace `using StateSmith.output;` with `using StateSmith.Output`
 
-Changes like these are detailed in the [changelog](https://github.com/StateSmith/StateSmith/blob/main/CHANGELOG.md?plain=1#L69-L73).
+Changes like these are detailed in the [changelog](https://github.com/StateSmith/StateSmith/blob/main/CHANGELOG.md). Search for `BREAKING-CHANGES`.
 
 Now onto the fun stuff!
 
