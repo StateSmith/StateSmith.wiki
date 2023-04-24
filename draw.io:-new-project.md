@@ -1,12 +1,12 @@
 > This page assumes that you understand the basics covered in [tutorial-2](https://github.com/StateSmith/tutorial-2).
 
 
-# 1. Install or setup plugin
+## 1. Install or setup plugin
 See [StateSmith-drawio-plugin/wiki](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/).
 
 
 
-# 2. Add draw.io diagram
+## 2. Add draw.io diagram
 StateSmith recognizes the following file extensions as draw.io files:
 * `.drawio.svg` (encoded xml)
 * `.drawio` (regular xml)
@@ -15,7 +15,7 @@ StateSmith recognizes the following file extensions as draw.io files:
 Which to choose? See page [draw.io file choice](https://github.com/StateSmith/StateSmith/wiki/draw.io:-file-choice).
 
 
-# 3. Add C# code gen script
+## 3. Add C# code gen script
 1. Create a C# script file called something like `code_gen.csx` with the below contents. 
 2. Modify it for your diagram file path.
 3. Modify it for your [TranspilerId](https://github.com/StateSmith/StateSmith/blob/main/src/StateSmith/Runner/TranspilerId.cs): `TranspilerId.C99`, `TranspilerId.CSharp`, `TranspilerId.JavaScript`
