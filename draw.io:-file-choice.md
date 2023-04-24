@@ -10,7 +10,7 @@ This is a regular XML file. Need to open with draw.io to see graphical design.
 
 Pros:
 * draw.io offline app opens this type automatically (just double click).
-* vscode drawio extension recognizes this type automatically.
+* vscode draw.io extension recognizes this type automatically.
 * Can see changes in design XML with git.
 
 Cons:
