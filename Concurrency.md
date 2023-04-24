@@ -21,3 +21,9 @@ My personal favorite is to use a thread safe queue.
 If you are on an embedded system and can't use a queue (malloc restrictions), you may be able to use variables specific to the event type. This is like a queue of size one for each event type: `bool reset_requested` `bool communication_lost`.
 
 You can then read and clear those variables in a critical section (disable interrupts or mutex)...
+
+# Examples
+Care to share a repo with an example of safe concurrency with a StateSmith design for a specific language/framework? Would be helpful as there are just too many.
+
+I currently only have a single example [for C#](https://github.com/StateSmith/StateSmith-examples/tree/main/csharp/space-menu-1).
+
