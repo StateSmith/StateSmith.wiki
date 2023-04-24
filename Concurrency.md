@@ -1,0 +1,19 @@
+StateSmith has zero dependencies and can run anywhere. This is great, but also means that you need to consider how to handle concurrency.
+
+```c
+// Dispatches an event to the state machine. Not thread safe.
+void MySm_dispatch_event(MySm* sm, MySm_EventId event_id)
+{
+    //...
+}
+```
+
+If your state machine will only be accessed by a single thread/task, no worries! Party on!
+
+# Concurrency Solutions
+There are a lot of ways to handle concurrency depending on your programming language and framework/platform.
+
+My personal favorite is to use a thread safe queue.
+
+![image](https://user-images.githubusercontent.com/274012/233886021-1d396612-16d0-4a3d-a50b-6f6917f4d7fb.png)
+
