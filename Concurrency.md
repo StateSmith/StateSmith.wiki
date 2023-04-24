@@ -23,7 +23,6 @@ If you are on an embedded system and can't use a queue (malloc restrictions), yo
 You can then read and clear those variables in a critical section (disable interrupts or mutex)...
 
 # Examples
-Care to share a repo with an example of safe concurrency with a StateSmith design for a specific language/framework? Would be helpful as there are just too many.
+Care to share a simple repo with an example of safe concurrency for a specific language/framework? Would be helpful as there are too many combinations I can't cover alone.
 
 I currently only have a single example [for C#](https://github.com/StateSmith/StateSmith-examples/tree/main/csharp/space-menu-1).
-
