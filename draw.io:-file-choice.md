@@ -1,4 +1,3 @@
-# File Choice
 StateSmith recognizes the following file extensions as draw.io files:
 * `.drawio.svg` (encoded xml)
 * `.drawio` (regular xml)
