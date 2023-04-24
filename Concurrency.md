@@ -17,3 +17,4 @@ My personal favorite is to use a thread safe queue.
 
 ![image](https://user-images.githubusercontent.com/274012/233886021-1d396612-16d0-4a3d-a50b-6f6917f4d7fb.png)
 
+If you are on an embedded system and can't use a queue (malloc restrictions), you may be able to use variables specific to the event type. This is like a queue of size one for each even type: `bool reset_requested;`.
