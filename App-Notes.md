@@ -35,6 +35,6 @@ Very helpful for protocols (TCP, DHCP) and simple parsers.
 
 TODO: example project.
 
-You can implement large/more sophisticated parsers, but it can be rather labor intensive without some tricks. I experimented with embedding a type of Domain Specific Language into StateSmith nodes that would be transformed into regular states before StateSmith ran.
+You can implement large/more sophisticated parsers, but it can be rather labor intensive without some tricks. I'll make an example project with some options/ideas.
 
 There's a lot of exciting possibilities and ideas here. Many parser grammar tools generate a state machine for a particular programming language or two. It would be awesome to have one output PlantUML or something StateSmith could understand. Then the parser tool could generate code for any language that StateSmith supports (which will hopefully be 10+ eventually).
