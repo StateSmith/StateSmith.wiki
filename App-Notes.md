@@ -3,6 +3,8 @@ State machines are incredibly helpful for certain applications.
 # 📱 User Interfaces
 Really helpful for complex UIs/menus or when a basic menu just won't work. This is how I got really interested in state machines. I had to implement a very large deeply nested LCD user interface (300+ states) that had lots of custom behaviors (if button A + B held for 5 seconds when on this particular screen transition to X).
 
+[Examples](https://github.com/StateSmith/StateSmith-examples#-menu--user-interface).
+
 # 🦾 Control Systems 🚀
 The company I work for uses StateSmith for many control systems projects.
 
@@ -10,6 +12,8 @@ The company I work for uses StateSmith for many control systems projects.
 Useful right now for user input, User Interfaces and simple "AI".
 
 More complex "AI" will be easier to implement when we support [sub-statemachines](https://github.com/StateSmith/StateSmith/issues/179), and [orthogonal/concurrent states](https://github.com/StateSmith/StateSmith/issues/75)
+
+[Examples](https://github.com/StateSmith/StateSmith-examples#-video-game).
 
 # 🤖 Robotics
 Good for the basics right now.
