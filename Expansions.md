@@ -47,8 +47,8 @@ string menu_at_top() => $"""Display_{AutoNameCopy()}()"""; // calls method `Auto
 # For Enumerations
 Expansions are helpful for when you want to omit an enumeration type/prefix. Using the below expansion, you can write 
 * `set_control_mode(ARMED)` instead of 
-* `set_control_mode(BurritoBlasterControlMode_ARMED)` - C
-* `set_control_mode(BurritoBlasterControlMode.ARMED)` - C#, js...
+* `set_control_mode(BurritoBlasterControlMode_ARMED)` - C, C++
+* `set_control_mode(BurritoBlasterControlMode.ARMED)` - C#, js, C++...
 
 ```c#
 string set_control_mode(string mode_name) => $"this.control_mode = BurritoBlasterControlMode_{mode_name}";
