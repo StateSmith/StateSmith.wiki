@@ -7,9 +7,9 @@ Really helpful for complex UIs/menus or when a basic menu just won't work. This 
 The company I work for uses StateSmith for many control systems projects.
 
 # 👾 Video Games 🕹️
-Useful right now for user input, User Interfaces and simple AI.
+Useful right now for user input, User Interfaces and simple "AI".
 
-More complex AI will be easier to implement when we support [sub-statemachines](https://github.com/StateSmith/StateSmith/issues/179), and [orthogonal/concurrent states](https://github.com/StateSmith/StateSmith/issues/75)
+More complex "AI" will be easier to implement when we support [sub-statemachines](https://github.com/StateSmith/StateSmith/issues/179), and [orthogonal/concurrent states](https://github.com/StateSmith/StateSmith/issues/75)
 
 # 🤖 Robotics
 Good for the basics right now.
@@ -26,8 +26,6 @@ Very helpful for protocols (TCP, DHCP) and simple parsers.
 
 TODO: example project.
 
-You cou
+You can implement large/more sophisticated parsers, but it can be rather labor intensive without some tricks. I experimented with embedding a type of Domain Specific Language into StateSmith nodes that would be transformed into regular states before StateSmith ran.
 
-There's a lot of exciting possibilities and ideas here. Many parser grammar tools generate a state machine for a particular programming language. It would be awesome to have one output PlantUML or something StateSmith could understand. Then the parser tool can generate code for any language that StateSmith supports.
-
-
+There's a lot of exciting possibilities and ideas here. Many parser grammar tools generate a state machine for a particular programming language or two. It would be awesome to have one output PlantUML or something StateSmith could understand. Then the parser tool could generate code for any language that StateSmith supports (which will hopefully be 10+ eventually).
