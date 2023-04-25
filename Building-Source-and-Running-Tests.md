@@ -47,7 +47,7 @@ The test fixtures around the specification tests are a bit complex. This is beca
 ### Windows
 If you are on Windows (like me), the specification tests will try to use [WSL](https://learn.microsoft.com/en-us/windows/wsl/install) and [gcc](https://itslinuxfoss.com/install-gcc-ubuntu-22-04/).
 
-You will also probably have to run the specification tests twice. See [this issue](https://github.com/StateSmith/StateSmith/issues/142).
+If your specification tests fail randomly, we may need to increase the test timeout for the process. I had to do this once already.
 
 ### Linux/mac
 Install gcc and you should be good to go.
