@@ -1,5 +1,10 @@
 State machines are incredibly helpful for certain applications.
 
+# 🤔 Advice: One State Machine or Two?
+Some quick advice: don't try to pack too much functionality into a single state machine if it doesn't fit.
+
+If the design starts to feel "wrong", stop and take a look. Would you be better served by two independent state machines that cooperate? Or maybe one state machine runs the other? [Video games have been doing this forever](https://www.reddit.com/r/gamedev/comments/45nn5i/comment/czzdwp8/?utm_source=share&utm_medium=web2x&context=3).
+
 # 📱 User Interfaces
 Really helpful for complex UIs/menus or when a basic menu just won't work. This is how I got really interested in state machines. I had to implement a very large deeply nested LCD user interface (300+ states) that had lots of custom behaviors (if button A + B held for 5 seconds when on this particular screen transition to X).
 
