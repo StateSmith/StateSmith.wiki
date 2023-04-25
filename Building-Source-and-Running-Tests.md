@@ -28,16 +28,14 @@ Then click on the green arrows to run the selected/all tests.
 
 ![image](https://user-images.githubusercontent.com/274012/218225643-b7e7389b-e81c-4385-8740-7af57e136a3a.png)
 
-## Updating Examples
+## Updating Test Examples
 If you want to see how your changes will affect example projects run this command from a Linux or WSL terminal:
 
 ```bash
-afk:StateSmith$ ./examples/code-gen-all.sh 1
+afk:StateSmith$ ./src/test-misc/examples/code-gen-all.sh 1
 ```
 
 Then use git to see if any of the example projects generated new code.
-
-https://github.com/StateSmith/StateSmith/blob/b7be4c5f6c4b3c06b50e851db381a4811c2bfeb3/examples/code-gen-all.sh
 
 ## Specification Tests
 The specification tests take a while to run because they actually generate C99 code, compile it with gcc, run the executable with input events and confirm the output is as expected. You might choose to not run them unless you need to (they are a bit slow).
