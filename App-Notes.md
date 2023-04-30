@@ -58,3 +58,5 @@ While StateSmith can help you with this, I would check for a purpose built tool 
 You can implement large/more sophisticated parsers in StateSmith, but it can be rather labor intensive without some tricks. In the future, I'll make an example project.
 
 There's a lot of fun possibilities and ideas here. Many parser grammar tools generate a state machine for a particular programming language (maybe a few). It would be awesome to have a parsing tool output PlantUML or something StateSmith could understand. Then the parser tool could use StateSmith to generate code for any language that StateSmith supports (which will hopefully be 10+ eventually).
+
+TODO: example project.
