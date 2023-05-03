@@ -23,4 +23,4 @@ Reason(s): no viable alternative at input ' /' at line 1 column 6. Offending sym
 
 Those text nodes must specifically have have matching style elements (in any order): `fillColor=none;gradientColor=none;strokeColor=none;resizable=0;movable=0;deletable=0;rotatable=0;`.
 
-Related: https://github.com/StateSmith/StateSmith/issues/111
+Related: https://github.com/StateSmith/StateSmith/issues/191
