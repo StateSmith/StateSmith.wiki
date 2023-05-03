@@ -21,6 +21,6 @@ Reason(s): no viable alternative at input ' /' at line 1 column 6. Offending sym
            mismatched input '/' expecting <EOF> at line 1 column 6. Offending symbol: `/`. 
 ```
 
-Those text nodes must specifically have have matching style elements (in any order): `fillColor=none;gradientColor=none;strokeColor=none;resizable=0;movable=0;deletable=0;rotatable=0;`.
+Those text nodes must specifically have have matching style elements (in any order): `fillColor=none;gradientColor=none;strokeColor=none;`.
 
 Related: https://github.com/StateSmith/StateSmith/issues/191
