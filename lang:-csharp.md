@@ -1,6 +1,6 @@
 Some info specific to C#.
 
-# Visual Studio Open .drawio Files
+# Open .drawio Files From Visual Studio
 Normally Visual Studio will open .drawio files as regular XML text files. You can configure it to launch the draw.io offline application instead though.
 
 Right click the .drawio file, select "Open With...", "Add...", select your draw.io program. Then you can set it as the default if you want.
