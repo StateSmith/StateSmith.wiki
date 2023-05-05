@@ -8,7 +8,7 @@ I'm trying to balance the needs of UML users and regular users. When I write doc
 StateSmith instead uses "non-transition behaviors" to mean UML "internal transitions".
 
 # Differences
-* https://github.com/StateSmith/StateSmith/blob/main/docs/diagram-features.md#uml-difference---local-transitions-only-for-now
-* https://github.com/StateSmith/StateSmith/blob/main/docs/diagram-features.md#extension-to-uml-support-behavior-ordering
-* https://github.com/StateSmith/StateSmith/blob/main/docs/diagram-features.md#if-no-event-is-specified
-* https://github.com/StateSmith/StateSmith/discussions/158
+* [local transitions only for now](https://github.com/StateSmith/StateSmith/blob/main/docs/diagram-features.md#uml-difference---local-transitions-only-for-now)
+* [support behavior ordering](https://github.com/StateSmith/StateSmith/blob/main/docs/diagram-features.md#extension-to-uml-support-behavior-ordering)
+* [completion events and `do` activity](https://github.com/StateSmith/StateSmith/discussions/194)
+* [internal transitions](https://github.com/StateSmith/StateSmith/discussions/158)
