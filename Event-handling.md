@@ -1,8 +1,24 @@
-When an event is dispatched to a state machine, the active state first gets a chance to handle it. If it doesn't handle the event, then its parent gets a chance... all the way up to the state machine root.
+When an event is dispatched to a state machine, the active state first gets a chance to handle it. If it doesn't handle the event, then the next interested ancestor gets a chance... all the way up to the state machine root.
 
 An event EV1 is handled/consumed if a state has a behavior with trigger EV1 and either no guard or a guard that evaluates to true.
 
 See the `Consuming Events` [example online](https://statesmith.github.io/fundamentals-1/).
+
+## Efficiency & Nice Debugging
+In the below state machine, assume we are in state `C`. When event `EV1` is dispatched to the state machine the following will happen:
+1. StateSmith knows that state `C` is interested in event `EV1` so it dispatches the event to state `C` first.
+2. State `C` checks its behaviors for any that have satisfied guard conditions. If its `x > 5` guard evaluates to true, it will execute `print("C")` and the event dispatch is complete.
+3. If state `C`'s guard doesn't evaluate to true, then StateSmith will send the event to the next interested ancestor of state `C`. StateSmith will skip right over state `B` for efficiency and also debugging enjoyment.
+
+These features are incredibly helpful for designs with nested states.
+
+![ancestor-handling drawio](https://github.com/StateSmith/StateSmith/assets/274012/9cf433dc-f408-46fa-b018-df2b63d2670f)
+
+Now lets consider one more example. In the above state machine, assume we are in state `C` still. When event `EV2` is dispatched to the state machine the following will happen:
+1. StateSmith knows that the lowest active state `C` is NOT interested in event `EV2` so it won't bother wasting time dispatching the event to state `C`. 
+2. Instead, it knows that `B` is interested in `EV2` so it dispatches the event to state `B` first.
+3. If state `B` doesn't consume event `EV2`, then state `A` is skipped over and the state machine root gets a chance to handle `EV2`.
+
 
 # The `do` Event Is Special
 There is one exception - the do event. The do event is special in that state behaviors don't normally consume it. This allows child and parent states to do some work all the way up the chain similar to UML behavior, but without a [bunch of issues](https://github.com/StateSmith/StateSmith/discussions/194). If we are in state `C` for the below diagram, dispatching the `do` event will cause the following code to be run:
