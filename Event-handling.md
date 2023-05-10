@@ -1,4 +1,4 @@
-When an event is dispatched to a state machine, the active state first gets a chance to handle it. If it doesn't handle the event, then the next interested ancestor gets a chance... all the way up to the state machine root.
+When an event is dispatched to a state machine, the lowest active state first gets a chance to handle it. If it doesn't handle the event, then the next interested ancestor gets a chance... all the way up to the state machine root.
 
 An event EV1 is handled/consumed if a state has a behavior with trigger EV1 and either no guard or a guard that evaluates to true.
 
