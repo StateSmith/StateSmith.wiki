@@ -21,7 +21,7 @@ Now lets consider one more example. In the above state machine, assume we are in
 
 
 # The `do` Event Is Special
-There is one exception - the do event. The do event is special in that state behaviors don't normally consume it. This allows child and parent states to do some work all the way up the chain similar to UML behavior, but without a [bunch of issues](https://github.com/StateSmith/StateSmith/discussions/194). If we are in state `C` for the below diagram, dispatching the `do` event will cause the following code to be run:
+There is one exception to the above - the `do` event. The `do` event is special in that state behaviors don't normally consume it. This allows child and ancestral states to `do` some work similar to UML behavior, but without a [bunch of issues](https://github.com/StateSmith/StateSmith/discussions/194). If we are in state `C` for the below diagram, dispatching the `do` event will cause the following code to be run:
 1. `calc_c_stuff();`
 2. `calc_b_stuff();`
 3. `calc_a_stuff();`
