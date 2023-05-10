@@ -1,20 +1,20 @@
 When an event is dispatched to a state machine, the lowest active state first gets a chance to handle it. If it doesn't handle the event, then the next interested ancestor gets a chance... all the way up to the state machine root.
 
-An event like `EV1` is handled/consumed if a state has a behavior with trigger for `EV1` and a guard that evaluates to `true`. If no guard is specified in the diagram, the guard condition always evaluates to `true`.
+An event like `EV1` is handled/consumed if a state has a behavior with a trigger for `EV1` and a guard that evaluates to `true`. If no guard is specified in the diagram, the guard condition always evaluates to `true`.
 
 See the `Consuming Events` [example online](https://statesmith.github.io/fundamentals-1/).
 
 ## Efficiency & Nice Debugging
-In the below state machine, assume we are in state `C`. When event `EV1` is dispatched to the state machine the following will happen:
+In the below state machine, assume we are in state `C`. When event `EV1` is dispatched to the state machine, the following will happen:
 1. StateSmith knows that state `C` is interested in event `EV1` so it dispatches the event to state `C` first.
-2. State `C` checks its behaviors for any that have satisfied guard conditions. If its `x > 5` guard evaluates to true, it will execute `print("C")` and the event dispatch is complete.
-3. If state `C`'s guard doesn't evaluate to true, then StateSmith will send the event to the next interested ancestor of state `C`. StateSmith will skip right over state `B` for efficiency and also debugging enjoyment.
+2. State `C` checks its behaviors for any that have satisfied guard conditions. If the `x > 5` guard evaluates to true, it will execute `print("C")` and the event dispatch is complete.
+3. If state `C`'s guard doesn't evaluate to true, then StateSmith will send the event to the next interested ancestor of state `C`. In this example, StateSmith will skip right over state `B`, and send the event to state `A`.
 
-These features are incredibly helpful for designs with nested states.
+Skipping states that aren't interested in an event is very useful for efficiency and also debugging purposes. My first state machine code generation attempt prior to StateSmith sent the event to every single active ancestral state and it was such a pain in the butt to follow along while debugging.
 
 ![ancestor-handling drawio](https://github.com/StateSmith/StateSmith/assets/274012/9cf433dc-f408-46fa-b018-df2b63d2670f)
 
-Now lets consider one more example. In the above state machine, assume we are in state `C` still. When event `EV2` is dispatched to the state machine the following will happen:
+Now lets consider one more example. In the above state machine, assume we are in state `C` still. When event `EV2` is dispatched to the state machine, the following will happen:
 1. StateSmith knows that the lowest active state `C` is NOT interested in event `EV2` so it won't bother wasting time dispatching the event to state `C`. 
 2. Instead, it knows that `B` is interested in `EV2` so it dispatches the event to state `B` first.
 3. If state `B` doesn't consume event `EV2`, then state `A` is skipped over and the state machine root gets a chance to handle `EV2`.
