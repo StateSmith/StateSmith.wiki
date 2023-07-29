@@ -74,7 +74,7 @@ To run all tests (including the slow specification tests), see the specification
 <br>
 <br>
 
-# Using an IDE
+# Using an IDE (optional)
 I recommend the free edition of [Visual Studio](https://visualstudio.microsoft.com/downloads/). It is much better than vscode for hacking on large projects like StateSmith. It is `free` for open source collaborators. vscode works as well.
 
 ## Requirements
