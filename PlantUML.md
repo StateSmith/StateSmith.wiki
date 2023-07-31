@@ -38,7 +38,7 @@ StateSmith Runner - finished with failure.
 - multiline line comments (allowed to be anywhere)
 
 ## Tips:
-- You can split complex state machines into multiple smaller PlantUML files using PlantUML preprocessing. See [issues/213](https://github.com/StateSmith/StateSmith/issues/213).
+- You can split complex state machines into multiple smaller PlantUML files using PlantUML preprocessing. See [issue 213](https://github.com/StateSmith/StateSmith/issues/213).
 
 ## Need more PlantUML syntax?
 See [Contributing: PlantUML](https://github.com/StateSmith/StateSmith/wiki/Contributing:-PlantUML).
