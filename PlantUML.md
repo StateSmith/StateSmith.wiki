@@ -31,6 +31,7 @@ StateSmith Runner - finished with failure.
 
 ## Ignored diagram elements:
 - `hide empty description`
+- `title *` (thanks [@yongzhy](https://github.com/StateSmith/StateSmith/issues/216))
 - `scale *`
 - `skinparam *`
 - `skinparam <identifier> {*}`
