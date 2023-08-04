@@ -66,6 +66,8 @@ You don't have to do this step if you don't care about debugging or C# intellise
 
 Install the official C# vscode extension: https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp
 
+> 📢 Re-enable omnisharp: https://github.com/StateSmith/StateSmith/issues/221
+
 In your vscode project directory, run the below command.
 
 ```bash
