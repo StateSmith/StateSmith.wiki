@@ -24,6 +24,7 @@ Which to choose? See page [draw.io file choice](https://github.com/StateSmith/St
 #!/usr/bin/env dotnet-script
 #r "nuget: StateSmith, 0.9.3-alpha"
 
+using StateSmith.Common;
 using StateSmith.Input.Expansions;
 using StateSmith.Output.UserConfig;
 using StateSmith.Runner;
