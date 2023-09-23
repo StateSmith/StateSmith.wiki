@@ -1,10 +1,8 @@
-You can use draw.io online, the offline app, or even draw.io for confluence. That said, you'll get the best experience using the vscode draw.io extension with the StateSmith plugin. You can now do everything from a single editor! Design your state machine, run the StateSmith code gen, compile and test.
+You can use draw.io online, the draw.io offline app, draw.io for vscode, or even draw.io for confluence.
 
-It also (very excitedly) opens the door for us to add features I thought would take a long time to get to. Things like a state machine simulator or even live visual tracing of a state machine running on embedded hardware.
+You'll probably want to use either vscode or the draw.io offline app. Both have their advantages ([more info](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/)).
 
 ![image](https://user-images.githubusercontent.com/274012/218110836-61a19871-9b07-48fa-81f5-bf21569dea69.png)
-
-Also see this [discussion](https://github.com/StateSmith/StateSmith/issues/111) regarding using UML 2.5 shapes.
 
 ---
 
