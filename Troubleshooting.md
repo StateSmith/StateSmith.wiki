@@ -6,7 +6,7 @@ OR... you can also help contribute to this page by opening an issue and providin
 ## "Non-related nodes overlap"
 This is related to draw.io's ability to make it look likes states are grouped/nested, but they actually are not.
 
-See https://youtu.be/wKOCZDBl420?si=RFn4Q4CUuymgX1vQ&t=510
+See https://youtu.be/wKOCZDBl420?si=RFn4Q4CUuymgX1vQ&t=510 (watch for about a minute).
 
 
 ## User Interface Related Help
