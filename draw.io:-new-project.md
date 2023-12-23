@@ -43,3 +43,8 @@ public class MyRenderConfig : IRenderConfig
 }
 ```
 
+4. Add intellisense?
+```
+dotnet-script init
+```
+[More info here.](https://github.com/StateSmith/StateSmith/wiki/Using-c%23-script-files-(.CSX)-instead-of-solutions-and-projects)
