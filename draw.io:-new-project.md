@@ -22,7 +22,7 @@ Which to choose? See page [draw.io file choice](https://github.com/StateSmith/St
 
 ```c#
 #!/usr/bin/env dotnet-script
-#r "nuget: StateSmith, 0.9.3-alpha"
+#r "nuget: StateSmith, 0.9.9-alpha"
 
 using StateSmith.Common;
 using StateSmith.Input.Expansions;
