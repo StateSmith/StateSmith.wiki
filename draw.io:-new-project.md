@@ -43,7 +43,7 @@ public class MyRenderConfig : IRenderConfig
 }
 ```
 
-4. Add intellisense?
+## 4. Add intellisense?
 ```
 dotnet-script init
 ```
