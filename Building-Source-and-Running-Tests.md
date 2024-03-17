@@ -1,12 +1,23 @@
 You can build and test StateSmith from the command line or with a GUI.
 
+# Installation Requirements
+## General Tests (Linux)
+Install `dotnet-sdk-6.0` and `dotnet-sdk-7.0` (needed for tests). It would be nice if we could just use the latest, but that didn't seem to work for me. I explicitly needed to add sdk-6 and 7.
+
+## Specification Tests
+NOTE! You probably don't need to run the specification tests unless you are working on code gen. You can skip this step if you simply filter the tests that you want to run. See more below on filtering.
+
+* If on Windows, install WSL2.
+* Install GCC
+* Install nodejs (version 21 or later). NOTE!!! Many distro package managers use an old version of nodejs (v12) which is too old. You'll get errors like `SyntaxError: Unexpected token '{'`. For debian/ubuntu, get latest from [NodeSource](https://nodejs.org/en/download/package-manager#debian-and-ubuntu-based-linux-distributions).
+
+<br><br>
+
+
 # Let's build and run!
 Before making any code changes, make sure that the tests pass.
 
 > **NOTE!** There is a section at the bottom of this document with troubleshooting tips. If you get stuck check there or contact us (discord/github).
-
-
-
 
 <br>
 <br>
@@ -132,7 +143,7 @@ If your culture uses something other than a period for a decimal point, some of 
 <br>
 
 # Specification Tests
-The specification tests take a while to run because they actually generate C99 code, compile it with gcc, run the executable with input events and confirm the output is as expected. 
+The specification tests take a while to run because they actually generate code, compile it (for compiled languages), run the executable with input events and confirm the output is as expected. 
 
 I suggest that you not run them unless you need to. If the code I'm working on doesn't affect them, I usually only run them before I push or just let the GitHub CI run those tests.
 
