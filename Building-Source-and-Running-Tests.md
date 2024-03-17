@@ -151,16 +151,9 @@ I suggest that you not run them unless you need to. If the code I'm working on d
 
 The test fixtures around the specification tests are a bit complex. This is because they are structured to allow testing future output languages (like python, js, C#...) with minimal effort.
 
-## Windows
-If you are on Windows (like me), the specification tests will try to use [WSL](https://learn.microsoft.com/en-us/windows/wsl/install) and [gcc](https://itslinuxfoss.com/install-gcc-ubuntu-22-04/).
-
-Make sure you have those installed.
-
 If your specification tests fail randomly, we may need to increase the test timeout for the process. I had to do this once already.
 You can also run the tests in sections to reduce CPU load.
 
-## Linux/mac
-Install gcc and you should be good to go.
 
 ## Running Spec Tests
 You can run just the specification tests with this filter command if you are using the terminal:
