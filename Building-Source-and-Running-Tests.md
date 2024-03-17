@@ -8,8 +8,9 @@ Install `dotnet-sdk-6.0` and `dotnet-sdk-7.0` (needed for tests). It would be ni
 NOTE! You probably don't need to run the specification tests unless you are working on code gen. You can skip this step if you simply filter the tests that you want to run. See more below on filtering.
 
 * If on Windows, install `WSL2`.
-* Install `GCC` (to test C).
-* Install `nodejs` version 21 or later (to test javascript code gen). NOTE!!! Many distro package managers use an old version of nodejs (v12) which is too old. You'll get errors like `SyntaxError: Unexpected token '{'`. For debian/ubuntu, get latest from [NodeSource](https://nodejs.org/en/download/package-manager#debian-and-ubuntu-based-linux-distributions).
+* In WSL2/Linux/Mac:
+    * Install `GCC` (to test C).
+    * Install `nodejs` version 21 or later (to test javascript code gen). NOTE!!! Many distro package managers use an old version of nodejs (v12) which is too old. You'll get errors like `SyntaxError: Unexpected token '{'`. For debian/ubuntu, get latest from [NodeSource](https://nodejs.org/en/download/package-manager#debian-and-ubuntu-based-linux-distributions).
 
 <br><br>
 
