@@ -2,6 +2,10 @@ Welcome to the StateSmith wiki!
 
 See the sidebar for additional pages. Missing content? Open a ticket or a PR :)
 
+## Troubleshooting
+1. Some common solutions are documented in the [Troubleshooting](https://github.com/StateSmith/StateSmith/wiki/Troubleshooting) wiki page.
+1. Open an issue/discussion or ask on [discord](https://discord.com/invite/rNxNGQXWsU). We are happy to help.
+
 ## Quick Start
 1. Want to jump right in and just try it!? [Tutorial-2](https://github.com/StateSmith/tutorial-2) will get you up and running as quick as possible.
 1. New project? See [new draw.io project setup](https://github.com/StateSmith/StateSmith/wiki/draw.io:-new-project)
