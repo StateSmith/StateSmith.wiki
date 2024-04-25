@@ -12,4 +12,5 @@ See the sidebar for additional pages. Missing content? Open a ticket or a PR :)
 1. This video is slightly dated, but also helpful https://youtu.be/qej8pXp3dX4
 
 ## Going Deeper
+1. [Examples repo](https://github.com/StateSmith/StateSmith-examples/blob/main/README.md) illustrates more concepts.
 1. [How StateSmith Works](https://github.com/StateSmith/StateSmith/wiki/How-StateSmith-Works)
