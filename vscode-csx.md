@@ -1,4 +1,4 @@
-Setup vscode for debugging C# script files (.csx) and intellisense.
+Setup vscode for debugging C# script files (.csx) and intellisense. Intellisense is particularly helpful when creating StateSmith expansions in your .csx file.
 
 # Install
 Install the official C# vscode extension: https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp
