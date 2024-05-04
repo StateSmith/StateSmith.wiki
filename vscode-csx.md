@@ -21,6 +21,8 @@ dotnet script init delete_me_dummy_file.csx
 
 This will update the `.vscode/launch.json` file to enable C# script debugging and code completion.
 
+💡 TIP! You can improve the launch.json [file here](https://github.com/StateSmith/StateSmith/wiki/vscode-csx).
+
 You can delete the `delete_me_dummy_file.csx` file afterwards.
 
 ```bash
