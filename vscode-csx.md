@@ -33,6 +33,7 @@ It will also create an `omnisharp.json` file for vscode. The `omnisharp.json` fi
 
 ![image](https://user-images.githubusercontent.com/274012/213771717-a4d4d498-758d-489e-8732-1f6169ca4d44.png)
 
+## Restart omnisharp
 Now use the vscode command pallette to run `OmniSharp: Restart OmniSharp` or restart vscode and you should be good to go.
 
 
