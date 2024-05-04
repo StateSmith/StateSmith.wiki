@@ -12,7 +12,7 @@ If you already have a `launch.json file`, just add the below configuration to it
             "request": "launch",
             "program": "${env:HOME}/.dotnet/tools/dotnet-script",
             "args": [
-                "${workspaceRoot}/code_gen.csx" // you can also use "${file}" to debug active vscode file
+                "${file}"
             ],
             "windows": {
                 "program": "${env:USERPROFILE}/.dotnet/tools/dotnet-script.exe",
