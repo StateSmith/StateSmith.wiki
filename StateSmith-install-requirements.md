@@ -11,8 +11,6 @@ dotnet --version
 ```
 
 # Install `dotnet-script`
-This isn't technically required, but new tutorials will be using dotnet-scripts instead of full blown c# solutions and projects. It is much cleaner.
-
 Install the `dotnet-script` tool with the below command:
 ```bash
 dotnet tool install -g dotnet-script
