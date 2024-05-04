@@ -36,6 +36,11 @@ It will also create an `omnisharp.json` file for vscode. The `omnisharp.json` fi
 ## Restart omnisharp
 Now use the vscode command pallette to run `OmniSharp: Restart OmniSharp` or restart vscode and you should be good to go.
 
+## Select omnisharp project
+If your directory has other C# projects/solutions in it, you'll likely need to tell omnisharp to look at .csx files.
+
+Run vscode command: `OmniSharp: Select Project` and select `CSX` for the correct directory.
+See troubleshooting below for more details.
 
 
 <br>
