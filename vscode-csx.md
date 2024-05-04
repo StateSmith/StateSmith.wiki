@@ -7,6 +7,9 @@ Install the official C# vscode extension: https://marketplace.visualstudio.com/i
 A recent vscode c# extension update removed omnisharp (which we need).
 It's easy to re-enable though: https://github.com/StateSmith/StateSmith/issues/221
 
+
+<br>
+
 # Setup
 In your vscode project directory, run the below command.
 
@@ -27,6 +30,10 @@ It will also create an `omnisharp.json` file for vscode. The `omnisharp.json` fi
 ![image](https://user-images.githubusercontent.com/274012/213771717-a4d4d498-758d-489e-8732-1f6169ca4d44.png)
 
 Now use the vscode command pallette to run `OmniSharp: Restart OmniSharp` or restart vscode and you should be good to go.
+
+
+
+<br>
 
 # Troubleshooting
 ## Troubleshooting - no intellisense for `.csx` files 
