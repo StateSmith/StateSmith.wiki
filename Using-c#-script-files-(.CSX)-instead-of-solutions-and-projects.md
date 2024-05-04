@@ -59,63 +59,23 @@ static void MaybeWaitForKeyPress()
 }
 ```
 
----
+<br>
+<br>
+<br>
+<br>
 
-# Setup vscode for debugging C# script files and intellisense
-You don't have to do this step if you don't care about debugging or C# intellisense. You can use the command line options above.
+# The below information has moved. 
+See https://github.com/StateSmith/StateSmith/wiki/vscode-csx
 
-Install the official C# vscode extension: https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp
+Keeping below headers to not break any existing links to these page sections.
 
-> 📢 NOTE! 📢<br>
-> A recent vscode c# extension update removed omnisharp (which we need)<br>
-> It's easy to re-enable though: https://github.com/StateSmith/StateSmith/issues/221<br>
-
-In your vscode project directory, run the below command.
-
-```bash
-dotnet script init delete_me_dummy_file.csx
-```
-
-This will update the `.vscode/launch.json` file to enable C# script debugging and code completion.
-
-You can delete the `delete_me_dummy_file.csx` file afterwards.
-
-```bash
-rm ./delete_me_dummy_file.csx
-```
-
-It will also create an `omnisharp.json` file for vscode. The `omnisharp.json` file should normally not be committed to a repo (.gitignore) as different users may have different versions of dotnet installed.
-
-![image](https://user-images.githubusercontent.com/274012/213771717-a4d4d498-758d-489e-8732-1f6169ca4d44.png)
-
-Now use the vscode command pallette to run `OmniSharp: Restart OmniSharp` or restart vscode and you should be good to go.
-
-# Troubleshooting
-## Troubleshooting - no intellisense for `.csx` files 
-If you've done all the above steps, you might need to tell `OmniSharp` which project to select. 
-
-Use the vscode command pallette to run `OmniSharp: Select Project` and select `CSX` for the correct directory.
-
-This problem can happen if `OmniSharp` auto selects the a Visual Studio solution in the same directory.
-
-![omnisharp-select-project](https://user-images.githubusercontent.com/274012/213774300-6ac92e36-a521-4387-9250-84a790896fd8.gif)
-
-## Troubleshooting - can't upgrade StateSmith nuget
-I've run into this a few times when I want to use the latest StateSmith nuget that was released within the last few minutes.
-
-You might see an error message like this:
-
-```
-Unable to restore packages from 'C:\Users\your_user\AppData\Local\Temp\dotnet-script\C\Users\some_path\your_project_dir\.\src\net6.0\script.csproj'
-Make sure that all script files contains valid NuGet references
-```
-
-It appears to be a caching issue. Run the below command to fix.
-```
-dotnet nuget locals all --clear
-```
-
-## Troubleshooting - run isolated and in debug mode
-Try `dotnet script <your_script_file>.csx --isolated-load-context --debug --no-cache`
-
-See https://github.com/StateSmith/StateSmith/issues/123
+### Setup vscode for debugging C# script files and intellisense
+See https://github.com/StateSmith/StateSmith/wiki/vscode-csx
+### Troubleshooting
+See https://github.com/StateSmith/StateSmith/wiki/vscode-csx
+### Troubleshooting - no intellisense for `.csx` files 
+See https://github.com/StateSmith/StateSmith/wiki/vscode-csx
+### Troubleshooting - can't upgrade StateSmith nuget
+See https://github.com/StateSmith/StateSmith/wiki/vscode-csx
+### Troubleshooting - run isolated and in debug mode
+See https://github.com/StateSmith/StateSmith/wiki/vscode-csx
