@@ -3,6 +3,7 @@ Setup vscode for debugging C# script files (.csx) and intellisense. Intellisense
 # Install
 1. If you haven't installed `dotnet-script` yet, see [this page](https://github.com/StateSmith/StateSmith/wiki/StateSmith-install-requirements#install-dotnet-script).
 2. Install the official C# vscode extension: https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp
+3. Re-enable omnisharp (see directly below).
 
 ## 📢 NOTE! 📢
 A recent vscode c# extension update removed omnisharp (which we need).
