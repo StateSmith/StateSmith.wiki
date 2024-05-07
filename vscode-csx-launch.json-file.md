@@ -1,6 +1,6 @@
 This file enables debugging the current .csx file in vscode.
 
-If you already have a `launch.json file`, just add the below configuration to it.
+The [StateSmith.Cli tool](https://github.com/StateSmith/StateSmith/blob/main/src/StateSmith.Cli/README.md) will auto generate the improved `launch.json` file below for you, but it isn't smart enough yet to add it to an existing `launch.json` file. If you have an existing `launch.json` file, you will still need to manually add this:
 
 ```json
 {
