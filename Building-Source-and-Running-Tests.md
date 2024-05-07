@@ -2,7 +2,7 @@ You can build and test StateSmith from the command line or with a GUI.
 
 # Installation Requirements
 ## General Tests
-Install `dotnet-sdk-6.0` and `dotnet-sdk-7.0` (needed for tests). It would be nice if we could just use the latest, but that didn't seem to work for me on Ubuntu (I explicitly needed to add sdk-6 and 7).
+Install `dotnet-sdk-6.0` and `dotnet-sdk-8.0` (needed for tests). It would be nice if we could just use the latest, but that didn't seem to work for me on Ubuntu (I explicitly needed to add sdk-6 and 8).
 
 ## Specification Tests
 NOTE! You probably don't need to run the specification tests unless you are working on code gen. You can skip this step if you simply filter the tests that you want to run. See more below on filtering.
