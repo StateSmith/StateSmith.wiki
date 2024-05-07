@@ -1,5 +1,11 @@
 > This page assumes that you understand the basics covered in [tutorial-2](https://github.com/StateSmith/tutorial-2).
 
+## Improved!
+This is now much easier with the [StateSmith.Cli tool](https://github.com/StateSmith/StateSmith/blob/main/src/StateSmith.Cli/README.md).
+
+<br>
+<br>
+<br>
 
 ## 1. Install or setup plugin
 See [StateSmith-drawio-plugin/wiki](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/).
