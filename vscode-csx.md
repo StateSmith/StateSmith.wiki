@@ -14,10 +14,17 @@ This is an optional step, but can be very helpful when developing your .csx file
 A recent vscode c# extension update removed omnisharp (which we need).
 It's easy to re-enable though: https://github.com/StateSmith/StateSmith/issues/221
 
-
 <br>
 
-# Setup
+# Improved Setup!
+This is now much easier with the [StateSmith.Cli tool](https://github.com/StateSmith/StateSmith/blob/main/src/StateSmith.Cli/README.md).
+
+<br>
+<br>
+<br>
+<br>
+
+# Manual Setup
 In your vscode project directory, run the below command.
 
 ```bash
