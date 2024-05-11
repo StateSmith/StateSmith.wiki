@@ -140,7 +140,7 @@ If your culture uses something other than a period for a decimal point, some of 
 
 
 ## Specification Test Failures
-`System.InvalidOperationException : An async read operation has already been started on the stream.` - make sure you have the required tool (usually dotnet version) installed and on your path.
+`System.InvalidOperationException : An async read operation has already been started on the stream.` - some part of the external process invocation failed. Check to make sure tools like (gcc or required dotnet version) are installed.
 
 
 
