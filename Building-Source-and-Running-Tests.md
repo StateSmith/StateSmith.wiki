@@ -139,6 +139,10 @@ Check that `sysctl fs.inotify` now reports the correct number and try running th
 If your culture uses something other than a period for a decimal point, some of the unit tests may fail. This issue [#159](https://github.com/StateSmith/StateSmith/issues/159) has been solved for users though. Not sure how to apply that solution to all unit tests efficiently. Let me know if you run into any issues.
 
 
+## Specification Test Failures
+`System.InvalidOperationException : An async read operation has already been started on the stream.` - make sure you have the required tool (usually dotnet version) installed and on your path.
+
+
 
 <br>
 <br>
