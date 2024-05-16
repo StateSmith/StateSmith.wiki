@@ -79,8 +79,10 @@ Make sure that all script files contains valid NuGet references
 
 It appears to be a caching issue. Run the below command to fix.
 ```
-dotnet nuget locals all --clear
+dotnet nuget locals http-cache --clear
 ```
+More nuget tips: https://github.com/StateSmith/StateSmith/wiki/nuget-tips
+
 
 ## Troubleshooting - run isolated and in debug mode
 Try `dotnet script <your_script_file>.csx --isolated-load-context --debug --no-cache`
