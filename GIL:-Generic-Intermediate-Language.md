@@ -1,12 +1,22 @@
+# Intro
 To help support multiple different target languages, we are using a Generic Intermediate Language GIL.
 
 The selected state machine algorithm outputs GIL code, and then a transpiler converts GIL to the desired output language.
 
 Right now, our GIL code is just a subset of C# so that we can use the excellent Roslyn tools. I also don't want to create another language, parser, AST...
 
+
+<br><br><br><br>
+
+# You don't need to read the rest
 This is an advanced topic for contributors. Regular users of StateSmith don't need to understand the nitty gritty of the stuff in this page.
 
+See also https://github.com/StateSmith/StateSmith/wiki/Z:-mixing-GIL-and-user-code
+
 This page is also currently a collection of thoughts and not fully updated.
+
+<br><br><br><br>
+
 
 # GIL Method Pointers or Function Pointers?
 We have to decide whether GIL should output Method Pointers or Function Pointers.
