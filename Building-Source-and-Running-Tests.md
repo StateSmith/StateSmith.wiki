@@ -115,7 +115,7 @@ Expect a bit of googling to figure this out. Hit us up on discord if you need he
 
 These instructions are for the older vscode C# extension where `OmniSharp` is used. I don't know how to use the latest C# dev tools extension (I don't use it because it doesn't support .csx files).
 
-### Debugging Unit Tests
+### Running/Debugging Unit Tests
 Make sure `Code Lens` is enabled in vscode settings.
 
 ![image](https://github.com/StateSmith/StateSmith/assets/274012/b79e9bbc-8aee-4667-a092-ef0e99fd88fc)
@@ -127,7 +127,7 @@ Then scroll down a bit and enable these as well:
 C# `Code Lens` is a bit glitchy. You sometimes have to give it a few seconds or reload the vscode window.
 
 You can then navigate to some test code and run individual tests or debug them:
-![image](https://github.com/StateSmith/StateSmith/assets/274012/b2d61b6e-7e1b-4771-a23b-a391f328eb72)
+![image](https://github.com/StateSmith/StateSmith/assets/274012/e0754ed2-189e-420e-aefa-4ade4fdd4d72)
 
 Please let me know if you needed any other steps to get it working for you.
 
