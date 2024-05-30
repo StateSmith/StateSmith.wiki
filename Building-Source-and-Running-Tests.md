@@ -95,12 +95,12 @@ Helpful tips:
 <br>
 
 # Using an IDE (optional)
-I recommend the free edition of [Visual Studio](https://visualstudio.microsoft.com/downloads/). It is much better than vscode for hacking on large projects like StateSmith. It is `free` for open source collaborators. vscode works as well.
+If on Windows, I recommend the free edition of [Visual Studio](https://visualstudio.microsoft.com/downloads/). It just works. It is `free` for open source collaborators. vscode works as well.
 
-## Requirements
+## (Windows) Visual Studio
 I generally test on an updated Visual Studio 2022.
 
-## Running Unit Tests
+### Running Unit Tests
 Open the test explorer in Visual Studio.
 
 ![image](https://user-images.githubusercontent.com/274012/218225543-4cf390a7-4816-45c5-9428-21f305eb0d9a.png)
@@ -109,6 +109,27 @@ Then click on the green arrows to run the selected/all tests.
 
 ![image](https://user-images.githubusercontent.com/274012/218225643-b7e7389b-e81c-4385-8740-7af57e136a3a.png)
 
+
+## (Linux/Mac/Windows) Visual Studio Code
+Expect a bit of googling to figure this out. Hit us up on discord if you need help.
+
+These instructions are for the older vscode C# extension where `OmniSharp` is used. I don't know how to use the latest C# dev tools extension (I don't use it because it doesn't support .csx files).
+
+### Debugging Unit Tests
+Make sure `Code Lens` is enabled in vscode settings.
+
+![image](https://github.com/StateSmith/StateSmith/assets/274012/b79e9bbc-8aee-4667-a092-ef0e99fd88fc)
+
+Then scroll down a bit and enable these as well:
+
+![image](https://github.com/StateSmith/StateSmith/assets/274012/ba1f0be9-225b-484a-9b67-0a2048bae3f5)
+
+C# `Code Lens` is a bit glitchy. You sometimes have to give it a few seconds or reload the vscode window.
+
+You can then navigate to some test code and run individual tests or debug them:
+![image](https://github.com/StateSmith/StateSmith/assets/274012/b2d61b6e-7e1b-4771-a23b-a391f328eb72)
+
+Please let me know if you needed any other steps to get it working for you.
 
 
 <br>
