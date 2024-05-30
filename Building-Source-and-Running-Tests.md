@@ -86,7 +86,9 @@ If any failed, please refer to the troubleshooting section below.
 
 To run all tests (including the slow specification tests), see the specification tests section below.
 
-
+Helpful tips:
+* Run tests showing passing: `dotnet test -v=normal`
+* If you want to only run tests for a specific test project like `StateSmithTest` (or `StateSmith.CliTest`), cd into that directory first before running the command.
 
 
 <br>
@@ -96,11 +98,7 @@ To run all tests (including the slow specification tests), see the specification
 I recommend the free edition of [Visual Studio](https://visualstudio.microsoft.com/downloads/). It is much better than vscode for hacking on large projects like StateSmith. It is `free` for open source collaborators. vscode works as well.
 
 ## Requirements
-The test project uses C# 7 preview features like Raw string literals: https://devblogs.microsoft.com/dotnet/csharp-11-preview-updates/#raw-string-literals
-
-To get this to work with Visual Studio, see here: https://stackoverflow.com/questions/71355817/has-anyone-got-net-7-0-to-work-with-visual-studio-2022-professional
-
-Make sure you also update Visual Studio 2022. Visual Studio Version 17.4.4 works.
+I generally test on an updated Visual Studio 2022.
 
 ## Running Unit Tests
 Open the test explorer in Visual Studio.
