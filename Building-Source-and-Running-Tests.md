@@ -165,6 +165,7 @@ If your culture uses something other than a period for a decimal point, some of 
 
 
 ## Specification Test Failures
+NOTE! We run a lot of specification tests. Sometimes they will fail without a helpful error message (like below). If you are concerned, try running only the tests that failed again and they should pass (if CPU resources was the problem).
 `System.InvalidOperationException : An async read operation has already been started on the stream.` - some part of the external process invocation failed. Check to make sure tools like (gcc or required dotnet version) are installed.
 
 
