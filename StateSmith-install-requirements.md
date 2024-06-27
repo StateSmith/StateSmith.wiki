@@ -16,13 +16,4 @@ Install the `dotnet-script` tool with the below command:
 dotnet tool install -g dotnet-script
 ```
 
-## (optional) Windows registering c# script files (.csx)
-If you would like to be able to run .csx files like an executable (double click to run, command line...), type in the following command:
-
-```powershell
-dotnet script register
-```
-
-Linux automatically detects how to run .csx files if they start with a proper shebang: `#!/usr/bin/env dotnet-script`
-
 More info on [c# scripts here](https://github.com/dotnet-script/dotnet-script) if you are interested.
