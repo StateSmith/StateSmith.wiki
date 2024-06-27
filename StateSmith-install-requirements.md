@@ -13,7 +13,7 @@ dotnet --version
 # Install `dotnet-script`
 Install the `dotnet-script` tool with the below command:
 ```bash
-dotnet tool install -g dotnet-script
+dotnet tool install --global dotnet-script
 ```
 
 More info on [c# scripts here](https://github.com/dotnet-script/dotnet-script) if you are interested.
