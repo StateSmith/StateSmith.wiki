@@ -2,7 +2,7 @@
 Please report if you have any issues.
 
 # Install `dotnet`
-Type `dotnet --version` on the command line to see if you have the C# [dotnet 6 sdk (or newer) installed](https://dotnet.microsoft.com/en-us/download/dotnet/sdk-for-vs-code).
+Type `dotnet --version` on the command line to see if you have the C# [dotnet 6 sdk (or newer) installed](https://dotnet.microsoft.com/en-us/download/dotnet/sdk-for-vs-code). Recommend installing the latest dotnet Long Term Support (LTS) SDK.
 
 If not, download using the link above.
 ```console
