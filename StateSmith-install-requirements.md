@@ -12,7 +12,9 @@ dotnet tool install --global dotnet-script
 
 More info on [c# scripts here](https://github.com/dotnet-script/dotnet-script) if you are interested.
 
-# Install StateSmith.CLI
+# [optional] Install StateSmith.CLI
+This new tool is becoming the recommended way to run StateSmith.
+
 Install the `StateSmith.CLI` tool with the below command:
 ```bash
 dotnet tool install --global StateSmith.CLI
