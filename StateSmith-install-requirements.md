@@ -17,3 +17,4 @@ Install the `StateSmith.CLI` tool with the below command:
 ```bash
 dotnet tool install --global StateSmith.CLI
 ```
+More info on how to [update and use here](https://github.com/StateSmith/StateSmith/blob/main/src/StateSmith.Cli/README.md).
