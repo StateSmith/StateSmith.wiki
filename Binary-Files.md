@@ -1,13 +1,12 @@
 There are two main ways to run the StateSmith CLI:
 
-1. Download the pre-built binary for your computer.
-    * No need to install anything
-    * Doesn't require dotnet SDK
-    * Keep reading
-2. Install the StateSmith CLI using the dotnet SDK.
+1. Install the StateSmith CLI using the dotnet SDK.
     * Recommended if you already have a dotnet SDK (6,7,8) installed.
     * Smallest (28 MB), fastest, and simplest.
     * Instructions [here](https://github.com/StateSmith/StateSmith/blob/main/src/StateSmith.Cli/README.md).
+1. Download the pre-built binary for your computer.
+    * No need to install anything.
+    * Doesn't require dotnet SDK.
 
 
 <br>
@@ -16,15 +15,12 @@ There are two main ways to run the StateSmith CLI:
 If you don't want to install anything, you can download standalone binary files for various platforms: https://github.com/StateSmith/StateSmith/releases
 
 
-<br>
-
 ## Use Compressed Executable?
 Compressed binary executables take a bit longer to launch (~70ms), but are less than 1/2 the file size.
 
 > Note that the first run for compressed or uncompressed will take a few seconds. Subsequent runs are much faster.
 
 
-<br>
 
 ## Platform Testing
 NOTE! Only a few of the architectures have been tested as of July 2024.
