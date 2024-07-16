@@ -3,7 +3,7 @@ The simulator is a tool that allows you to interact with the state machine and s
 ## Contributors
 Special thanks to [@emmby](https://github.com/emmby) for bringing the simulator to life!
 
-## Current Limitations
+## Quirks & Limitations
 The simulator is very new and will improve over time. Here's a current listing of things to be aware of:
 
 * No user action code is run in the simulator. It simply notes the user action code that would have run.
