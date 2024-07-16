@@ -1,11 +1,12 @@
-# PlantUML input
-
 Initial support has been added and is working in the examples below. Please open a ticket or comment on [issue 21](https://github.com/StateSmith/StateSmith/issues/21) if you run into any problems or need additional features.
 
 The workflow is the same as for other diagram file types. Just feed StateSmith a PlantUML input file: 
 * `.pu`
 * `.puml`
 * `.plantuml`
+
+## Notes
+StateSmith treats state name and event names as case insensitive, but case matters to PlantUML.
 
 ## Examples
 See https://github.com/StateSmith/StateSmith-examples
