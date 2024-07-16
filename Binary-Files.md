@@ -31,7 +31,7 @@ Please report any tests (success/failure) [here](https://github.com/StateSmith/S
 | ---------------- | ---------------- | ------------ | ------------------------- |
 | win-x64          | ✅               | ✅           | Tested on WIN10/11        |
 | linux-x64        | ✅               | ✅           | Tested using WSL2         |
-| osx-x64          | ?                | ✅           | Works even for arm64 mac  |
+| osx-x64          | ?                | ✅           | Works even for arm64 mac. NOTE1 |
 | osx-arm64        | ? (probably not) | ❌           | Try using osx-x64 instead |
 | win-x86          | ?                | ✅           | Tested on WIN10/11        |
 | win-arm64        | ?                | ?            | Needs testing             |
@@ -39,6 +39,8 @@ Please report any tests (success/failure) [here](https://github.com/StateSmith/S
 | linux-musl-arm64 | ?                | ?            | Needs testing             |
 | linux-arm        | ?                | ?            | Needs testing             |
 | linux-arm64      | ?                | ?            | Needs testing             |
+
+* NOTE1 - minimum macOS version is 10.12 Sierra.
 
 
 <br><br>
