@@ -5,8 +5,8 @@ The workflow is the same as for other diagram file types. Just feed StateSmith a
 * `.puml`
 * `.plantuml`
 
-## Notes
-StateSmith treats state name and event names as case insensitive, but case matters to PlantUML.
+## Note
+StateSmith treats state name and event names as case insensitive, but case matters to PlantUML. This isn't a big deal, just use consistent casing in your PlantUML diagram.
 
 ## Examples
 See https://github.com/StateSmith/StateSmith-examples
