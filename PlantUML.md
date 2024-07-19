@@ -51,7 +51,7 @@ StateSmith Runner - finished with failure.
 ### Layout Tips
 You can often use extra `<<choice>>` PlantUML states to help hint at how you want things laid out like below.
 
-**NOTE!!!** StateSmith is smart enough to optimize away the extra helper `<<choice>>` states. They all get collapsed into one.
+> 🤓 NOTE: StateSmith is smart enough to optimize away the extra helper `<<choice>>` states. They all get collapsed into one.
 
 ![image](https://github.com/user-attachments/assets/c56589ab-0179-487a-9d8a-ef7724ab26ef)
 
