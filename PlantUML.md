@@ -1,3 +1,9 @@
+## New to PlantUML?
+https://plantuml.com/state-diagram
+
+## Working Well
+Recently, most of my state machines are smaller and I'm really enjoying the speed of diagramming with PlantUML.
+
 Please open a ticket or comment on [issue 21](https://github.com/StateSmith/StateSmith/issues/21) if you run into any problems or need additional features.
 
 The workflow is the same as for other diagram file types. Just feed StateSmith a PlantUML input file: 
@@ -42,11 +48,66 @@ StateSmith Runner - finished with failure.
 - single line comments
 - multiline line comments (allowed to be anywhere)
 
-## Tips:
+### Layout Tips
+You can often use extra `<<choice>>` PlantUML states to help hint at how you want things laid out like below.
+
+**NOTE!!!** StateSmith is smart enough to optimize away the extra helper `<<choice>>` states. They all get collapsed into one.
+
+![image](https://github.com/user-attachments/assets/c56589ab-0179-487a-9d8a-ef7724ab26ef)
+
+Combine these with arrow direction hints.
+```plantuml
+' choice routes
+ROUTE -right-> ROUTE_BOOT1
+ROUTE_BOOT1 -down-> BOOT1: [IS_STATUS(BOOT1)]
+ROUTE_BOOT1 -right-> ROUTE_BOOT2: else
+ROUTE_BOOT2 -down-> BOOT2: [IS_STATUS(BOOT2)]
+ROUTE_BOOT2 -right-> ROUTE_RUNNING_OK: else
+ROUTE_RUNNING_OK -down-> RUNNING_OK: [IS_STATUS(RUNNING_OK)]
+ROUTE_RUNNING_OK -right-> ROUTE_WARNING: else
+ROUTE_WARNING -down-> WARNING: [IS_STATUS(WARNING)]
+ROUTE_WARNING -right-> ROUTE_ERROR: else
+ROUTE_ERROR -down-> ERROR_SEQ1: / count = 3
+```
+
+
+Note that in PlantUML, there is a layout difference between `->` (short arrow) and `-->` (long arrow). They are both hints, but it can be helpful sometimes to use `->`.
+
+## Optional Styles
+```plantuml
+'############################ styles ############################
+' Define some colors for the states. Totally optional.
+skinparam state {
+    ' green style:
+    BackgroundColor<<green>> 60a917
+    FontColor<<green>> white
+
+    ' yellow style:
+    BackgroundColor<<yellow>> fff200
+    FontColor<<yellow>> black
+
+    ' red style:
+    BackgroundColor<<red>> a20025
+    FontColor<<red>> white
+
+    ' blue style:
+    BackgroundColor<<blue>> 1ba1e2
+    FontColor<<blue>> white
+
+    ' gold style:
+    BackgroundColor<<gold>> f0a30a
+
+    ' dark style:
+    BackgroundColor<<dark>> 545454
+    FontColor<<dark>> white
+}
+```
+
+## Advanced Tips
 - You can split complex state machines into multiple smaller PlantUML files using PlantUML preprocessing. See [issue 213](https://github.com/StateSmith/StateSmith/issues/213).
+
+
 
 ## Need more PlantUML syntax?
 See [Contributing: PlantUML](https://github.com/StateSmith/StateSmith/wiki/Contributing:-PlantUML).
 
-## New to PlantUML?
-https://plantuml.com/state-diagram
