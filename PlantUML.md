@@ -51,20 +51,8 @@ StateSmith Runner - finished with failure.
 
 
 ### Layout Tip: Left Align Transition Label
-Let's say you have a transition behavior that you want to split across multiple lines like this:
-
-![image](https://github.com/user-attachments/assets/bf191919-d51c-4b6d-9636-951c08eee973)
-
-You can accomplish this by adding `\l` (for left-align) and `\n` (for newlines) in your label:
-
-```
-PRESSED_STABLE --> RELEASED_DEBOUNCE: \l[! is_pressed] / {\n  out.release = true; \n}
-```
-
-Without the `\l`, your text will be center aligned like this:
-
-![image](https://github.com/user-attachments/assets/9ece9787-3f83-42ec-bf13-12b679c6c1aa)
-
+Coming soon.
+https://github.com/StateSmith/StateSmith/issues/362
 
 
 
