@@ -38,6 +38,7 @@ StateSmith Runner - finished with failure.
 - transitions
 - stereotypes
 - notes (short/long/floating)
+- history states
 
 ## Ignored diagram elements:
 - `hide empty description`
@@ -47,6 +48,22 @@ StateSmith Runner - finished with failure.
 - `skinparam <identifier> {*}`
 - single line comments
 - multiline line comments (allowed to be anywhere)
+
+
+### Layout Tip: PlantUML Arrows
+It is generally recommended to use `-->` or `->` most often and let PlantUML figure out the best way to draw the arrows and then only use the more specific arrows when necessary.
+
+Here's a full listing of what StateSmith supports:
+
+| Arrow Text           | Effect                  |
+| -------------------- | ----------------------- |
+| `->`                 | horizontal (left/right) |
+| `-->`                | vertical (up/down)      |
+| `-up->` or `-u->`    | pointing up             |
+| `-down->` or `-d->`  | pointing down           |
+| `-left->` or `-l->`  | pointing left           |
+| `-right->` or `-r->` | pointing right          |
+| `--->` ... `----->`  | longer vertical lines   |
 
 
 
@@ -77,9 +94,6 @@ ROUTE_WARNING -down-> WARNING: [IS_STATUS(WARNING)]
 ROUTE_WARNING -right-> ROUTE_ERROR: else
 ROUTE_ERROR -down-> ERROR_SEQ1: / count = 3
 ```
-
-
-Note that in PlantUML, there is a layout difference between `->` (short arrow) and `-->` (long arrow). They are both hints, but it can be helpful sometimes to use `->`.
 
 ## Optional Styles
 ```plantuml
