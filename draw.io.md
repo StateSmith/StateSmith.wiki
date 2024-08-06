@@ -1,3 +1,14 @@
+# Improvements Coming
+⭐ More usability improvements coming soon. Feedback welcome.
+
+> 📢 NOTE! You will probably run into the issue of draw.io showing nodes as grouped when they actually aren't.
+> See https://github.com/StateSmith/StateSmith/wiki/Troubleshooting#non-related-nodes-overlap
+
+<br> 
+
+---
+
+# draw.io UI Choice
 You can use draw.io online, the draw.io offline app, draw.io for vscode, or even draw.io for confluence.
 
 You'll probably want to use either vscode or the draw.io offline app. Both have their advantages ([more info](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/)).
