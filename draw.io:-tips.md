@@ -1,7 +1,8 @@
 # Make Some Space
 It can be helpful to collapse the sidebars (especially if working on a laptop).
 
-![make-some-space](https://user-images.githubusercontent.com/274012/228716394-8526e4c2-6251-417d-babe-324237c86e39.gif)
+![make-space](https://github.com/user-attachments/assets/c2b032b6-3f06-4022-b409-c5b605c0fe02)
+
 
 # Pan
 Hold the right mouse button or scroll wheel button while moving the mouse to pan around.
@@ -19,72 +20,6 @@ This is super useful!
 https://drawio.freshdesk.com/support/solutions/articles/16000042367-use-the-scratchpad-in-diagrams-net
 
 
-
-
-# Zoom Extents
-Hit `enter` or zoom toolbar.
-
-![image](https://github.com/user-attachments/assets/e24f02fe-84b9-48a3-9fd2-aa8ead34b250)
-
-# Styling
-Feel free to style the shapes however you want.
-
-![styling-2](https://user-images.githubusercontent.com/274012/229120306-bf62e282-1c88-4d4d-9327-b098e11068fc.gif)
-
-A state's nested text node has [some restrictions](https://github.com/StateSmith/StateSmith/wiki/draw.io:-styling-restrictions) so that StateSmith can parse the design properly.
-
-
-
-
-# Enter/Exit A Group [without plugin]
-This is easier with the [plugin](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/How-to-Use#enterexit-a-group).
-
-Hotkeys:
-* enter a group: `CTRL+SHIFT+END`
-* exit a group: `CTRL+SHIFT+HOME`
-* exit to root: `SHIFT+HOME`
-
-Or use `Arrange > Layout` menu.
-
-![image](https://github.com/user-attachments/assets/ff9f1bff-7336-4d3f-870d-223e04b811ed)
-
-
-
-# Group States [without plugin]
-This is easier [with the plugin](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/How-to-Use#group-states).
-
-DO NOT use normal draw.io grouping to group states into a parent state.
-
-![bad-group](https://github.com/user-attachments/assets/3f5f5828-13e2-4901-a005-07139e4738bd)
-
-Instead, get a new state to be the parent (can copy paste an existing), and then move existing into that parent state.
-
-![good-group](https://github.com/user-attachments/assets/bb129640-eb2f-4d93-8d79-1efd67d0e157)
-
-
-# Visually Collapse A State
-Press the small `-` button in the top left corner to visually collapse a state/group. Your design functions the exact same way regardless of whether a state is visually expanded or collapsed. When state machines start to get large and some level of abstraction is needed, simply collapse the state and leave it collapsed.
-
-> Tip: entry and exit points are very useful with collapsed states.
-
-See `Copy Paste Size` for a simple way of keeping the shape the same size.
-
-![collaspe-state](https://github.com/StateSmith/StateSmith-drawio-plugin/assets/274012/8009507b-b165-4b61-8a47-2f7433014352)
-
-
-# Copy Paste Size
-This is handy in a number of situations, but particularly when collapsing a state and you want its size to remain the same.
-
-![paste-size](https://github.com/StateSmith/StateSmith-drawio-plugin/assets/274012/590a41cd-ebc6-4aa3-a4ef-6854c5694f09)
-
-
-
-# Adding Shapes From Sidebar
-Without the plugin, you won't have the shapes below, but you can create your own 
-
-You can either drag shapes in from the sidebar or just click on them.
-
-![drag-in](https://user-images.githubusercontent.com/274012/229119805-2157d954-0c47-403b-8d2a-0bca77fe034a.gif)
 
 
 # Connecting Shapes
@@ -122,15 +57,16 @@ Select a transition, then use the diamond control.
 
 
 
-# Delete A Shape With Connected Edges
-`CTRL + delete` to delete a vertex and connected edges (edges are normally left hanging).
 
 
 
-# Styling Fonts
-Style the fonts however you want, but [don't style their outer shape though](https://github.com/StateSmith/StateSmith/wiki/draw.io:-styling-restrictions).
+# Styling
+Feel free to style the shapes however you want.
 
-![style-fonts](https://user-images.githubusercontent.com/274012/229119896-f7e46f5f-f191-4852-8233-3bef2b364b06.gif)
+![styling-2](https://user-images.githubusercontent.com/274012/229120306-bf62e282-1c88-4d4d-9327-b098e11068fc.gif)
+
+A state's nested text node has [some restrictions](https://github.com/StateSmith/StateSmith/wiki/draw.io:-styling-restrictions) so that StateSmith can parse the design properly.
+
 
 
 
@@ -146,10 +82,88 @@ Hold `CTRL` while moving a shape to clone it.
 ![move-and-clone](https://user-images.githubusercontent.com/274012/229667250-5988af03-4af6-49cb-bf39-803d85c66622.gif)
 
 
+
+
+# Delete A Shape With Connected Edges
+`CTRL + delete` to delete a vertex and connected edges (edges are normally left hanging).
+
+
+
+# Group States [without plugin]
+This is easier [with the plugin](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/How-to-Use#group-states).
+
+DO NOT use normal draw.io grouping to group states into a parent state.
+
+![bad-group](https://github.com/user-attachments/assets/3f5f5828-13e2-4901-a005-07139e4738bd)
+
+Instead, get a new state to be the parent (can copy paste an existing), and then move existing into that parent state.
+
+![good-group](https://github.com/user-attachments/assets/bb129640-eb2f-4d93-8d79-1efd67d0e157)
+
+
+
+
+
+# Enter/Exit A Group [without plugin]
+This is easier with the [plugin](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/How-to-Use#enterexit-a-group).
+
+Hotkeys:
+* enter a group: `CTRL+SHIFT+END`
+* exit a group: `CTRL+SHIFT+HOME`
+* exit to root: `SHIFT+HOME`
+
+Or use `Arrange > Layout` menu.
+
+![image](https://github.com/user-attachments/assets/ff9f1bff-7336-4d3f-870d-223e04b811ed)
+
+
+
+
+
+# Visually Collapse A State
+Press the small `-` button in the top left corner to visually collapse a state/group. Your design functions the exact same way regardless of whether a state is visually expanded or collapsed. When state machines start to get large and some level of abstraction is needed, simply collapse the state and leave it collapsed.
+
+> Tip: entry and exit points are very useful with collapsed states.
+
+See `Copy Paste Size` for a simple way of keeping the shape the same size.
+
+![collaspe-state](https://github.com/StateSmith/StateSmith-drawio-plugin/assets/274012/8009507b-b165-4b61-8a47-2f7433014352)
+
+
+
+
+# Copy Paste Size
+This is handy in a number of situations, but particularly when collapsing a state and you want its size to remain the same.
+
+![paste-size](https://github.com/StateSmith/StateSmith-drawio-plugin/assets/274012/590a41cd-ebc6-4aa3-a4ef-6854c5694f09)
+
+
+
+
+
+# Zoom Extents
+Hit `enter` or zoom toolbar.
+
+![image](https://github.com/user-attachments/assets/e24f02fe-84b9-48a3-9fd2-aa8ead34b250)
+
+
+
+
+
+
+# Styling Fonts
+Style the fonts however you want, but [don't style their outer shape though](https://github.com/StateSmith/StateSmith/wiki/draw.io:-styling-restrictions).
+
+![style-fonts](https://user-images.githubusercontent.com/274012/229119896-f7e46f5f-f191-4852-8233-3bef2b364b06.gif)
+
+
+
 # Floating vs Fixed Connections
 https://www.youtube.com/watch?v=xM04I-WVXlE&ab_channel=draw.io
 
 [![image](https://user-images.githubusercontent.com/274012/233869408-d6677ba3-ca69-41b8-9f94-eb74a8cf258b.png)](https://www.youtube.com/watch?v=xM04I-WVXlE&ab_channel=draw.io)
+
+
 
 # Edit Vertex Geometry
 `CTRL + SHIFT + M` To bring up dialog. Useful to resize all selected states at once.
@@ -157,17 +171,26 @@ https://www.youtube.com/watch?v=xM04I-WVXlE&ab_channel=draw.io
 [![image](https://user-images.githubusercontent.com/274012/233869446-8a20a4b1-4f40-4499-ae53-098419c63e9b.png)
 ](https://www.youtube.com/watch?v=AdiGnkpzZsk&ab_channel=draw.io)
 
+
+
+
 # Sketch Style And Rounded Corners
 The sketch style looks pretty fun. Might be nice for an online tutorial.
 
 ![sketch-style](https://user-images.githubusercontent.com/274012/229131118-0dab7dcd-762c-4ba2-9dc9-3f4ed5fda043.gif)
 
+
+
 # Change Between Pages
 * `CTRL+SHIFT+PG_UP`
 * `CTRL+SHIFT+PG_DOWN`
 
+
+
 # Shortcuts Cheat Sheet
 https://drawio-app.com/blog/draw-io-diagramming-in-confluence-cheat-sheets-for-beginners/#
+
+
 
 # Adding a Boatload of Connected States
 Hold ALT when clicking on the sidebar palette to put down a new vertex and automatically connect it to the currently selected vertex. You can also hold SHIFT and or CTRL to change the direction of the arrow.
@@ -176,6 +199,8 @@ Hold ALT when clicking on the sidebar palette to put down a new vertex and autom
 * ALT + SHIFT + click: add and join to the right.
 * ALT + CTRL + click: add and join upwards.
 * ALT + SHIFT + CTRL: add and join to the left.
+
+
 
 # draw.io tutorials
 https://drawio-app.com/tutorials/
