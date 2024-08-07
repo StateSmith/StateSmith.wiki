@@ -30,6 +30,7 @@ Hover over a shape to see its connection points. Then use those connection point
 
 
 # Add Shape Connection Points
+If you need more connection points on a shape, you can easily add them.
 [4:36 minute video](https://www.youtube.com/watch?v=GCd38a2NsQQ&ab_channel=StateSmith).
 
 [![image](https://user-images.githubusercontent.com/274012/233871376-ccff4bd7-d02e-4e3a-9891-9299fa15db11.png)](https://www.youtube.com/watch?v=GCd38a2NsQQ&ab_channel=StateSmith)
