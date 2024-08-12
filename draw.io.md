@@ -8,6 +8,13 @@
 
 ---
 
+# Usage Tips
+https://github.com/StateSmith/StateSmith/wiki/draw.io:-tips
+
+<br> 
+
+---
+
 # draw.io UI Choice
 You can use draw.io online, the draw.io offline app, draw.io for vscode, or even draw.io for confluence.
 
