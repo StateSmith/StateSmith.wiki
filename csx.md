@@ -1,4 +1,4 @@
-C# script files (*.csx) allow user scripts to be much less intrusive in your source code.
+C# script files (*.csx) allow user scripts to be much less intrusive in your source code compared to C# projects.
 
 Here's some helpful links:
 * https://github.com/StateSmith/StateSmith/wiki/vscode-csx/
