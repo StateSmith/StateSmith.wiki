@@ -68,7 +68,6 @@ Here's a full listing of what StateSmith supports:
 
 
 ### Layout Tip: Left Align Transition Label
-Coming soon.
 https://github.com/StateSmith/StateSmith/issues/362
 
 
