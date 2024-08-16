@@ -41,7 +41,7 @@ Pros:
 * vscode drawio extension recognizes this type automatically.
 
 Cons:
-* Different draw.io tools (like vscode extension) [have bugs to watch out for](https://github.com/StateSmith/StateSmith-drawio-plugin/issues/25) with svg files.
+* vscode extension [has bugs to watch out for](https://github.com/StateSmith/StateSmith-drawio-plugin/issues/25) with svg files.
 * When we add multiple page support, vscode extension [has another quirk](https://github.com/StateSmith/StateSmith/issues/380).
 * The design is encoded inside the SVG file. Might want to treat as a binary file for git.
 * A bit harder to [see XML](https://drawio-app.com/blog/extracting-the-xml-from-mxfiles/).
