@@ -2,6 +2,8 @@
 * if you just want it to work, use `.drawio` xml files
 * if you want snazzy svg files and don't mind learning the quirks of different draw.io UI tools, use `.drawio.svg`.
 
+<br>
+
 ---
 
 StateSmith recognizes the following file extensions as draw.io files:
