@@ -1,6 +1,6 @@
 # TLDR
 * if you just want it to work, use `.drawio` xml files
-* if you want snazzy svg files and don't mind learning the quirks of different draw.io UI tools, use `.drawio.svg`. Can also just avoid using the unofficial vscode draw.io extension which is rarely updated and has a number of quirks.
+* if you want snazzy svg files and don't mind learning the quirks of different draw.io UI tools, use `.drawio.svg`. You can also just avoid using the unofficial vscode draw.io extension which is rarely updated and has a number of quirks.
 
 <br>
 
