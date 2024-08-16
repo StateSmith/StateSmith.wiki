@@ -9,7 +9,8 @@
 
 StateSmith recognizes the following file extensions as draw.io files:
 * `.drawio` (regular xml) - generally works better. **Recommended.**
-* `.drawio.svg` (encoded xml)
+* `.drawio.svg` (encoded xml) - works well with official draw.io application
+    * unofficial vscode draw.io extension has numerous quirks
 * `.dio` (regular xml)
 
 
