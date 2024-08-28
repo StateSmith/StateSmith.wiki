@@ -1,3 +1,10 @@
+# deprecated
+See [toml settings](https://github.com/StateSmith/StateSmith/blob/main/docs/settings.md) instead.
+
+This is now deprecated. It is still supported, but new render config settings will not be added to it.
+
+---
+
 Version 0.7.7 added support for diagram based render config settings as shown below. You can either place a `$RenderConfig` group at the document root (orange group), or directly inside a state machine (blue group). The orange group will apply to both `MySM1` and `MySm2`. The blue RenderConfig group will only apply to `MySm1`.
 
 ![image](https://user-images.githubusercontent.com/274012/216792278-cdd0763b-ce76-4a51-bde4-f40d655f1443.png)
