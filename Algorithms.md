@@ -16,6 +16,20 @@ Each state machine instance has a few pointers and an array of pointers the size
 
 ---
 
+# (work in progress) AlgoBalanced2
+The Balanced2 algorithm is a variant of Balanced1. Instead of dynamically updating function pointers, Balanced2 uses a more traditional `switch/case` mapping.
+
+Pros:
+* minimal RAM usage (as low as 1 byte)
+* looks more like hand written state machine code (easier to follow)
+
+Cons:
+* may use more stack for large deeply nested designs although Tail Chain Optimization (TCO) may eliminate this.
+* a bit slower than function pointers
+
+
+---
+
 # [AlgoFlattened1 - TODO](https://github.com/StateSmith/StateSmith/issues/116)
 The idea here is that we transform the state machine graph to flatten the nesting of states (hierarchy).
 
