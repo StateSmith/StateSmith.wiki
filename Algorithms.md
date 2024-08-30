@@ -15,6 +15,25 @@ SmRunner smRunner = new(diagramPath: somePath, renderConfig: someRenderConfig, t
 smRunner.Settings.algorithmId = AlgorithmId.Balanced1;
 ```
 
+<br>
+
+# ✅ `Balanced2`
+
+The Balanced2 algorithm is a variant of Balanced1. Instead of dynamically updating function pointers, Balanced2 uses a more traditional `switch/case` mapping.
+
+Pros:
+* minimal RAM usage (as low as 1 byte per state machine instance)
+* looks more like hand written state machine code (easier to follow)
+
+Cons:
+* may use more stack for large deeply nested designs although Tail Chain Optimization (TCO) may eliminate this.
+* a bit slower than function pointers
+* might use a bit more code space
+
+---
+
+
+<br>
 
 # ✅ `Balanced1`
 The current Balanced1 algorithm tries to balance the following:
@@ -29,20 +48,6 @@ The current Balanced1 algorithm tries to balance the following:
 Each state machine instance has a few pointers and an array of pointers the size of the event count. In my personal experience, state machines that have lots of instances generally don't have many events so the cost is small, but that might not be the case for everything. One example is the button debouncing state machine that I use 4 of for the laser tag demo. It only listens to a single event so the multiplied cost by event count is negligible.
 
 [This page has some alternative Ideas](https://github.com/StateSmith/StateSmith/wiki/Z:-algorithm-misc).
-
----
-
-# `Balanced2`
-The Balanced2 algorithm is a variant of Balanced1. Instead of dynamically updating function pointers, Balanced2 uses a more traditional `switch/case` mapping.
-
-Pros:
-* minimal RAM usage (as low as 1 byte)
-* looks more like hand written state machine code (easier to follow)
-
-Cons:
-* may use more stack for large deeply nested designs although Tail Chain Optimization (TCO) may eliminate this.
-* a bit slower than function pointers
-* might use a bit more code space
 
 ---
 
