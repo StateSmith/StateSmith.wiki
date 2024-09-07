@@ -1,6 +1,8 @@
+# Support Matrix
 StateSmith can support multiple code generation algorithm strategies so that you can choose the one that best suits your design.
 
-# Support Matrix
+The `Balanced2` algorithm is our new default algorithm (see below).
+
 |            | `Balanced1` | `Balanced2` |
 | ---------- | ----------- | ----------- |
 | C/C++      | ✅           | ✅           |
