@@ -1,5 +1,17 @@
 StateSmith can support multiple code generation algorithm strategies so that you can choose the one that best suits your design.
 
+# Support Matrix
+| Transpiler | Balanced1 | Balanced2 |
+| ---------- | --------- | --------- |
+| C/C++      | ✅         | ✅         |
+| C#         | ✅         | ✅         |
+| JavaScript | ✅         | ✅         |
+| Java       | (not yet) | ✅         |
+
+<br>
+
+
+
 # Selecting An Algorithm
 The current default changed to `Balanced2` in lib version `0.13.0`, but you can continue using `Balanced1` if you wish using the settings below.
 
@@ -16,6 +28,8 @@ smRunner.Settings.algorithmId = AlgorithmId.Balanced1;
 ```
 
 <br>
+
+
 
 # ✅ `Balanced2`
 
