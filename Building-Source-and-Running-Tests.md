@@ -9,6 +9,7 @@ NOTE! You probably don't need to run the specification tests unless you are work
 
 * Install `nodejs` version 21 or later (to test javascript code gen). 
     * Linux NOTE!!! Many distro package managers use an old version of nodejs (v12) which is too old. You'll get errors like `SyntaxError: Unexpected token '{'`. For debian/ubuntu, get latest from [NodeSource](https://nodejs.org/en/download/package-manager#debian-and-ubuntu-based-linux-distributions).
+* Install a java sdk.
 
 ### [Windows]
 * Install `WSL2`
