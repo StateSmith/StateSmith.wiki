@@ -1,12 +1,12 @@
 StateSmith can support multiple code generation algorithm strategies so that you can choose the one that best suits your design.
 
 # Support Matrix
-| Transpiler | Balanced1 | Balanced2 |
-| ---------- | --------- | --------- |
-| C/C++      | ✅         | ✅         |
-| C#         | ✅         | ✅         |
-| JavaScript | ✅         | ✅         |
-| Java       | (not yet) | ✅         |
+|            | `Balanced1` | `Balanced2` |
+| ---------- | ----------- | ----------- |
+| C/C++      | ✅           | ✅           |
+| C#         | ✅           | ✅           |
+| JavaScript | ✅           | ✅           |
+| Java       | (not yet)   | ✅           |
 
 <br>
 
