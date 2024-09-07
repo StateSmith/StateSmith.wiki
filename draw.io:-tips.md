@@ -1,3 +1,8 @@
+# "Proper" Dark Mode Colors
+By default, draw.io dark mode uses a "cheap css filter" that many people don't like. You can [easily disable that here](https://github.com/jgraph/drawio/discussions/3701).
+
+<br>
+
 # Make Some Space
 It can be helpful to collapse the sidebars (especially if working on a laptop).
 
