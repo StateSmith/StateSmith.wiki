@@ -9,6 +9,7 @@ The `Balanced2` algorithm is our new default algorithm (see below).
 | C#         | ✅           | ✅           |
 | JavaScript | ✅           | ✅           |
 | Java       | (not yet)   | ✅           |
+| Python     | (not yet)   | ✅           |
 
 <br>
 
