@@ -1,3 +1,11 @@
+# Install is Optional
+You can use the [StateSmith.Cli](https://github.com/StateSmith/StateSmith/blob/main/src/StateSmith.Cli/README.md) without installing anything.
+
+You only need to follow these instructions if you are using .csx files for advanced code gen.
+
+<br><br><br>
+
+
 # These instructions work for Windows, Linux, mac
 Please report if you have any issues.
 
