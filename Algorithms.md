@@ -3,7 +3,7 @@ StateSmith can support multiple code generation algorithm strategies so that you
 
 The `Balanced2` algorithm is our new default algorithm (see below).
 
-|            | `Balanced1` | `Balanced2` |
+|            | `Balanced1`<br>(function pointers) | `Balanced2`<br>(switch/case) |
 | ---------- | ----------- | ----------- |
 | C/C++      | ✅           | ✅           |
 | C#         | ✅           | ✅           |
