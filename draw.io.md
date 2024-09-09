@@ -1,8 +1,8 @@
-# Improvements Coming
-⭐ More usability improvements coming soon. Feedback welcome.
+# 📢 Common Beginner Issue
+Most beginners will run into the issue of draw.io showing nodes as grouped when they actually aren't.
 
-> 📢 NOTE! You will probably run into the issue of draw.io showing nodes as grouped when they actually aren't.
-> See https://github.com/StateSmith/StateSmith/wiki/Troubleshooting#non-related-nodes-overlap
+See https://github.com/StateSmith/StateSmith/wiki/Troubleshooting#non-related-nodes-overlap
+
 
 <br> 
 
