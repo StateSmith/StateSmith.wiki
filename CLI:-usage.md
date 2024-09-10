@@ -1,4 +1,5 @@
 ### Create a new project
+Issue the following command.
 ```
 ss.cli create
 ```
@@ -81,3 +82,8 @@ Usage:
 To get help for a specific verb, use the command name followed by --help
 ```
 
+<br>
+
+## Manifest files [optional]
+Here's an older video walkthough that is missing many new features, but it explains manifest files well.<br>
+https://www.youtube.com/watch?v=2y1tLmNpz78
