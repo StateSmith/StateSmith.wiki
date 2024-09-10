@@ -100,5 +100,6 @@ dotnet tool install --global StateSmith.Cli --allow-downgrade --version 0.8.2-di
 <br>
 
 
-## next...
-see usage tips https://github.com/StateSmith/StateSmith/wiki/CLI:-Usage
+
+## more info
+See [CLI Wiki Root Page](https://github.com/StateSmith/StateSmith/wiki/CLI:-Command-Line-Interface)
