@@ -1,6 +1,6 @@
-## StateSmith CLI - a massive step up in productivity
+## StateSmith CLI `ss.cli` - a massive step up in productivity 🚀
 
-Seriously, you can create new projects and generate code in just a few seconds. 🚀
+Seriously, you can create new projects and generate code in just a few seconds.
 
 See wiki subpages:
 - [Download or Install](https://github.com/StateSmith/StateSmith/wiki/CLI:-Download-or-Install)
