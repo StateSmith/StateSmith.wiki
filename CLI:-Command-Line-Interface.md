@@ -1,4 +1,4 @@
-The StateSmith CLI provides a massive step up in productivity!
+## StateSmith CLI - a massive step up in productivity
 
 Seriously, you can create new projects and generate code in just a few seconds. 🚀
 
