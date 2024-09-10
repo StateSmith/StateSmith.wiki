@@ -71,5 +71,34 @@ chmod +x ss.cli
 sudo mv ss.cli /usr/local/bin
 ```
 
-# next...
-see usage tips
+
+
+<br>
+<br>
+
+
+## `dotnet tool` Tips
+If you installed the StateSmith CLI using the `dotnet tool` command, here's a number of helpful tips.
+
+### Updating
+```
+dotnet tool update --global StateSmith.Cli
+```
+
+### Uninstall
+```
+dotnet tool uninstall --global StateSmith.Cli
+```
+
+### Install Specific Version or Test Release
+Test releases are usually unlisted on nuget website. They also aren't detected by ss.cli update checks.
+```
+dotnet tool install --global StateSmith.Cli --allow-downgrade --version 0.8.2-diag-only-1
+```
+
+
+<br>
+
+
+## next...
+see usage tips https://github.com/StateSmith/StateSmith/wiki/CLI:-usage
