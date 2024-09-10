@@ -1,7 +1,3 @@
-<br>
-
-
-# Download Binary or Install
 StateSmith is written in cross platform C# and can be run on Windows, Linux, and macOS. I chose C# because I make heavy use of the open source Roslyn compiler to transpile the generated state machine code into various programming languages.
 
 There are two main ways to run the StateSmith CLI:
