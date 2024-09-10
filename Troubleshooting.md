@@ -10,4 +10,5 @@ See https://youtu.be/wKOCZDBl420?si=RFn4Q4CUuymgX1vQ&t=510 (watch for about a mi
 
 
 ## User Interface Related Help
+Even if you aren't using the StateSmith plugin, there's some helpful tips in the following link.
 See https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Troubleshooting
