@@ -29,7 +29,7 @@ If you run into any issues, please consider installing the StateSmith CLI using 
 Binary release files: [https://github.com/StateSmith/StateSmith/releases](https://github.com/StateSmith/StateSmith/releases)
 
 ### Windows
-1. Download the binary from our [releases page](https://github.com/StateSmith/StateSmith/releases). If unsure, use [windows-x64-compressed](https://github.com/StateSmith/StateSmith/releases/download/cli-v0.14.0/ss.cli-win-x64-compressed.exe).
+1. Download the binary from our [releases page](https://github.com/StateSmith/StateSmith/releases). If unsure, use [windows-x64-compressed](https://github.com/StateSmith/StateSmith/releases/download/cli-v0.14.1/ss.cli-win-x64-compressed.exe).
 1. Rename the downloaded binary to `ss.cli.exe` to be consistent with tutorials.
 1. Consider putting the download binary somewhere that is on your PATH so you can run `ss.cli` from any directory.
 
@@ -39,7 +39,7 @@ The below instructions assume Linux x64 (non-Alpine). Alpine and `ARM` binaries 
 
 ```sh
 # download the 60 MB binary
-wget https://github.com/StateSmith/StateSmith/releases/download/cli-v0.14.0/ss.cli-linux-x64-compressed
+wget https://github.com/StateSmith/StateSmith/releases/download/cli-v0.14.1/ss.cli-linux-x64-compressed
 
 # rename the binary to be consistent with tutorials
 mv ss.cli-linux-x64-compressed ss.cli
@@ -58,7 +58,7 @@ sudo mv ss.cli /usr/local/bin
 
 ```sh
 # download the 60 MB binary
-wget https://github.com/StateSmith/StateSmith/releases/download/cli-v0.14.0/ss.cli-osx-x64-compressed
+wget https://github.com/StateSmith/StateSmith/releases/download/cli-v0.14.1/ss.cli-osx-x64-compressed
 
 # rename the binary to be consistent with tutorials
 mv ss.cli-osx-x64-compressed ss.cli
