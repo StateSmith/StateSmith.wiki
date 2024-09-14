@@ -6,6 +6,8 @@ ss.cli create
 
 This will bring up a wizard that guides you through quickly creating a new StateSmith project. It remembers your choices for the next time you run the command so you should only need to enter in the project name and then hit enter a few times to create a new project.
 
+Here's a [2 minute video](https://www.youtube.com/watch?v=niiIDh5GHy0) showing it in action with a bit of extra advice.
+
 ![](https://github.com/user-attachments/assets/7c00c5f5-baa3-4c25-94e4-53ac87069615)
 
 
