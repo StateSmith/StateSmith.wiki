@@ -25,4 +25,4 @@ You can then read and clear those variables in a critical section (disable inter
 # Examples
 Care to share a simple repo with an example of safe concurrency for a specific language/framework? Would be helpful as there are too many combinations I can't cover alone.
 
-I currently only have a single example [for C#](https://github.com/StateSmith/StateSmith-examples/tree/main/csharp/space-menu-1).
+I currently only have a [few examples](https://github.com/StateSmith/StateSmith-examples/blob/main/README.md#-concurrency).
