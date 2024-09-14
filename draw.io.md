@@ -1,11 +1,11 @@
-# NEW Tutorial Series
+# 🌟 NEW Tutorial Series 🌟
 https://github.com/StateSmith/tutorial-4/
 
 
 <br>
 
 
-# 📢 Common Beginner Issue
+# 📢 Common Beginner Issue 📢
 Most beginners will run into the issue of draw.io showing nodes as grouped when they actually aren't.
 
 See https://github.com/StateSmith/StateSmith/wiki/Troubleshooting#non-related-nodes-overlap
