@@ -13,7 +13,7 @@ If your state machine will only be accessed by a single thread/task, no worries!
 # Concurrency Solutions
 There are a lot of ways to handle concurrency depending on your programming language and framework/platform.
 
-My personal favorite is to use a thread safe queue. In the below image, Thread 1 and 3 put events into the queue. The state machine (Thread 2) reads the events from the queue and processes them. The state machine can also push events into the queue for itself to process later as well.
+One of my personal favorites is to use a thread safe queue. In the below image, Thread 1 and 3 put events into the queue. The state machine (Thread 2) reads the events from the queue and processes them. The state machine can also push events into the queue for itself to process later as well.
 
 ![image](https://user-images.githubusercontent.com/274012/233886021-1d396612-16d0-4a3d-a50b-6f6917f4d7fb.png)
 
