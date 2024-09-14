@@ -1,8 +1,8 @@
 ## New Tutorials
 The below tutorials use new StateSmith features that are more user friendly. They use different diagram tools, but mirror each other fairly closely otherwise.
 
-- [Tutorial-3](https://github.com/StateSmith/tutorial-3) - `PlantUML` `CLI` `text`<br>
-- [Tutorial-4](https://github.com/StateSmith/tutorial-4) - `draw.io` `CLI` `text` `🎥 video series`<br>
+- [Tutorial-3](https://github.com/StateSmith/tutorial-3) - `PlantUML` `CLI` `text`
+- [Tutorial-4](https://github.com/StateSmith/tutorial-4) - `draw.io` `CLI` `text` `🎥 video series`
 
 <br><br>
 
