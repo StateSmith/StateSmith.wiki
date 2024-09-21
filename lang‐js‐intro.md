@@ -1,4 +1,3 @@
-# Intro
 This is a quick intro to StateSmith for JavaScript developers. We also support C, C++, C#, Java, and Python. TypeScript support will be coming soon.
 
 StateSmith is a free and open source program that turns your state machine diagrams into code.
