@@ -84,7 +84,6 @@ The below tutorials use new StateSmith features that are more user friendly. The
 
 - [Tutorial-3](https://github.com/StateSmith/tutorial-3) - `PlantUML` `CLI` `text lessons`
 - [Tutorial-4](https://github.com/StateSmith/tutorial-4) - `draw.io` `CLI` `text lesson & 🎥 video series`
-- [older...](https://github.com/StateSmith/StateSmith/wiki/Learning-Resources)
 
 
 <br>
