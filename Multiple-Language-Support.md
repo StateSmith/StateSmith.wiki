@@ -2,14 +2,14 @@ Supported Languages:
 1. ✅ C99
 1. ✅ C++ (although still C style - not idiomatic yet)
 1. ✅ C#
-1. ✅ js
+1. ✅ JavaScript
+1. ✅ TypeScript
 1. ✅ Java
 1. ✅ Python 3.10+
 
 Other's to support:
-1. TypeScript
-1. go
 1. C++ idiomatic
+1. go
 1. rust
 1. php
 1. verilog (community contribution)
