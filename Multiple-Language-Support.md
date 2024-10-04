@@ -1,6 +1,7 @@
 Supported Languages:
 1. ✅ C99
-1. ✅ C++ (although still C style - not idiomatic yet)
+1. ✅ C11++ (class)
+1. ✅ C++ (C style)
 1. ✅ C#
 1. ✅ JavaScript
 1. ✅ TypeScript
@@ -8,7 +9,6 @@ Supported Languages:
 1. ✅ Python 3.10+
 
 Other's to support:
-1. C++ idiomatic
 1. go
 1. rust
 1. php
