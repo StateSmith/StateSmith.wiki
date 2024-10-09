@@ -94,9 +94,12 @@ https://www.youtube.com/watch?v=2y1tLmNpz78
 <br>
 
 ## Ignore Files
-If you have a diagram or .csx file that you don't want `ss.cli` to try and use, you can put the string `statesmith.cli-ignore-this-file` anywhere in that document.
+If you have a diagram or .csx file that you don't want `ss.cli` to try and use, you can put the below special string anywhere in that document.
+```
+statesmith.cli-ignore-this-file
+```
 
-You can also manually use the exclude `ss.cli run` flag.
+You can also manually use the `ss.cli run` exclude option: `-x, --exclude`
 
 
 <br>
