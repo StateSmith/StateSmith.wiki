@@ -47,6 +47,8 @@ Diagram and its dependencies haven't changed. Skipping.
 -->
 
 ### Watch
+> Available in ss.cli version 0.17.1 or greater.
+
 Use the `--watch` (`-w`) option to have `ss.cli` watch the input files for changes and run code generation when a change is detected.
 
 The watch feature is already quite useful, but I think it could use some refinement. It checks the monitored files once a second (with some other sleeps) to keep CPU usage very low. On my system, it shows as 0% when tracking 10 diagrams.
