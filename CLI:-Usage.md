@@ -1,4 +1,4 @@
-### Create a new project
+## Create a new project
 Issue the following command.
 ```
 ss.cli create
@@ -14,39 +14,112 @@ Here's a [2 minute video](https://www.youtube.com/watch?v=niiIDh5GHy0) showing i
 <br>
 
 
-### Run Code Generation
+## Run Code Generation
 The `run` verb has numerous options.
 
 Run code gen recursively in the current directory:
 ```sh
 ss.cli run -hr
 ```
+or
+```sh
+ss.cli run --here --recursive
+```
 
-#### More options
+### Change Detection
+By default, `ss.cli` will skip running code generation for a diagram/.csx file if it detects that no changes have been made to the input or output files. If you want to force code generation to run, you can use the `--rebuild` (`-b`) option.
+
+If you want to see what's being checked, you can use the `--verbose` (`-v`) option to see what files are being checked.
+
+```
+ss.cli run -hr --verbose
+```
+![image](https://github.com/user-attachments/assets/36e8021c-779e-41f4-8a40-9d818461f09b)
+
+<!--
+Checking diagram: `MySm.plantuml`
+Diagram settings: Lang: NotYetSet, NoSimGen: False
+File `MySm.plantuml` hasn't changed since last code gen.
+File `MySm.h` hasn't changed since last code gen.
+File `MySm.c` hasn't changed since last code gen.
+File `MySm.sim.html` hasn't changed since last code gen.
+Diagram and its dependencies haven't changed. Skipping.
+-->
+
+### Watch
+Use the `--watch` (`-w`) option to have `ss.cli` watch the input files for changes and run code generation when a change is detected.
+
+The watch feature is already quite useful, but I think it could use some refinement. It checks the monitored files once a second (with some other sleeps) to keep CPU usage very low. On my system, it shows as 0% when tracking 10 diagrams.
+
+```
+ss.cli run -hrw
+```
+
+<!-- 
+Watching the following diagram files:
+- enemy0/Enemy0Sm.drawio
+- enemy1/Enemy1Sm.drawio
+- enemy2/Enemy2Sm.drawio
+- enemy3/Enemy3Sm.drawio
+
+Watching files for changes...
+
+File `enemy0\Enemy0Sm.drawio` CHANGED since last code gen. Code gen needed.
+Running diagram: `enemy0/Enemy0Sm.drawio`
+
+StateSmith lib ver - 0.17.0+45686238724166dee85ac2fd06d4fed4f99951c5
+StateSmith Runner - Compiling file: `enemy0/Enemy0Sm.drawio` (no state machine name specified).
+StateSmith Runner - State machine `Enemy0Sm` selected.
+StateSmith Runner - Writing to file `enemy0/Enemy0Sm.js`
+StateSmith Runner - Writing to file `enemy0/Enemy0Sm.sim.html`
+StateSmith Runner - Finished normally.
+
+Successful sources: 1
+Watching files for changes...
+ -->
+
+![image](https://github.com/user-attachments/assets/ada45695-870a-4b59-be18-cecad0d05204)
+
+
+There's a summary printed at the end so you can easily check for errors.
+
+![image](https://github.com/user-attachments/assets/c20eee77-652d-4945-9200-60953d7cf3aa)
+
+
+<!-- 
+```
+Successful sources: 2
+Failed sources:
+- enemy3/Enemy3Sm.drawio
+``` -->
+
+### More `run` Options
 ```sh
 ss.cli run --help
 ```
 
 ```
-  -h, --here         Runs code generation in this directory.
+  -h, --here                Runs code generation in this directory.
 
-  -b, --rebuild      Ensures code generation is run. Ignores change detection.
+  -r, --recursive           Recursive. Can't use with -i.
 
-  -u, --up           Searches upwards for manifest file.
+  -w, --watch               Watch input files for changes.
 
-  -r, --recursive    Recursive. Can't use with -i.
+  -x, --exclude             Glob patterns to exclude
 
-  -x, --exclude      Glob patterns to exclude
+  -i, --include             Glob patterns to include. ex: `**/src/*.csx`. Can't
+                            use with -r.
 
-  -i, --include      Glob patterns to include. ex: `**/src/*.csx`. Can't use
-                     with -r.
+  -b, --rebuild             Ensures code generation is run. Ignores change
+                            detection.
+
 <snip...>
 ```
 
 
 <br>
 
-### Version Info
+## Version Info
 ```sh
 ss.cli --version
 ```
@@ -62,7 +135,7 @@ StateSmith.Cli 0.14.0+355742942da782ea2fa41b89efb45b9542e6cc79
 <br>
 
 
-### More Usage Info
+## More Usage Info
 You can run `ss.cli` by itself to bring up a menu of options. You can also run `ss.cli --help` to see a list of available verbs.
 
 
