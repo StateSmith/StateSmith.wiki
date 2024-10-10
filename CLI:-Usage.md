@@ -29,7 +29,7 @@ ss.cli run --here --recursive
 ### Change Detection
 By default, `ss.cli` will skip running code generation for a diagram/.csx file if it detects that no changes have been made to the input or output files. If you want to force code generation to run, you can use the `--rebuild` (`-b`) option.
 
-If you want to see what's being checked, you can use the `--verbose` (`-v`) option to see what files are being checked.
+If you want to see what's being checked, you can use the `--verbose` (`-v`) option.
 
 ```
 ss.cli run -hr --verbose
