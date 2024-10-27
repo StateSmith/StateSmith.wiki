@@ -6,6 +6,7 @@ The `Balanced2` algorithm is our new default algorithm (see below).
 |            | `Balanced1`<br>(function pointers) | `Balanced2`<br>(switch/case) |
 | ---------- | ----------- | ----------- |
 | C/C++      | ✅           | ✅           |
+| C++11      | (not yet)    | ✅           |
 | C#         | ✅           | ✅           |
 | JavaScript | ✅           | ✅           |
 | TypeScript | (not yet)   | ✅           |
