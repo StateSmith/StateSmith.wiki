@@ -7,7 +7,8 @@ Install `dotnet-sdk-8.0` (needed for tests).
 ## Specification Tests
 NOTE! You probably don't need to run the specification tests unless you are working on code gen. You can skip this step if you simply filter the tests that you want to run. See more below on filtering.
 
-* Install `nodejs` version 21 or later (to test javascript code gen). 
+* Install `nodejs` version 21 or later (to test javascript code gen).
+    * Actually version 23 causes some TypeScript tests to [fail due to warning](https://github.com/nodejs/node/issues/55417) (not in our code). Use node 21 or 22 for now.
     * Linux NOTE!!! Many distro package managers use an old version of nodejs (v12) which is too old. You'll get errors like `SyntaxError: Unexpected token '{'`. For debian/ubuntu, get latest from [NodeSource](https://nodejs.org/en/download/package-manager#debian-and-ubuntu-based-linux-distributions).
 * Install a java sdk.
 
