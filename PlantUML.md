@@ -50,6 +50,28 @@ StateSmith Runner - finished with failure.
 - multiline line comments (allowed to be anywhere)
 
 
+## State Behavior Across Multiple Lines
+You can do either of the below:
+```plantuml
+OFF: enter / {
+OFF: \tcount = 0;
+OFF: \tprint("OFF");
+OFF: }
+```
+```plantuml
+OFF: enter / {\n    count = 0;\n    print("OFF");\n}
+```
+
+You'll need to use `\n` syntax for multiple line transition code for now though. If you do that, see other tip here about left aligning transition labels.
+
+
+### Layout Tip: Left Align Transition Label
+https://github.com/StateSmith/StateSmith/issues/362
+
+
+
+
+
 ### Layout Tip: PlantUML Arrows
 It is generally recommended to use `-->` or `->` most often and let PlantUML figure out the best way to draw the arrows and then only use the more specific arrows when necessary.
 
@@ -66,9 +88,6 @@ Here's a full listing of what StateSmith supports:
 | `--->` ... `----->`  | longer vertical lines   |
 
 
-
-### Layout Tip: Left Align Transition Label
-https://github.com/StateSmith/StateSmith/issues/362
 
 
 
@@ -123,6 +142,7 @@ skinparam state {
     FontColor<<dark>> white
 }
 ```
+
 
 ## Advanced Tips
 - You can split complex state machines into multiple smaller PlantUML files using PlantUML preprocessing. See [issue 213](https://github.com/StateSmith/StateSmith/issues/213).
