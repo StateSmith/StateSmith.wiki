@@ -29,22 +29,22 @@ If you run into any issues, please consider installing the StateSmith CLI using 
 Binary release files: [https://github.com/StateSmith/StateSmith/releases](https://github.com/StateSmith/StateSmith/releases)
 
 ### Windows
-1. Download the binary from our [releases page](https://github.com/StateSmith/StateSmith/releases). If unsure, use [windows-x64-compressed](https://github.com/StateSmith/StateSmith/releases/download/cli-v0.17.2/ss.cli-win-x64-compressed.exe).
-1. Rename the downloaded binary to `ss.cli.exe` to be consistent with tutorials.
-1. Consider putting the download binary somewhere that is on your PATH so you can run `ss.cli` from any directory.
+1. Download the binary from our [releases page](https://github.com/StateSmith/StateSmith/releases). If unsure, use [windows-x64](https://github.com/StateSmith/StateSmith/releases/download/cli-v0.18.1/statesmith-win-x64.zip).
+1. Extract `ss.cli.exe` from zip file.
+    1. Releases older than v0.17.5 weren't compressed. You just need to rename the downloaded binary to `ss.cli.exe` to be consistent with tutorials.
+1. Consider putting the downloaded binary somewhere that is on your PATH so you can run `ss.cli` from any directory.
 
 
 ### Linux
 The below instructions assume Linux x64 (non-Alpine). Alpine and `ARM` binaries also [available](https://github.com/StateSmith/StateSmith/releases).
 
 ```sh
-# download the 60 MB binary
-wget https://github.com/StateSmith/StateSmith/releases/download/cli-v0.17.2/ss.cli-linux-x64-compressed
+# download and extract the 50 MB binary
+wget https://github.com/StateSmith/StateSmith/releases/download/cli-v0.18.1/statesmith-osx-x64.tar.gz
+tar -xvzf statesmith-osx-x64.tar.gz
+rm statesmith-osx-x64.tar.gz
 
-# rename the binary to be consistent with tutorials
-mv ss.cli-linux-x64-compressed ss.cli
-
-# make binary executable
+# make binary executable (if needed)
 chmod +x ss.cli
 
 # optional: move the binary to a location in your PATH
