@@ -57,19 +57,19 @@ sudo mv ss.cli /usr/local/bin
 
 
 ```sh
-# download the 60 MB binary
-wget https://github.com/StateSmith/StateSmith/releases/download/cli-v0.17.2/ss.cli-osx-x64-compressed
+# download and extract the 50 MB binary
+wget https://github.com/StateSmith/StateSmith/releases/download/cli-v0.18.1/statesmith-osx-x64.tar.gz
+tar -xvzf statesmith-osx-x64.tar.gz
+rm statesmith-osx-x64.tar.gz
 
-# rename the binary to be consistent with tutorials
-mv ss.cli-osx-x64-compressed ss.cli
-
-# make binary executable
+# make binary executable (if needed)
 chmod +x ss.cli
 
 # optional: move the binary to a location in your PATH
 # If you choose not to do this, you will need to run the binary with `./ss.cli`
 sudo mv ss.cli /usr/local/bin
 ```
+
 
 
 
