@@ -10,6 +10,10 @@ See the sidebar for additional pages. Missing content? Open a ticket or a PR :)
 1. Want to jump right in and just try it!? [Our tutorials](https://github.com/StateSmith/StateSmith/wiki/Learning-Resources) will get you up and running as quick as possible.
 1. New project? See [CLI tool](https://github.com/StateSmith/StateSmith/blob/main/src/StateSmith.Cli/README.md)
 
+## Highlighted Pages
+* [PlantUML](https://github.com/StateSmith/StateSmith/wiki/PlantUML)
+* [draw.io](https://github.com/StateSmith/StateSmith/wiki/draw.io)
+
 ## Going Deeper
 1. [Examples repo](https://github.com/StateSmith/StateSmith-examples/blob/main/README.md) illustrates more features & concepts.
 1. [How StateSmith Works](https://github.com/StateSmith/StateSmith/wiki/How-StateSmith-Works)
