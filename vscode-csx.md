@@ -22,7 +22,7 @@ This is now much easier with the [StateSmith.Cli tool](https://github.com/StateS
 1. run `ss.cli`
 2. select `Set up vscode for StateSmith & csx files.` option.
 3. select `vscode for C# script debugging and intellisense`
-4. now use the vscode command pallette to run `OmniSharp: Restart OmniSharp` or restart vscode and you should be good to go.
+4. now use the vscode command pallette to run `OmniSharp: Restart OmniSharp` or restart vscode.
 5. troubleshooting steps below if you have issues.
 
 
