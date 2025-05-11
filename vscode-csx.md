@@ -19,6 +19,10 @@ It's easy to re-enable though: https://github.com/StateSmith/StateSmith/issues/2
 # Improved Setup!
 This is now much easier with the [StateSmith.Cli tool](https://github.com/StateSmith/StateSmith/blob/main/src/StateSmith.Cli/README.md).
 
+1. run `ss.cli`
+2. select `Set up vscode for StateSmith & csx files.` option.
+3. select `vscode for C# script debugging and intellisense`
+
 <br>
 <br>
 <br>
