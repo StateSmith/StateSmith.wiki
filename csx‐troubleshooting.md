@@ -15,6 +15,9 @@ Version=4.4.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35' does not have
 Related: https://github.com/StateSmith/StateSmith/issues/123
 
 
+<br><br>
+
+
 ## nuget issues
 I've run into this a few times when I want to use the latest StateSmith nuget that was released within the last few minutes.
 
@@ -30,3 +33,8 @@ It appears to be a caching issue. Run the below command to fix.
 dotnet nuget locals http-cache --clear
 ```
 More nuget tips: https://github.com/StateSmith/StateSmith/wiki/nuget-tips
+
+
+<br><br>
+
+More info: https://github.com/StateSmith/StateSmith/wiki/csx
