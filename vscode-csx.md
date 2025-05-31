@@ -76,29 +76,7 @@ This problem can happen if `OmniSharp` auto selects the a Visual Studio solution
 
 ![omnisharp-select-project](https://user-images.githubusercontent.com/274012/213774300-6ac92e36-a521-4387-9250-84a790896fd8.gif)
 
-## Troubleshooting - can't upgrade StateSmith nuget
-I've run into this a few times when I want to use the latest StateSmith nuget that was released within the last few minutes.
-
-You might see an error message like this:
-
-```
-Unable to restore packages from 'C:\Users\your_user\AppData\Local\Temp\dotnet-script\C\Users\some_path\your_project_dir\.\src\net6.0\script.csproj'
-Make sure that all script files contains valid NuGet references
-```
-
-It appears to be a caching issue. Run the below command to fix.
-```
-dotnet nuget locals http-cache --clear
-```
-More nuget tips: https://github.com/StateSmith/StateSmith/wiki/nuget-tips
-
-
-## Troubleshooting - run isolated and in debug mode
-Try `dotnet script <your_script_file>.csx --isolated-load-context --debug --no-cache`
-
-See https://github.com/StateSmith/StateSmith/issues/123
-
-
+More troubleshooting specific to just .csx files: https://github.com/StateSmith/StateSmith/wiki/csx%E2%80%90troubleshooting
 
 <br>
 <br>
