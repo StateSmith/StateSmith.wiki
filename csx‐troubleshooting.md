@@ -1,4 +1,4 @@
-## weird errors
+## weird C# related errors
 Try `dotnet script <your_script_file>.csx --isolated-load-context --debug --no-cache`
 
 Example errors you might get:
