@@ -17,7 +17,7 @@ Other's to support:
 1. C89 (for old Linux kernel code)
 ...
 
-# Important Notes
+# Important Transpilation Notes
 StateSmith doesn't transpile user code for actions and guards. It just directly outputs exactly what you put into the diagram. If you need one diagram to support generating say C and python code (which are very different), you'll need to do something advanced. See [here for details](https://github.com/StateSmith/StateSmith/issues/471).
 
 # GIL
