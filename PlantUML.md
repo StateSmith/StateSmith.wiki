@@ -44,11 +44,16 @@ StateSmith Runner - finished with failure.
 - `hide empty description`
 - `title *` (thanks [@yongzhy](https://github.com/StateSmith/StateSmith/issues/216))
 - `scale *`
+- `!theme` (thanks [@UCSIG](https://github.com/StateSmith/StateSmith/issues/492)) - see link for version.
 - `skinparam *`
 - `skinparam <identifier> {*}`
 - single line comments
 - multiline line comments (allowed to be anywhere)
 
+## `<StateSmith:ignore>`
+Rather than try to keep up with all the various features in PlantUML, users can instruct StateSmith to ignore everything between special comments.
+
+See [this issue](https://github.com/StateSmith/StateSmith/issues/494) for details and availability.
 
 ## State Behavior Across Multiple Lines
 You can do either of the below:
