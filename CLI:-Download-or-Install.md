@@ -22,16 +22,13 @@ dotnet tool install --global StateSmith.Cli
 
 
 ## Download the standalone binary (no dotnet required)
-🔥 Please note that the standalone binaries are new. I've only been able to test on a few architectures [noted here](https://github.com/StateSmith/StateSmith/wiki/Binary-Files#platform-testing). Your help testing would be appreciated.
+If you run into any issues with standalone binary files, consider installing the StateSmith CLI using a dotnet SDK as described in the previous section. It has worked well for many users across windows/linux/mac.
 
-If you run into any issues, please consider installing the StateSmith CLI using a dotnet SDK as described in the previous section. It has worked well for many users across windows/linux/mac.
-
-Binary release files: [https://github.com/StateSmith/StateSmith/releases](https://github.com/StateSmith/StateSmith/releases)
+Binary release files: [https://github.com/StateSmith/StateSmith/releases/latest](https://github.com/StateSmith/StateSmith/releases/latest)
 
 ### Windows
-1. Download the binary from our [releases page](https://github.com/StateSmith/StateSmith/releases). If unsure, use [windows-x64](https://github.com/StateSmith/StateSmith/releases/download/cli-v0.18.1/statesmith-win-x64.zip).
+1. Download the binary from our [releases page](https://github.com/StateSmith/StateSmith/releases/latest). If unsure, use [windows-x64](https://github.com/StateSmith/StateSmith/releases/download/cli-v0.19.0/statesmith-win-x64.zip).
 1. Extract `ss.cli.exe` from zip file.
-    1. Releases older than v0.17.5 weren't compressed. You just need to rename the downloaded binary to `ss.cli.exe` to be consistent with tutorials.
 1. Consider putting the downloaded binary somewhere that is on your PATH so you can run `ss.cli` from any directory.
 
 
@@ -40,9 +37,9 @@ The below instructions assume Linux x64 (non-Alpine). Alpine and `ARM` binaries 
 
 ```sh
 # download and extract the 50 MB binary
-wget https://github.com/StateSmith/StateSmith/releases/download/cli-v0.18.1/statesmith-osx-x64.tar.gz
-tar -xvzf statesmith-osx-x64.tar.gz
-rm statesmith-osx-x64.tar.gz
+wget https://github.com/StateSmith/StateSmith/releases/download/cli-v0.19.0/statesmith-linux-x64.tar.gz
+tar -xvzf statesmith-linux-x64.tar.gz
+rm statesmith-linux-x64.tar.gz
 
 # make binary executable (if needed)
 chmod +x ss.cli
@@ -58,7 +55,7 @@ sudo mv ss.cli /usr/local/bin
 
 ```sh
 # download and extract the 50 MB binary
-wget https://github.com/StateSmith/StateSmith/releases/download/cli-v0.18.1/statesmith-osx-x64.tar.gz
+wget https://github.com/StateSmith/StateSmith/releases/download/cli-v0.19.0/statesmith-osx-x64.tar.gz
 tar -xvzf statesmith-osx-x64.tar.gz
 rm statesmith-osx-x64.tar.gz
 
