@@ -4,7 +4,7 @@ The simulator is a tool that allows you to interact with the state machine and s
 The generated `.sim.html` simulator web page behaves _**identically**_ to your actual state machine (with a few notable exceptions below). The simulator runs the same logic as your target state machine except that it uses a JavaScript transpiler. This gives us very high confidence in the accuracy of the simulator (and we don't need to worry about keeping two implementations in sync).
 
 ## Quirks & Limitations
-The simulator is very new and will improve over time. Here's a current listing of things to be aware of:
+Here's a current listing of things to be aware of:
 
 * No user action code is run in the simulator. This is required because 
     * It simply notes the user action code that would have run.
