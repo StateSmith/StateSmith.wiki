@@ -6,12 +6,12 @@ The generated `.sim.html` simulator web page behaves _**identically**_ to your a
 ## Quirks & Limitations
 Here's a current listing of things to be aware of:
 
-* No user action code is run in the simulator. This is required because 
+* No user action/guard code is run in the simulator. This is required because we allow user code to do anything (no restrictions).
     * It simply notes the user action code that would have run.
     * The simulator requires users to evaluate guard conditions manually.
     * See [discussion here](https://github.com/StateSmith/StateSmith/issues/381#issuecomment-3321414074) for more details.
 * The simulator uses a 3rd party library (mermaid.js) to render the state machine. This library has limitations and doesn't render all state machine features correctly. However, the actual state machine will function correctly. See mermaid related bugs [here](https://github.com/StateSmith/StateSmith/issues?q=is%3Aissue+is%3Aopen+mermaid+label%3Abug).
-* Undocumented & advanced `consume_event` feature [is ignored](https://github.com/StateSmith/StateSmith/issues/357).
+* The undocumented & advanced `consume_event` feature [is currently ignored](https://github.com/StateSmith/StateSmith/issues/357).
 * PRs welcome!
 
 ## Contributors
