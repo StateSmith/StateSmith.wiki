@@ -8,6 +8,11 @@ Supported Languages:
 1. ✅ Java
 1. ✅ Python 3.10+
 
+Languages in progress:
+1. 🏗️ [Berry](https://github.com/StateSmith/StateSmith/pull/510) (community MR)
+1. 🏗️ [Kotlin](https://github.com/StateSmith/StateSmith/pull/518) (community MR)
+1. 🏗️ [Swift](https://github.com/StateSmith/StateSmith/pull/518) (community MR)
+
 Other's to support:
 1. go
 1. rust
